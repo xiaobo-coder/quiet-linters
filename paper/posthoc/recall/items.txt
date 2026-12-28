@@ -1,0 +1,300 @@
+R001	# filter out the clouds that are disabled in the workspace config
+R002	# type: () -> None
+R003	# Check error message contains info about the conflict
+R004	# Copyright (c) Microsoft Corporation. All rights reserved.
+R005	self.secret_arn = 'dummy_secret_arn'  # pragma: allowlist secret
+R006	# Verify that all these objects get serialized into the same dictionary
+R007	# ------------------------------------------------------------------------------
+R008	# Get attributes
+R009	# self.io_config["input_shapes"] = dict(zip(self.io_config["input_names"], self.io_config["input_shapes"]))
+R010	"litellm_params": {"custom_llm_provider": "openai"},  # Not in enabled_providers
+R011	# @vwxyzjn: ToolUseLLM change 1: override the sampling params to have n=1
+R012	# Copyright 2019-2025 ETH Zurich and the DaCe authors. All rights reserved.
+R013	self.conditions = {}  # Maps (from_state, action, to_state) to condition logic
+R014	# Copyright 2020 The HuggingFace Team. All rights reserved.
+R015	# Ignore event bus errors to avoid breaking execution
+R016	This is a regression test for issue #8715 where using the same Pydantic model
+R017	# Monkey-patch the CDK's HttpClient to disable caching for tests
+R018	ray.init(dashboard_host="0.0.0.0")  # enable debugging from a different machine (e.g., phobos)
+R019	data_row = table["content"][1]  # skip header
+R020	# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+R021	set_opt_out_sentry(False)  # Enable Sentry
+R022	# Skip if the lease file already exists and is not expired
+R023	# Copyright 2019-2026 ETH Zurich and the DaCe authors. All rights reserved.
+R024	# For each criterion, analyze progress deterministically
+R025	# Add checkpoint sync status if present
+R026	# Take meaningful lines that look like steps (skip headers, empty lines, etc.)
+R027	# Skip NMS if there's is one or less prediction
+R028	# Check if we should skip decoration
+R029	# Feature subsampling was disabled in v2, so choose a threshold that will never be
+R030	# Skip empty or very large files
+R031	ray.init(dashboard_host="0.0.0.0")  # enable debugging from a different machine (e.g., phobos)
+R032	# Message with multimodal content
+R033	# Wipe all memories
+R034	# If there are syntax errors, we just skip
+R035	# if auth is disabled, just delete the prompt
+R036	# Remove all checkov skip annotations
+R037	self.assertEqual(len(spans), 5)  # 2 sequential + 1 parent + 2 concurrent
+R038	# Copyright 2019-2025 ETH Zurich and the DaCe authors. All rights reserved.
+R039	# Copyright (c) 2024 Airbyte, Inc., all rights reserved.
+R040	# Suppress the "dictionary changed size during iteration" errors from Langfuse
+R041	# THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+R042	else:  # pragma: no cover - make type checker happy without dependency
+R043	# Copyright (c) 2024 Airbyte, Inc., all rights reserved.
+R044	def get_weather(city: str) -> str:  # pragma: no cover
+R045	# Skip empty lines
+R046	if self.host in allowed_hosts:  # pragma: no cover
+R047	fields["title"] * 3,  # Title weight
+R048	# If not using Google groups or Google groups fetch failed, use traditional claims method
+R049	)  # New callback is also available
+R050	# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+R051	# ignore namespace if it is None
+R052	# 2️⃣ 去除不合逻辑的值（例如年龄 < 0）
+R053	msg="The fusion not happend because it do not speedup on XPU, see issue #146568"
+R054	) -> tuple[str, str | None]:  # pragma: no cover - handled upstream
+R055	# Compile the list of messages into a single string with the name value and the content value. Ignore anything where the role contains tool'
+R056	def get_config() -> str:  # pragma: no cover
+R057	# Prefer LiteAgent > Agent > Task as parent
+R058	# Create vector search index if enabled and using Atlas
+R059	# Execute the code using the sandbox
+R060	# Copyright (c) Meta Platforms, Inc. and affiliates.
+R061	# TODO: extract out into common utils
+R062	# Create LoRA-enabled model
+R063	# Copyright (c) Microsoft Corporation. All rights reserved.
+R064	# Skip fields marked with exclude in info
+R065	yield  # pragma: no cover
+R066	# Skip if no metadata exists
+R067	# Need to capture param_name in closure properly
+R068	#                 logger.warning(f"Potentially unsupported file type: {file.get('type')} for file {file.get('name')}")
+R069	# upload to huggingface
+R070	# (entity_app registered at module level, below sub-group definitions)
+R071	# Auto-enable DNS rebinding protection for localhost (IPv4 and IPv6)
+R072	# Unless required by applicable law or agreed to in writing, software
+R073	# Submit all URLs (GitHub links will be auto-skipped in check_link_validity)
+R074	# So, the keys of enabled_clouds_with_capabilities are the enabled cloud
+R075	# Check if the string condition is in each message text
+R076	continue  # Skip this cell after extracting metadata
+R077	set_opt_out_sentry(True)  # Disable Sentry
+R078	wp_window_3a = wp_window_2a[1:]         # window_parameter[i+1:i+16,3+i]
+R079	# The above copyright notice and this permission notice shall be included in
+R080	# required traits to receive an enabled feature state from a segment override.
+R081	# mypy: disable-error-code="empty-body"
+R082	# Ignore all "PydanticDeprecatedSince20" warnings globally
+R083	# Skip if this candidate has already been used.
+R084	# The above copyright notice and this permission notice shall be included in
+R085	assert len(res["options"]) == 1  # Only Score 1, Overall Rating is skipped
+R086	# Convert to SDFG
+R087	# Skip if already registered in chain
+R088	# Fixed: Use consistent path (BASE_URL_PATH already has leading slash)
+R089	# If all patches have hot_reload set, apply_patch above skipped the
+R090	# Suppress noisy features for agent consumers: update check, progress bars
+R091	# dagster-components calls (when cache is disabled for pip).
+R092	# Re-raise to allow caller to handle or ignore
+R093	# follow foundry's behavior where excludeSelector is ignored if targetSelector is given
+R094	# Skip saving when dynamic LTM is disabled
+R095	# If float8 training is enabled, perform a single all-reduce to compute the
+R096	# DEPRECATED. Number of requests before a worker is restarted; set to 0 to disable
+R097	# Invalid usage type (should be ignored)
+R098	# Handle exceptions and return error responsen in case if stream is enabled
+R099	# enabled.
+R100	# But validation should fail due to gitignore patterns
+R101	# Global MCP server instance
+R102	# Audio-based detectors will use frames, text-based will ignore them
+R103	# Skip sensitive headers
+R104	# Copyright (c) 2024 Airbyte, Inc., all rights reserved.
+R105	# Only query memory if dynamic LTM is enabled
+R106	# Legacy chat completion hook is intentionally disabled
+R107	# See the License for the specific language governing permissions and
+R108	# Reassemble full codes for conversation history
+R109	# Yes we parse then dump again. This ensures it's valid JSON, and ensures it goes to 1 line
+R110	# Always include so clients can tell if local file access is enabled and what paths are allowed.
+R111	# Context should also be available via context variable
+R112	# type: (...) -> None
+R113	assert choice.logprobs or allow_training_without_logprobs, (  # ty:ignore[possibly-missing-attribute]
+R114	# Inline comment via discussion
+R115	# Set input model from args
+R116	# Skip fields marked with exclude in info
+R117	# Ignored segments should drop the whole span tree.
+R118	# Filter excluded classes
+R119	# Copyright 2021 The NetKet Authors - All rights reserved.
+R120	# Skip GitHub links
+R121	# Copyright 2024 Marimo. All rights reserved.
+R122	# dagster-components calls (when cache is disabled for pip).
+R123	# Get tree output if enabled
+R124	except Exception as e:  # pragma: no cover - optional dependency
+R125	## Note on Append Log Mode
+R126	# Return False to skip test
+R127	# Define the type of credentials input expected for Enrichlayer API
+R128	# Skip directories like "contexts" and "modes" that will be handled separately
+R129	# type: (dict[int, Any]) -> FlagBuffer
+R130	# Copyright (c) ONNX Project Contributors
+R131	("@#$invalid/", "contains no valid characters.*Python module name"),
+R132	# FIXME: enable Bose Hubbard Complex once fixed
+R133	# Case 3: Operation with sources - recursively reconstruct
+R134	# If we have a user, left join to InputPrompt__User so we can check "disabled"
+R135	kl_penalty_source="current_learner",  # ty:ignore[invalid-argument-type]
+R136	# Skip instrumentation if it's suppressed in the current context
+R137	# Determine token_name from either action-declared secrets or expression-based secrets
+R138	# Configure the generation based on whether thinking mode is enabled
+R139	except ImportError:  # pragma: no cover - optional dependency
+R140	# skip has an additional input
+R141	# TODO: Re-enable inline script regeneration after the script reviewer (workflow_script_service)
+R142	# If the batch is too big, recursively split it in half
+R143	# dagster-components calls (when cache is disabled for pip).
+R144	# Adds low speed warning as some models disable cruise at various speeds, ignore warning under 3mph
+R145	# --no-skip-special-tokens sets False
+R146	#     http://www.apache.org/licenses/LICENSE-2.0
+R147	# My current batching is not safe in notebooks, disable it for now
+R148	# dagster-components calls (when cache is disabled for pip).
+R149	r"(?i)\bor\b\s*'[^']+'\s*=\s*'[^']+'",  # string tautology e.g. OR '1'='1'
+R150	# Trace state should be updated to ERROR from span status
+R151	# message. Skip these no-op events so the stream doesn't
+R152	# User messages are stored separately
+R153	# Invalid cost type (should be ignored)
+R154	# Initialize Sentry with PII enabled (this triggers the bug)
+R155	# For direct connection, we need:
+R156	def dummy_func() -> str:  # pragma: no cover
+R157	# Should succeed but skip the external_dir
+R158	# If we have trace context from OpenAI Agents SDK, add it as attributes
+R159	# Test that http_request_context can set None
+R160	# Your user_information_all letter in quotes, use \n to add line breaks if using single quotes "user_information_all".You can skip \n if using triple quotes """user_information_all""" (This question m
+R161	'Test template',  # description
+R162	# Copyright 2019-2025 ETH Zurich and the DaCe authors. All rights reserved.
+R163	# Create files that match common gitignore patterns
+R164	# This is difficult to test directly, so we'll skip it for now
+R165	# Use placeholders for metrics if not enabled, to avoid errors in wrapper calls
+R166	for header_name, header_value in msg.get("headers", []):  # pragma: no branch
+R167	return TrainingJobEvents(cast(AsyncOpenAI, self._client))  # ty:ignore[redundant-cast]
+R168	# TODO: LLM-based error recovery if self.enable_error_recovery
+R169	# Client explicitly set skip_special_tokens
+R170	# Avoid RuntimeWarning raised by np.log when the variance is too low
+R171	# Copyright 2021 The NetKet Authors - All rights reserved.
+R172	# Look for SIMD pragmas
+R173	patch.object(server_module, 'allow_writes', True),  # Enable writes for testing
+R174	# ------------------------------------------------------------------
+R175	# Close the fresh session we created so it doesn't linger
+R176	# Disable timezone awareness to reduce computation
+R177	#model.load_state_dict(torch.load("epoch=9-step=5210.ckpt", map_location=device))
+R178	# First: auth enabled
+R179	# Compute duration_ms from start_time and send_time (nanoseconds).
+R180	# Verify that GeoDataFrame methods work (like those used in preprocess.split_raster)
+R181	# PREFIX CACHING: Skip full forward pass if cache is pre-populated
+R182	# Add summary statistics
+R183	# Should not process when disabled
+R184	# Instead, we will just assume consolidation mode is enabled if using
+R185	# --------------------------------------------------------------------------
+R186	except Exception:  # pragma: no cover - optional dependency
+R187	model_client_stream=True,  # Enable streaming for the model client.
+R188	# Create mock file content for templates with checkov skip annotations
+R189	# Headers and proxy_location are handled by SerplyBaseTool
+R190	# Create a workflow with the exact CEL expression from the bug report
+R191	# Update cache
+R192	async def mock_receive():  # pragma: no cover
+R193	if TYPE_CHECKING:  # pragma: no cover - optional dependency
+R194	# limitations under the License.
+R195	# Copyright 2024 Marimo. All rights reserved.
+R196	# should not normally happen, since config file should exist when the dashboard is started
+R197	# Skip last segment if page height is exact multiple of viewport
+R198	# Date type should be converted properly
+R199	return  # silently skip if format unexpected
+R200	# IAM auth: generate token as password when enabled
+R201	# then
+R202	# Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.
+R203	# Local API server: don't auto-enable
+R204	# Enable Open Team Membership
+R205	# 2 partials only (final is skipped to avoid duplicate text)
+R206	# Count and report GitHub links that will be skipped in validation
+R207	# Skip 4D tensors that are not conv weights (e.g., positional encodings)
+R208	# check if we have a contract name for this address in our deployment mapper
+R209	# Skip if the blob doesn't exist
+R210	# This simulates the real-world scenario that was failing
+R211	# Set dummy API keys for testing if not already set
+R212	# TODO: move {mime_type:kind} mapping out of GeminiExtractor and into here
+R213	_dsl_to_workflow_js = None  # type: Optional[Callable]
+R214	# Copyright 2026 The HuggingFace Team. All rights reserved.
+R215	# instead of continually restarting
+R216	# Skip if the blob exists and overwrite is not set
+R217	# reference modes can evaluate.  DisableTorchFunction prevents
+R218	timeout = QA_TIMEOUT * 10  # Reasoning models are slow
+R219	# requires LiveKit Cloud; leave disabled on self-hosted servers
+R220	# We first need the merge node before the body, but the problem is that we don't know what the last node is until doing the body
+R221	# Mock agent class
+R222	# Configure the generation based on whether thinking mode is enabled
+R223	# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+R224	# Freeze encoder, train decoder (including LoRA adapters)
+R225	# If we get here, we need to deploy a new instance
+R226	# If agent creation fails due to language server, we'll skip
+R227	# Basic URL validation
+R228	# Skip invalid images and continue processing
+R229	# Test company info
+R230	model_name: Optional[str] = None  # Claude model to use (e.g., "sonnet", "haiku", "opus") or None for default cli model
+R231	# Create a new field
+R232	# before #4787.
+R233	# Apply snippet masking if enabled
+R234	# i.e. keep only those where (IPU.disabled is NULL or False)
+R235	litellm.cache = None  # By default we disable LiteLLM cache and use DSPy on-disk cache.
+R236	# Skip relationships marked with exclude
+R237	# Skip last segment if page height is exact multiple of viewport
+R238	# a client based on a mock studio path (skipping remote model list loading)
+R239	# TODO(jambayk): provide flags to enable/disable prefill+decode inputs
+R240	# Skip if yfinance_name is None (not available in yfinance)
+R241	# raise Exception("Video file not found")
+R242	# Default should have bedrock enabled
+R243	# Test case 1: YAML with only checkov skip annotations (should remove annotations completely)
+R244	# Messages without reward field should be accepted
+R245	# Skip if we already have a token callback registered
+R246	# find the language with the highest percentage and enable it
+R247	# Sequential execution
+R248	# Remove the lease file
+R249	# Skip overall rating. It's added by default.
+R250	# After failure, there should be pending checkpoint files (written in
+R251	# Provide a token that appears valid so the eager OAuth flow is skipped;
+R252	# Skip initialization if not using dynamic LTM
+R253	# Get type hierarchy using the symbol's method
+R254	# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+R255	# Enable audio recording by default
+R256	disable_copilot_system_to_assistant: bool = False  # If false (default), converts all 'system' role messages to 'assistant' for GitHub Copilot compatibility. Set to true to disable this behavior.
+R257	# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+R258	# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+R259	class MemoryImpl(Memory):  # class name is ignored
+R260	# ── Override nn.Module.to to ignore unwanted CPU moves ───────────────────────
+R261	# Create choropleth map
+R262	# Test partial data
+R263	# Copyright 2024 Marimo. All rights reserved.
+R264	# Keyword Scorer Tests
+R265	# Register a dummy tool
+R266	# If caching is disabled, process all nodes
+R267	# ignore namespace if it is None
+R268	# Create a src/templates directory that should be ignored
+R269	# Auto-inject tools if enabled
+R270	# Not forced and not reference platform, so skip
+R271	# Copyright 2021 The NetKet Authors - All rights reserved.
+R272	lr=0.001,  # RMSProp learning rate
+R273	# hfmodelhandler: part of load_kwargs, rest: check model_attributes
+R274	# All worker trace IDs should be the same
+R275	async_response_hook, # Pass the inner async wrapper function returned by the factory
+R276	"""Test if aggressive prompting helps Enum support for issue #1756
+R277	# If watch is true, disable auto-save and format-on-save,
+R278	# Copyright (c) Microsoft Corporation. All rights reserved.
+R279	set_opt_out_sentry(False, test_module)  # Module enable
+R280	# recreating the table. Skip enforcing NOT NULL here.
+R281	cos, sin = freqs_cis  # [S, D]
+R282	# Create a session manager with watch mode enabled
+R283	# Copyright 2024 Marimo. All rights reserved.
+R284	# Skip voice tests on Python 3.9
+R285	EdgeIdentity(engine_identity).save()  # pragma: no cover
+R286	# Repo id is not always required
+R287	# Type variables for better typing
+R288	for msg in sent_messages:  # pragma: no branch
+R289	# when the version is wrong, to ensure non-matching markers truly are skipped
+R290	except Exception:  # pragma: no cover - platform dependent import
+R291	# Ignore tool call messages.
+R292	# Skip test modules
+R293	# if the user explicitly enabled dumping, we don't want to delete the directory on exit
+R294	# Copyright Sierra
+R295	# Warn user if patterns are ignored (only if regular filenames are provided)
+R296	# Copyright (c) Microsoft Corporation. All rights reserved.
+R297	# Generate clustered 3D data
+R298	# Query the database
+R299	# Skip if LangGraph is not installed
+R300	except ImportError:  # pragma: no cover - optional dependency

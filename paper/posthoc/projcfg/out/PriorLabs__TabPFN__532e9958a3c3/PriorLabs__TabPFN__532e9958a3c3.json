@@ -1,0 +1,15 @@
+[
+ {
+  "id": "h-2363986187-68-18",
+  "file": "tests/test_consistency.py",
+  "line": 68,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "pyproject.toml: [mypy]: python_version: Python 3.9 is not supported (must be 3.10 or higher)\n",
+  "kept_unused": false,
+  "rm_rc": 0,
+  "rm_err": "pyproject.toml: [mypy]: python_version: Python 3.9 is not supported (must be 3.10 or higher)\n",
+  "rm_codes": []
+ }
+]

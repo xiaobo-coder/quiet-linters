@@ -1,0 +1,66 @@
+{
+ "changed_agent": {
+  "frozen": {
+   "agree": 0.7,
+   "lines": 0.25,
+   "n": 20
+  },
+  "gh_adds": 0.0,
+  "n": 20,
+  "robust": {
+   "agree": 1.0,
+   "lines": 0.95,
+   "n": 20
+  }
+ },
+ "changed_human": {
+  "frozen": {
+   "agree": 0.9,
+   "lines": 0.15,
+   "n": 20
+  },
+  "gh_adds": 0.05,
+  "n": 20,
+  "robust": {
+   "agree": 1.0,
+   "lines": 1.0,
+   "n": 20
+  }
+ },
+ "errors": 4,
+ "n": 160,
+ "predictions": {
+  "V1": true,
+  "V2": true,
+  "V3": true,
+  "V4": true
+ },
+ "random_agent": {
+  "frozen": {
+   "agree": 0.9821428571428571,
+   "lines": 0.8392857142857143,
+   "n": 56
+  },
+  "gh_adds": 0.125,
+  "n": 56,
+  "robust": {
+   "agree": 1.0,
+   "lines": 0.9464285714285714,
+   "n": 56
+  }
+ },
+ "random_human": {
+  "frozen": {
+   "agree": 0.9666666666666667,
+   "lines": 0.8,
+   "n": 60
+  },
+  "gh_adds": 0.06666666666666667,
+  "n": 60,
+  "robust": {
+   "agree": 1.0,
+   "lines": 0.95,
+   "n": 60
+  }
+ }
+}

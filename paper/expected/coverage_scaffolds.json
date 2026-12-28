@@ -1,0 +1,464 @@
+{
+  "benchmark": {
+    "linked_status": {
+      "swe-agent-llama-405b": {
+        "eligible": 113,
+        "unavailable": 1,
+        "zero": 2
+      },
+      "swe-agent-llama-70b": {
+        "eligible": 5547,
+        "over_cap": 1,
+        "unavailable": 530,
+        "zero": 187
+      },
+      "swe-agent-llama-8b": {
+        "eligible": 411,
+        "unavailable": 9,
+        "zero": 16
+      }
+    },
+    "shard_flow": {
+      "no_openhands_attempt": 111,
+      "no_reference": 6412,
+      "released": 13340
+    },
+    "systems": {
+      "swe-agent-llama-405b": {
+        "all": {
+          "estimates": {
+            "openhands_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 8,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 8
+            },
+            "swe_agent_vs_openhands": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 8,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 8
+            },
+            "swe_agent_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 8,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 8
+            }
+          },
+          "issues": 8,
+          "openhands_attempts": 93,
+          "repos": 8,
+          "swe_agent_attempts": 113
+        },
+        "resolved": {
+          "estimates": {
+            "openhands_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 8,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 8
+            },
+            "swe_agent_vs_openhands": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 8,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 8
+            },
+            "swe_agent_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 8,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 8
+            }
+          },
+          "issues": 8,
+          "openhands_attempts": 90,
+          "repos": 8,
+          "swe_agent_attempts": 53
+        }
+      },
+      "swe-agent-llama-70b": {
+        "all": {
+          "estimates": {
+            "openhands_vs_ref": {
+              "ci95": [
+                -3.821053340160227,
+                1.1519043073748307
+              ],
+              "diff_pp": -1.334574516392698,
+              "issues": 220,
+              "model_pct": 1.392698210880029,
+              "reference_pct": 2.727272727272727,
+              "repos": 177
+            },
+            "swe_agent_vs_openhands": {
+              "ci95": [
+                -1.2914156645828236,
+                0.5198291794926037
+              ],
+              "diff_pp": -0.38579324254510994,
+              "issues": 220,
+              "model_pct": 1.0069049683349192,
+              "reference_pct": 1.392698210880029,
+              "repos": 177
+            },
+            "swe_agent_vs_ref": {
+              "ci95": [
+                -4.052223362542968,
+                0.6114878446673511
+              ],
+              "diff_pp": -1.7203677589378081,
+              "issues": 220,
+              "model_pct": 1.0069049683349192,
+              "reference_pct": 2.727272727272727,
+              "repos": 177
+            }
+          },
+          "issues": 220,
+          "openhands_attempts": 2464,
+          "repos": 177,
+          "swe_agent_attempts": 5547
+        },
+        "resolved": {
+          "estimates": {
+            "openhands_vs_ref": {
+              "ci95": [
+                -5.718182919784485,
+                1.8335719555275025
+              ],
+              "diff_pp": -1.942305482128491,
+              "issues": 113,
+              "model_pct": 1.5975175267210664,
+              "reference_pct": 3.5398230088495577,
+              "repos": 101
+            },
+            "swe_agent_vs_openhands": {
+              "ci95": [
+                -2.729824823233579,
+                1.3228542127231453
+              ],
+              "diff_pp": -0.7034853052552167,
+              "issues": 113,
+              "model_pct": 0.8940322214658498,
+              "reference_pct": 1.5975175267210664,
+              "repos": 101
+            },
+            "swe_agent_vs_ref": {
+              "ci95": [
+                -6.550047693848248,
+                1.2584661190808335
+              ],
+              "diff_pp": -2.6457907873837074,
+              "issues": 113,
+              "model_pct": 0.8940322214658498,
+              "reference_pct": 3.5398230088495577,
+              "repos": 101
+            }
+          },
+          "issues": 113,
+          "openhands_attempts": 1084,
+          "repos": 101,
+          "swe_agent_attempts": 1501
+        }
+      },
+      "swe-agent-llama-8b": {
+        "all": {
+          "estimates": {
+            "openhands_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 41,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 38
+            },
+            "swe_agent_vs_openhands": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 41,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 38
+            },
+            "swe_agent_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 41,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 38
+            }
+          },
+          "issues": 41,
+          "openhands_attempts": 435,
+          "repos": 38,
+          "swe_agent_attempts": 411
+        },
+        "resolved": {
+          "estimates": {
+            "openhands_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 15,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 14
+            },
+            "swe_agent_vs_openhands": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 15,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 14
+            },
+            "swe_agent_vs_ref": {
+              "ci95": null,
+              "diff_pp": 0.0,
+              "interval_status": "no observed between-issue variation",
+              "issues": 15,
+              "model_pct": 0.0,
+              "reference_pct": 0.0,
+              "repos": 14
+            }
+          },
+          "issues": 15,
+          "openhands_attempts": 145,
+          "repos": 14,
+          "swe_agent_attempts": 104
+        }
+      }
+    }
+  },
+  "coverage": {
+    "exclude_prior_all_patches": {
+      "calibration": {
+        "FN": 3,
+        "FP": 0,
+        "TN": 848,
+        "TP": 35
+      },
+      "flow": {
+        "after_prior_rule": 4627,
+        "candidates": 5523,
+        "flagged_incomplete_within_limits": 62,
+        "newly_measured": 350,
+        "outside_screen_size_limits": 97,
+        "screen_record_absent": 2495,
+        "screen_within_limits": 2035,
+        "with_screen_record": 2132
+      },
+      "raw": {
+        "known": {
+          "flagged": 39,
+          "prs": 933
+        },
+        "missing": {
+          "flagged": 46,
+          "prs": 1102
+        }
+      },
+      "standardized": {
+        "cells": 128,
+        "ci95": [
+          -2.522879799594025,
+          0.7772450031375406
+        ],
+        "diff_pp": -0.8728173982282421,
+        "known_pct": 4.568839367476292,
+        "known_prs": 825,
+        "missing_pct": 3.6960219692480494,
+        "missing_prs": 982,
+        "repos": 22
+      }
+    },
+    "exclude_prior_complete": {
+      "calibration": {
+        "FN": 3,
+        "FP": 0,
+        "TN": 823,
+        "TP": 33
+      },
+      "flow": {
+        "after_prior_rule": 4627,
+        "candidates": 5523,
+        "flagged_incomplete_within_limits": 62,
+        "newly_measured": 337,
+        "outside_screen_size_limits": 97,
+        "screen_record_absent": 2495,
+        "screen_within_limits": 2035,
+        "with_screen_record": 2132
+      },
+      "raw": {
+        "known": {
+          "flagged": 35,
+          "prs": 902
+        },
+        "missing": {
+          "flagged": 44,
+          "prs": 1071
+        }
+      },
+      "standardized": {
+        "cells": 123,
+        "ci95": [
+          -2.4332089692310483,
+          1.2622299113690114
+        ],
+        "diff_pp": -0.5854895289310186,
+        "known_pct": 4.100766984866543,
+        "known_prs": 798,
+        "missing_pct": 3.5152774559355247,
+        "missing_prs": 950,
+        "repos": 22
+      }
+    },
+    "include_prior_all_patches": {
+      "calibration": {
+        "FN": 3,
+        "FP": 3,
+        "TN": 1453,
+        "TP": 205
+      },
+      "flow": {
+        "after_prior_rule": 5523,
+        "candidates": 5523,
+        "flagged_incomplete_within_limits": 103,
+        "newly_measured": 765,
+        "outside_screen_size_limits": 138,
+        "screen_record_absent": 2495,
+        "screen_within_limits": 2890,
+        "with_screen_record": 3028
+      },
+      "raw": {
+        "known": {
+          "flagged": 215,
+          "prs": 1731
+        },
+        "missing": {
+          "flagged": 52,
+          "prs": 1159
+        }
+      },
+      "standardized": {
+        "cells": 165,
+        "ci95": [
+          -11.08996250821775,
+          -4.281734473985042
+        ],
+        "diff_pp": -7.685848491101396,
+        "known_pct": 12.36437905476351,
+        "known_prs": 1186,
+        "missing_pct": 4.678530563662114,
+        "missing_prs": 1056,
+        "repos": 33
+      }
+    },
+    "include_prior_complete": {
+      "calibration": {
+        "FN": 3,
+        "FP": 3,
+        "TN": 1413,
+        "TP": 182
+      },
+      "flow": {
+        "after_prior_rule": 5523,
+        "candidates": 5523,
+        "flagged_incomplete_within_limits": 103,
+        "newly_measured": 734,
+        "outside_screen_size_limits": 138,
+        "screen_record_absent": 2495,
+        "screen_within_limits": 2890,
+        "with_screen_record": 3028
+      },
+      "raw": {
+        "known": {
+          "flagged": 188,
+          "prs": 1661
+        },
+        "missing": {
+          "flagged": 49,
+          "prs": 1126
+        }
+      },
+      "standardized": {
+        "cells": 159,
+        "ci95": [
+          -11.040123336977906,
+          -3.657854286061652
+        ],
+        "diff_pp": -7.34898881151978,
+        "known_pct": 11.81239991628493,
+        "known_prs": 1140,
+        "missing_pct": 4.463411104765149,
+        "missing_prs": 1020,
+        "repos": 33
+      }
+    }
+  },
+  "fixed_cells": {
+    "excluded": {
+      "cells": 123,
+      "ci95": [
+        -2.4332089692310483,
+        1.2622299113690114
+      ],
+      "diff_pp": -0.5854895289310186,
+      "known_pct": 4.100766984866543,
+      "known_prs": 798,
+      "missing_pct": 3.5152774559355247,
+      "missing_prs": 950,
+      "repos": 22
+    },
+    "excluded_minus_inclusive": {
+      "cells": 123,
+      "ci95": [
+        3.07291929886974,
+        7.184473018560524
+      ],
+      "diff_pp": 5.128696158715132,
+      "known_pct": -5.365248888412457,
+      "known_prs": 798,
+      "missing_pct": -0.23655272969732433,
+      "missing_prs": 950,
+      "repos": 22
+    },
+    "inclusive": {
+      "cells": 123,
+      "ci95": [
+        -8.764337260720051,
+        -2.6640341145722495
+      ],
+      "diff_pp": -5.71418568764615,
+      "known_pct": 9.466015873279,
+      "known_prs": 1080,
+      "missing_pct": 3.75183018563285,
+      "missing_prs": 958,
+      "repos": 22
+    }
+  }
+}

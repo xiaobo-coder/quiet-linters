@@ -1,0 +1,4 @@
+3 ('agent', 'head on default branch, no merge commit')
+5 ('human', 'head on default branch, no merge commit')
+34 ('human', 'no merge base with default branch (history rewritten)')
+1 ('human', 'resolved:merge_commit_parent')

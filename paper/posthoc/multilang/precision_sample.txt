@@ -1,0 +1,155 @@
+===== ts 1838
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/prefer-readonly-parameter-types
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/no-empty-function
+['ts_ignore'] | // @ts-ignore
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+['biome_ignore'] | // biome-ignore lint/plugin: legacy spyOn usage
+['eslint_disable'] | /* eslint-disable @typescript-eslint/naming-convention */
+['biome_ignore'] | // biome-ignore lint/correctness/useExhaustiveDependencies: intentional
+['eslint_disable_next_line'] | // eslint-disable-next-line react-hooks/exhaustive-deps
+['eslint_disable_next_line'] | {/* eslint-disable-next-line react/no-danger */}
+['eslint_disable'] | /* eslint-disable no-useless-escape */
+['eslint_disable_next_line'] | // eslint-disable-next-line import-x/no-restricted-paths
+['ts_nocheck'] | // @ts-nocheck
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/no-explicit-any
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/no-explicit-any
+['eslint_disable_next_line'] | // eslint-disable-next-line react-hooks/exhaustive-deps
+['ts_expect_error'] | //@ts-expect-error missing vitest type
+['eslint_disable_next_line'] | // eslint-disable-next-line no-control-regex
+['eslint_disable_next_line'] | // eslint-disable-next-line react-hooks/exhaustive-deps
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/no-explicit-any
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/prefer-promise-reject-errors
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/no-explicit-any
+['ts_expect_error'] | // @ts-expect-error parital is fine
+['biome_ignore'] | // biome-ignore lint/suspicious/noExplicitAny: Feathers context extension
+['eslint_disable_next_line'] | // eslint-disable-next-line no-restricted-globals -- TODO: Migrate from describe blocks
+['ts_ignore'] | // @ts-ignore
+['ts_expect_error'] | // @ts-expect-error - testing undefined
+['biome_ignore'] | // biome-ignore lint/plugin: legacy spyOn usage
+['biome_ignore'] | // biome-ignore lint/suspicious/noExplicitAny: mocking fetch on globalThis requires any
+['eslint_disable_next_line'] | // eslint-disable-next-line @typescript-eslint/explicit-function-return-type
+['biome_ignore'] | // biome-ignore lint/suspicious/noExplicitAny: We need to use `any` type here
+===== js 1792
+['ts_ignore'] | // @ts-ignore
+['ts_expect_error'] | // @ts-expect-error — JS module, no declaration file
+['ts_ignore'] | // @ts-ignore
+['eslint_disable'] | /* eslint-disable */
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['ts_ignore'] | /** @ts-ignore @type {typeof __VLS_components.NumberFieldIncrement} */
+['ts_nocheck'] | // @ts-nocheck
+['eslint_disable_next_line'] | // eslint-disable-next-line no-unused-vars
+['ts_ignore'] | // @ts-ignore this is called in EventHubBufferedProducerClient via cast-to-any workaround
+['eslint_disable_next_line'] | // eslint-disable-next-line no-literal-metabase-strings -- Not a user facing string
+['eslint_disable_next_line'] | // eslint-disable-next-line local/code-no-any-casts
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['eslint_disable_next_line'] | // eslint-disable-next-line mui/material-ui-name-matches-component-name
+['ts_ignore'] | // @ts-ignore
+['ts_ignore'] | // @ts-ignore
+['eslint_disable_next_line'] | // eslint-disable-next-line react-hooks/exhaustive-deps
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['eslint_disable_next_line'] | // eslint-disable-next-line no-restricted-globals -- TODO: Migrate from describe blocks
+['ts_expect_error'] | // @ts-expect-error - TS doesn't recognize that require is used below
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['eslint_disable_next_line'] | // eslint-disable-next-line camelcase
+['eslint_disable_next_line'] | // eslint-disable-next-line camelcase
+['eslint_disable_next_line'] | // eslint-disable-next-line no-console
+['eslint_disable_next_line'] | // eslint-disable-next-line camelcase -- required by GitHub API
+['eslint_disable_next_line'] | // eslint-disable-next-line no-await-in-loop
+['eslint_disable_next_line'] | // eslint-disable-next-line camelcase
+['eslint_disable'] | /* eslint-disable no-console */
+['ts_ignore'] | // @ts-ignore
+===== go 2436
+['nolint'] | fmt.Fprintf(stderr, "gc workflow delete: %v\n", err) //nolint:errcheck // best-effort stderr
+['nolint'] | //nolint:errcheck,gosec // best-effort decode of optional discussion
+['nolint'] | data, err := os.ReadFile(path) //nolint:gosec // G304: path is constructed internally, not from user input
+['nolint'] | m.writeEvent(ev) //nolint:errcheck // best-effort persistence
+['nolint'] | //nolint:unused
+['nolint'] | //nolint:recvcheck // bubbletea pattern: value receivers for interface, pointer for pushState mutation
+['nosec'] | slog.Info(fmt.Sprintf("Successfully built container image: %s", imageName)) // #nosec G706 -- imageName is from our build process
+['nolint'] | if ps.PRS.Height == height { //nolint:staticcheck
+['nolint'] | } //nolint:modernize // ptr wraps non-zero values; new() only creates zero values
+['nolint'] | RunGC(c.Env, c.Dir, "stop", c.Dir) //nolint:errcheck
+['nolint'] | _ = tp.Shutdown(context.Background()) //nolint:errcheck
+['nolint'] | f, err := os.OpenFile(path, os.O_WRONLY|os.O_CREATE|os.O_APPEND, 0o600) //nolint:mnd
+['nolint'] | e := <-r.recorder.(*toolsevents.FakeRecorder).Events //nolint:forcetypeassert
+['nolint'] | md.Set(s, kv[i+1]) //nolint:gosec // G602 index bounded by len check
+['nolint'] | func NewCmdCreate(f *cmdutil.Factory, runF func(*CreateOptions) error) *cobra.Command { //nolint:gocyclo
+['nolint'] | if data, err := os.ReadFile(goMod); err == nil { //nolint:gosec // G304: path from traversal
+['nolint'] | return any(uint32(result)).(V), nil //nolint:errcheck,forcetypeassert // not needed
+['nolint'] | err = os.WriteFile(configPath, []byte(configContent), 0o600) //nolint:gofumpt
+['nolint'] | if f, err := os.OpenFile(nomsLock, os.O_RDWR, 0); err == nil { //nolint:gosec // controlled path
+['nosec'] | // #nosec G115 - Safe conversion as quota credits consumed value is expected to be within int32 range
+['nolint'] | cs.wg.Add(2) //nolint:mnd // Two goroutines for stdout and stderr.
+['nolint'] | func (c *Controller) RunInBashSession(_ context.Context, _ *ExecuteCodeRequest) error { //nolint:revive
+['nolint'] | database.CreateIssue(child) //nolint:errcheck // test setup
+['nolint'] | func (s *ManualCommitStrategy) HandleTurnEnd(ctx context.Context, state *SessionState) error { //nolint:unparam // error return is part of the hook co
+['nolint'] | return GenerationMetadata{}, nil //nolint:nilerr // Missing file means empty/new generation
+['nolint'] | res, err := client.Get(route) //nolint
+['nosec'] | resp, err := httpClient.Get(baseURL + infoPath) // #nosec G107 -- URL is built from the configured TEI base URL
+['nolint'] | go func() { //nolint:gosec // context.Background is intentional for retries in test
+['nolint'] | SpaceUxType:     model.SpaceUxType(invitePayload.SpaceUxType), // nolint:gosec
+['nolint'] | for _, tx := range newBlock.Data.Txs { //nolint:staticcheck
+===== java 2199
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unused")
+['suppress_warnings'] | @SuppressWarnings("unused")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("SameParameterValue")
+['suppress_warnings'] | @SuppressWarnings("rawtypes")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['checkstyle_off'] | // CHECKSTYLE.OFF: LineLength - generated code
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['nopmd'] | if (btn.getCommand() != a) { // NOPMD
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unused")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("SameParameterValue")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("FieldMayBeFinal")
+['suppress_warnings'] | @SuppressWarnings("unused")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("unchecked")
+['suppress_warnings'] | @SuppressWarnings("BooleanMethodIsAlwaysInverted")
+['nopmd'] | if (p.getComponentAt(iter) != c) { // NOPMD
+===== rust 1246
+['allow'] | #[allow(dead_code)] // fields read in tests, clippy can't trace pub(crate) API
+['allow'] | #[allow(clippy::derive_partial_eq_without_eq)]
+['allow'] | #[allow(dead_code, reason = "not used yet")]
+['allow'] | #![allow(clippy::needless_pass_by_value, clippy::unused_self)]
+['allow'] | #[allow(clippy::derive_partial_eq_without_eq)]
+['expect'] | #[expect(clippy::too_many_arguments, reason = "context initialization requires all fields")]
+['allow'] | #![allow(dead_code, unused_imports)]
+['allow'] | #[allow(dead_code)]
+['allow'] | #[allow(unused)]
+['allow'] | #[allow(unused, reason = "shared between build script and binaries")]
+['allow'] | #[allow(dead_code)]
+['allow'] | #[allow(dead_code)]
+['allow'] | #[allow(unreachable_code)]
+['allow'] | #[allow(unused_variables)] app: tauri::AppHandle<R>,
+['allow'] | #[allow(clippy::large_enum_variant)]
+['allow'] | #![allow(dead_code)]
+['allow'] | #[allow(dead_code)]
+['allow'] | #[allow(clippy::await_holding_lock)]
+['allow'] | #[allow(dead_code)]
+['allow'] | #![allow(clippy::allow_attributes)]
+['allow'] | #[allow(non_snake_case)]
+['allow'] | #[allow(missing_docs)]
+['allow'] | #[allow(clippy::large_enum_variant)]
+['allow'] | #[allow(static_mut_refs)]
+['allow'] | #[allow(clippy::too_many_arguments)]
+['allow'] | #[allow(clippy::unwrap_used)]
+['allow'] | #[allow(non_camel_case_types, reason = "matches Node.js error code naming")]
+['allow'] | #[allow(unused_imports)]
+['allow'] | #[allow(missing_docs)]
+['allow'] | #[allow(dead_code)]

@@ -1,0 +1,254 @@
+{
+ "items": [
+  {
+   "item_id": "A026",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Likely permits the long SQL statement."
+  },
+  {
+   "item_id": "A027",
+   "Q1_genuine_suppression": "N",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Inside a docstring; apparent intent is to allow regex backslashes."
+  },
+  {
+   "item_id": "A028",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Deliberate access to an internal attribute."
+  },
+  {
+   "item_id": "A029",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Appears to provide a no-op replacement for the imported module."
+  },
+  {
+   "item_id": "A030",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely an external typing or re-export compatibility issue."
+  },
+  {
+   "item_id": "A031",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "Y",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "SDK model pattern suggests generated code; conditional Pydantic version compatibility."
+  },
+  {
+   "item_id": "A032",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely typing limitations around dynamic pytest markers."
+  },
+  {
+   "item_id": "A033",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "C",
+   "notes": "Test deliberately passes None despite an argument-type mismatch."
+  },
+  {
+   "item_id": "A034",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "Expected dictionary type and suppressed diagnostic are not shown."
+  },
+  {
+   "item_id": "A035",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely an upstream generic Context export typing issue."
+  },
+  {
+   "item_id": "A036",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Short blocking sleep used for test timing."
+  },
+  {
+   "item_id": "A037",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "block",
+   "Q5_reason": "B",
+   "notes": "Own-line directive permits the following internal helper access."
+  },
+  {
+   "item_id": "A038",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "JSON list element types are unknown; subsequent guards validate them. Uses a Pyright diagnostic name."
+  },
+  {
+   "item_id": "A039",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "file_level",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "file",
+   "Q5_reason": "D",
+   "notes": "Blanket Ruff file suppression; motivation is not shown."
+  },
+  {
+   "item_id": "A040",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Import follows environment configuration."
+  },
+  {
+   "item_id": "A041",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Runtime patch removes abstract methods, which static analysis cannot see."
+  },
+  {
+   "item_id": "A042",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Naming-style suppression appears redundant: the shown function name is snake_case."
+  },
+  {
+   "item_id": "A043",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Allows a long SQL statement."
+  },
+  {
+   "item_id": "A044",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Unused import appears to test SDK import compatibility."
+  },
+  {
+   "item_id": "A045",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "Argument types and suppressed diagnostic are not shown."
+  },
+  {
+   "item_id": "A046",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Local import explicitly avoids a circular import."
+  },
+  {
+   "item_id": "A047",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Likely permits direct testing of a private method; exact diagnostic is unspecified."
+  },
+  {
+   "item_id": "A048",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "Exception alias definition and suppressed diagnostic are not shown."
+  },
+  {
+   "item_id": "A049",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Synchronous file access used for a small write in an async test."
+  },
+  {
+   "item_id": "A050",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Optional dependency may be absent from the analysis environment or lack usable typing."
+  }
+ ]
+}

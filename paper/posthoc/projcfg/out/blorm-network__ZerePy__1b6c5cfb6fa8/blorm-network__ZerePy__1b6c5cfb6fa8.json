@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-2839342730-8-101",
+  "file": "src/connections/solana_connection.py",
+  "line": 8,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "a-4067148231-67-99",
+  "file": "opendbc/can/_types.py",
+  "line": 67,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "B903"
+  ]
+ },
+ {
+  "id": "a-4067148231-51-124",
+  "file": "opendbc/can/_types.py",
+  "line": 51,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "A002"
+  ]
+ },
+ {
+  "id": "a-4067148231-82-138",
+  "file": "opendbc/can/_types.py",
+  "line": 82,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "B903"
+  ]
+ }
+]

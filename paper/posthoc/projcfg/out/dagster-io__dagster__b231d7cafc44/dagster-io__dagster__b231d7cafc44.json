@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-4101589152-1017-119",
+  "file": "python_modules/dagster/dagster/_core/definitions/run_status_sensor_definition.py",
+  "line": 1017,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

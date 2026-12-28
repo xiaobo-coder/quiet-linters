@@ -1,0 +1,16 @@
+D001	S	caplog annotated as object; works at runtime, the annotation is just wrong
+D002	S	str passed where SpaceStorage enum expected; str-valued enum likely works at runtime
+D003	F	Custom vector type defines dim; checker sees only the base TypeEngine
+D004	S	caplog annotated as object; works at runtime, the annotation is just wrong
+D005	F	_tg type inferred from asyncio branch; anyio task group has cancel_scope
+D006	F	alembic-postgresql-enum plugin registers op.sync_enum_values dynamically
+D007	F	parse_obj_as accepts typing special forms at runtime
+D008	F	all(isinstance) narrowing is not understood by mypy; the call is correct
+D009	S	Runtime variable used in annotation; fine at runtime, not a valid static type
+D010	S	Setting col_offset on ast.Expression works at runtime; stubs lack it
+D011	U	Cannot tell whether task_type is always set before this call
+D012	S	Standard fallback class definition when the optional import fails
+D013	S	Untyped decorator only matters for typing; no runtime effect
+D014	S	Runtime variable used as type parameter; fine at runtime
+D015	F	parse_obj_as accepts typing special forms at runtime
+D016	F	The None case is handled earlier; .get on a missing key returns None, which is handled

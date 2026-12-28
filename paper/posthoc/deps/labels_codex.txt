@@ -1,0 +1,16 @@
+D001	S	The broad object annotation hides the pytest fixture’s at_level method.
+D002	U	The excerpt leaves storage validation and duplicate_repo’s handling of raw strings unclear.
+D003	U	Whether dim exists depends on the left operand’s concrete SQLAlchemy type.
+D004	S	The object annotation hides the log capture fixture’s at_level method.
+D005	F	The fallback branch constructs an AnyIO task group, which exposes cancel_scope.
+D006	U	Runtime availability depends on whether Alembic loads the extension that registers this operation.
+D007	S	Pydantic accepts Optional[Any] at runtime. The static signature expects a class.
+D008	F	The element-wise check establishes that every item passed to retrieve_chunk_spans is a Chunk.
+D009	S	The dynamically supplied model class is valid in a runtime union annotation.
+D010	S	AST nodes allow custom attributes outside Expression’s declared fields.
+D011	R	If task_type is None, calling model_validate raises AttributeError.
+D012	F	The fallback defines TracingProcessor only when the import fails.
+D013	S	The warning concerns mypy losing the fixture’s signature through the decorator.
+D014	S	The generic uses a runtime model class where mypy requires a static type argument.
+D015	S	Pydantic accepts Optional[Any] at runtime. The static signature expects a class.
+D016	S	Dictionary lookup accepts any hashable key, and the following guard rejects unsupported providers.

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "a-4165521168-12-125",
+  "file": "mlx_vlm/models/sam3_1/sam_components.py",
+  "line": 12,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "a-4165521168-13-134",
+  "file": "mlx_vlm/models/sam3_1/__init__.py",
+  "line": 13,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F401"
+  ]
+ }
+]

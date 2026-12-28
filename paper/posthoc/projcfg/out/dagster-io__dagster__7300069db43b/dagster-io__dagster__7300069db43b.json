@@ -1,0 +1,17 @@
+[
+ {
+  "id": "h-2391963504-374-56",
+  "file": "python_modules/libraries/dagster-components/dagster_components_tests/integration_tests/test_dbt_project.py",
+  "line": 374,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "arg-type"
+  ]
+ }
+]

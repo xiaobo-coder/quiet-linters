@@ -1,0 +1,30 @@
+[
+ {
+  "id": "a-3431361996-22-103",
+  "file": "sustainability/ctrl_compliance_dashboard.py",
+  "line": 22,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ },
+ {
+  "id": "a-3431361996-29-141",
+  "file": "sustainability/ctrl_compliance_dashboard.py",
+  "line": 29,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

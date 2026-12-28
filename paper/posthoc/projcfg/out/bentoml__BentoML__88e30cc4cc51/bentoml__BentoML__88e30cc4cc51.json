@@ -1,0 +1,18 @@
+[
+ {
+  "id": "a-2867739342-14-160",
+  "file": "src/_bentoml_sdk/images.py",
+  "line": 14,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found",
+   "import-untyped"
+  ]
+ }
+]

@@ -1,0 +1,101 @@
+pr_id,file,line,kinds
+3943439214,tests/unit/server/test_websocket_manager.py,"await manager.connect(websocket=ws1, zone_id=""zone1"", connection_id=""conn1"")  # type: ignore",type_ignore
+4047236510,speakeasy/engines/unicorn_eng.py,return self.emu.mem_regions()  # type: ignore[union-attr],type_ignore
+4002320518,tests/data_validation/test_data_validation.py,# pylint: disable=too-many-public-methods,pylint
+3783776576,core/src/drivers/plugins/python/shared/buffer_types.py,_buffer_types_instance = None  # pylint: disable=C0103,pylint
+4124502081,tests/qos/test_voq_counter.py,from tests.common.fixtures.duthost_utils import dut_qos_maps                               # noqa: F401,noqa
+3990514145,src/nexus/cli/commands/server.py,nx.agent_id = agent_id  # type: ignore[attr-defined]  # allowed,type_ignore
+3981373200,tests/pytest/test_otel_async_context.py,"tg.create_task(task_with_span(""Z""))  # type: ignore[attr-defined]",type_ignore
+4119654174,src/ai/backend/manager/api/gql/vfolder.py,"@gql_field(description=""The vfolder of this entity."")  # type: ignore[misc]",type_ignore
+3898031873,python/instrumentation/openinference-instrumentation-pipecat/tests/test_observer.py,frame.tool_call_id = None  # type: ignore[assignment],type_ignore
+3822952099,tests/test_list_response.py,def from_response(  # type: ignore[override],type_ignore
+3244510942,src/levanter/utils/ray_utils.py,except Exception:  # noqa: BLE001 – best-effort conversion only,noqa
+3598570056,backend/core/base/database/manager/download/read.py,"_session: Session = None,  # type: ignore",type_ignore
+3552378003,tests/hashers/test_argon2.py,argon2_hasher.check_needs_rehash(invalid_value)  # type: ignore[arg-type],type_ignore
+3954821193,src/nexus/core/nexus_fs.py,def initialize_semantic_search(self) -> Any:  # type: ignore[override],type_ignore
+4049876327,tests/unit/pipelex/cli/test_pipe_cmd.py,"assert result.steps[0].pipe_code == ""step_one""  # type: ignore[attr-defined]",type_ignore
+3991188486,src/inspect_ai/scorer/_math.py,"implicit_multiplication_application,  # type: ignore",type_ignore
+3515191174,src/iPhoto/gui/ui/widgets/photo_map_view.py,"def paintEvent(self, event: QPaintEvent) -> None:  # type: ignore[override]",type_ignore
+3983655867,plugins/hal-voice/scripts/hal-voice.py,return random.choice(candidates)  # noqa: S311 standard-pseudo-random,noqa
+4074809455,tldw_Server_API/app/core/DB_Management/ChaChaNotes_DB.py,"raise SchemaError(f""Unexpected error migrating to V39 for '{self._SCHEMA_NAME}': {e}"") from e  # noqa: TRY003",noqa
+4118955838,testing/python/transform/test_tilelang_transform_lower_shared_barrier.py,"mbars = T.alloc_barrier([1, 1, 128, 128])  # noqa: F841",noqa
+3960918248,libs/deepagents/tests/unit_tests/backends/test_composite_backend_async.py,"async def aexecute(self, command: str, *, timeout: int | None = None) -> ExecuteResponse:  # noqa: ASYNC109",noqa
+4154937602,sky/users/permission.py,except Exception as e:  # pylint: disable=broad-except,pylint
+4132282022,src/robotocore/providers/moto_bridge.py,def files(self):  # type: ignore[override],type_ignore
+4078612492,maverick_mcp/providers/finnhub_data.py,"ttl: int | None = None,  # noqa: ARG002",noqa
+4086524785,sphinx_needs/filter_common.py,"return lambda need, _f=expr.id: bool(_get_field(need, _f))  # type: ignore[misc]",type_ignore
+4139217162,src/whisper_key/http_trigger.py,self._server.state_manager = self.state_manager  # type: ignore[attr-defined],type_ignore
+3257306298,src/meltano/core/job_state.py,"from sqlalchemy.orm import Mapped, mapped_column  # noqa: TC002",noqa
+4061446960,tldw_Server_API/app/core/DB_Management/Workflows_DB.py,with self.backend.transaction() as conn:  # type: ignore[union-attr],type_ignore
+3286687151,tests/models/registry.py,"# ""LlamaForCausalLMEagle3"": _HfExamplesInfo(""AngelSlim/Qwen3-8B_eagle3"",  # noqa: E501",noqa
+3119003442,api/core/providers/cerebras/cerebras_provider_test.py,request = cerebras_provider._build_request(  # pyright: ignore [reportPrivateUsage],pyright_ignore
+4037925749,tldw_Server_API/app/core/Agent_Client_Protocol/sandbox_runner_client.py,import subprocess  # nosec B404 - controlled fallback to local ssh-keygen binary,nosec
+4065904277,ddtrace/contrib/internal/azure_durable_functions/patch.py,from azure.durable_functions.decorators import durable_app  # noqa: F401,noqa
+3908452143,nanobot/llm/embeddings.py,raise last_error  # type: ignore[misc],type_ignore
+3102010652,src/simulation/replay.py,import yaml  # type: ignore,type_ignore
+3575445682,tests/test_cooler_mode.py,"hass: HomeAssistant, setup_comp_1  # noqa: F811",noqa
+4003789225,libs/mng_claude_zygote/imbue/mng_claude_zygote/event_watcher_test.py,settings.poll_interval = 10  # type: ignore[misc],type_ignore
+3147445119,alpha_factory_v1/demos/self_healing_repo/agent_selfheal_entrypoint.py,# mypy: ignore-errors,mypy_file_ignore
+3646034613,src/bedrock_agentcore_starter_toolkit/operations/observability/trace_processor.py,except Exception:  # nosec B112  # Skip malformed logs gracefully,nosec
+3954283145,src/nexus/ipc/delivery.py,assert self._hot_publisher is not None  # noqa: S101,noqa
+3993447117,tests/mcp/test_mcp_util.py,server._needs_approval_policy = require_approval  # type: ignore[assignment],type_ignore
+3141112607,autogpt_platform/backend/backend/blocks/mcp/test_mcp.py,block._call_mcp_tool = mock_call  # type: ignore,type_ignore
+3678089413,src/iPhoto/gui/ui/controllers/detail_ui_controller.py,def run(self):  # type: ignore[override],type_ignore
+3425726243,libs/sdk-py/tests/test_client_stream.py,async def __aiter__(self):  # type: ignore[override],type_ignore
+4017280249,custom_components/securitas/log_filter.py,except Exception:  # noqa: BLE001,noqa
+3057663648,airbyte-ci/connectors/connectors_qa/src/connectors_qa/checks/version.py,import semver  # type: ignore,type_ignore
+3927156027,vllm_mlx/memory_cache.py,"QuantizedKVCache as _QKVCache,  # noqa: N812",noqa
+3712379561,src/nexus/core/nexus_fs_mounts.py,self.metadata.put(meta)  # type: ignore[attr-defined],type_ignore
+4155961296,test/unit/test_analyze_gsc.py,"url='https://api.google.com', code=403, msg='Forbidden', hdrs=None, fp=None  # type: ignore",type_ignore
+2974541133,examples/custom_flow_script.py,from my_flow.main import MyFlow  # noqa: E402,noqa
+3933163014,cascadeflow/integrations/openclaw/openai_server.py,server: OpenClawOpenAIServer = self.server.openclaw_server  # type: ignore[attr-defined],type_ignore
+3894911216,src/nexus/server/api/v2/routers/consolidation.py,"llm_provider=llm_provider,  # type: ignore[arg-type]",type_ignore
+3937032797,etl/version_tracker.py,"path_to_script = paths.STEP_DIR / ""graph"" / namespace / version / name  # type: ignore",type_ignore
+3955100069,src/nexus/rebac/manager.py,"ConsistencyMode,  # noqa: F401 — re-exported for rebac_service + tests",noqa
+3972465203,py3plex/runtime/capabilities.py,except Exception:  # noqa: BLE001,noqa
+3650722943,src/nexus/cli/commands/skills.py,result = nx.skills_create_from_file(  # type: ignore[attr-defined],type_ignore
+3907598863,tests/integration_tests/text/test_stream_generate.py,from celeste.providers.google.auth import GoogleADC  # noqa: E402,noqa
+3148266355,tests/test_experience_launcher.py,)  # type: ignore[misc],type_ignore
+3428646386,tests/test_poly_ops.py,assert coeffs.axes[0] == axis.resize(coeffs.array.shape[0])  # type: ignore[union-attr],type_ignore
+3351789430,tests/test_files/test_parsing/test_advanced.py,"parsed[""equations""]['""(U|e|k|epsilon).*""'][1],  # type: ignore[arg-type]",type_ignore
+4167435787,webnovel-writer/dashboard/routers/skills.py,except Exception as exc:  # noqa: BLE001,noqa
+4174766195,train_gpt_frontier_mainline.py,except Exception as exc:  # noqa: BLE001,noqa
+3728721488,open_rag_eval/run_query_generation.py,"from open_rag_eval.cli import main as cli_main  # pylint: disable=import-outside-toplevel,cyclic-import",pylint
+4133332194,test/test_relay.py,import torch.onnx._internal.exporter._core  # noqa: F401,noqa
+3365712491,dpgen_venv/lib/python3.12/site-packages/pip/_internal/commands/install.py,""", "".join(r.name for r in build_failures)  # type: ignore",type_ignore
+4102156371,zavod/zavod/cli/__init__.py,"from zavod.cli import etl as _etl  # noqa: E402, F401",noqa
+3871476046,tests/test_xai_optional_dependency.py,from_xai(object())  # type: ignore[arg-type],type_ignore
+4122915805,torch/_inductor/fx_passes/spmd_check.py,parts.append(str(extract_fn(v)))  # type: ignore[operator],type_ignore
+3722289479,src/nexus/remote/async_client.py,return result  # type: ignore[no-any-return],type_ignore
+4077714654,libs/partners/joy/langchain_joy/verifier.py,"response = client.request(method, url, headers=headers, **kwargs)  # type: ignore[arg-type]",type_ignore
+4091942666,src/inspect_evals/gravrail/gravrail.py,from model2vec import StaticModel  # type: ignore[import-not-found],type_ignore
+4183058790,src/ai/backend/manager/api/gql/model_card/types.py,"def __init__(self, *args, count: int, **kwargs) -> None:  # type: ignore[no-untyped-def]",type_ignore
+4078755074,pandas/core/array_algos/quantile.py,"na_value=na_value.view(""i8""),  # type: ignore[union-attr, arg-type]",type_ignore
+4133983621,python_modules/dagster/dagster_tests/core_tests/resource_tests/pythonic_resources/test_nesting.py,"assert ""inner"" in outer_default._nested_resources  # type: ignore",type_ignore
+3281825385,test_exceptions.py,except Exception:  # pylint: disable=broad-exception-caught,pylint
+3997307076,src/cvxpylayers/torch/cvxpylayer.py,"primal, dual, _, solver_data = _CvxpyLayer.apply(  # type: ignore[misc]",type_ignore
+3766189194,jellyfin_apiclient_python/openapi/compat.py,"flags=__future__.annotations.compiler_flag,  # type: ignore[name-defined]",type_ignore
+3810435830,tests/test_domain_randomization.py,"env,  # type: ignore[arg-type]",type_ignore
+3093546959,src/utils/config.py,except Exception as exc:  # noqa: BLE001,noqa
+4116053926,src/_pytask/logging.py,def __init__(  # noqa: PLR0913,noqa
+3297870390,weave/trace/trace_sentry.py,ExcInfo = Any  # type: ignore,type_ignore
+3840839431,sdk/python/feast/type_map.py,val=[bool(e) for e in value]  # type: ignore,type_ignore
+3551938288,py3plex/algorithms/network_classification/label_propagation.py,labels = labels.todense()  # type: ignore[union-attr],type_ignore
+3958334985,nemo_skills/dataset/emergent_tts/prepare.py,import numpy as np  # noqa: F401,noqa
+3911620602,dev/clint/tests/rules/test_do_not_disable.py,"# noqa: B006, F821",noqa
+4019085133,codeflash/optimization/function_optimizer.py,"data[""tool""][""codeflash""][""module-root""] = relative_root  # type: ignore[index]",type_ignore
+3336069239,app/helper/redis_helper.py,return self.deserialize(value)  # noqa,noqa
+3913296206,src/realtime/tests/test_channel.py,channel._rejoin = fake_rejoin  # type: ignore[method-assign],type_ignore
+3985319659,eng/scripts/migrate_setup_py_to_pyproject.py,"exec(code, global_vars, local_vars)  # nosec",nosec
+3803686776,src/shotgun/codebase/benchmarks/formatters/json_formatter.py,"runs_list: list[dict[str, object]] = data[""runs""]  # type: ignore[assignment]",type_ignore
+4031546771,ee/api/agentic_provisioning/test/test_signature.py,django_request._read_started = False  # type: ignore[attr-defined],type_ignore
+3909768463,trigger/acl/tools.py,"line = line.spit(""%%ERROR%%"")[1]  # noqa: PLW2901",noqa
+4004596108,pixelmatch/contrib/PIL.py,"for sublist in pil_img.convert(""RGBA"").getdata()  # type: ignore[attr-defined]",type_ignore
+4010239426,pipelex/plugins/linkup/linkup_search_worker.py,"depth=depth_value,  # type: ignore[arg-type]",type_ignore
+3082784109,src/crewai/knowledge/storage/pgvector_knowledge_storage.py,Vector = VectorType  # type: ignore,type_ignore
+4098538360,lib/iris/src/iris/cluster/controller/service.py,return provider.get_cluster_status()  # type: ignore[union-attr],type_ignore
+4076974695,tests/security/test_setup_security.py,import openjarvis_rust  # noqa: F401,noqa
+3959811780,pylabrobot/arms/precise_flex/precise_flex_backend_tests.py,"await self.backend.drop_resource(""invalid"")  # type: ignore",type_ignore
+3782751176,src/nexus/core/nexus_fs_search.py,"""size"": len(self.backend.read_content(mem.content_hash).unwrap()),  # type: ignore[attr-defined]",type_ignore
+4105059587,lib/iris/src/iris/cluster/platform/gcp.py,return service.get_local_slices(managed_labels)  # type: ignore[return-value],type_ignore
+3095753857,alpha_factory_v1/utils/env.py,except Exception:  # noqa: BLE001 - any import/parsing error falls back,noqa

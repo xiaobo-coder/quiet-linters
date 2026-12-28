@@ -1,0 +1,77 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "item_id",
+     "Q1_genuine_suppression",
+     "Q1b_generated_or_vendored",
+     "Q2_tool",
+     "Q3_rule_code_given",
+     "Q4_scope",
+     "Q5_reason",
+     "notes"
+    ],
+    "properties": {
+     "item_id": {
+      "type": "string"
+     },
+     "Q1_genuine_suppression": {
+      "type": "string",
+      "enum": [
+       "Y",
+       "N",
+       "?"
+      ]
+     },
+     "Q1b_generated_or_vendored": {
+      "type": "string",
+      "enum": [
+       "Y",
+       "N",
+       "?"
+      ]
+     },
+     "Q2_tool": {
+      "type": "string"
+     },
+     "Q3_rule_code_given": {
+      "type": "string",
+      "enum": [
+       "Y",
+       "N"
+      ]
+     },
+     "Q4_scope": {
+      "type": "string",
+      "enum": [
+       "line",
+       "block",
+       "file"
+      ]
+     },
+     "Q5_reason": {
+      "type": "string",
+      "enum": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ]
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

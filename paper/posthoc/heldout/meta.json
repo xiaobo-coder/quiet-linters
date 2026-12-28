@@ -1,0 +1,215 @@
+{
+ "repos": [
+  {
+   "agent": 585,
+   "bot": 2,
+   "head": "642ed7523ee85c67c44a621691a3d8b3c4fd206c",
+   "human": 14,
+   "in_window": 601,
+   "no_py_line_agent": 174,
+   "no_py_line_human": 4,
+   "repo": "nomadkaraoke/karaoke-gen",
+   "status": "done"
+  },
+  {
+   "agent": 2261,
+   "bot": 1243,
+   "boundary": 1,
+   "head": "b938c0a704c665ad29d5da0337c01d6bef269e84",
+   "human": 746,
+   "in_window": 4251,
+   "no_py_line_agent": 570,
+   "no_py_line_human": 249,
+   "repo": "PolicyEngine/policyengine-us",
+   "status": "done"
+  },
+  {
+   "head": "1b6ffad4551da1eef1f2ca6ec254e9dd1816b002",
+   "repo": "incidentfox/incidentfox",
+   "status": "done"
+  },
+  {
+   "agent": 181,
+   "head": "1ae22a27e211ba62e510d6fa678e2f72f881622c",
+   "human": 809,
+   "in_window": 992,
+   "no_py_line_agent": 19,
+   "no_py_line_human": 82,
+   "other_ai": 2,
+   "repo": "tradingstrategy-ai/web3-ethereum-defi",
+   "status": "done"
+  },
+  {
+   "agent": 1428,
+   "bot": 772,
+   "head": "5ac487d9c651065dba5c5f19cd4264db204fc590",
+   "human": 3156,
+   "in_window": 5550,
+   "no_py_line_agent": 551,
+   "no_py_line_human": 1354,
+   "other_ai": 194,
+   "repo": "polarsource/polar",
+   "status": "done"
+  },
+  {
+   "agent": 76,
+   "bot": 46,
+   "head": "6d71109086ca53fe92f0966636062b38ddcbf23b",
+   "human": 1827,
+   "in_window": 1956,
+   "no_py_line_agent": 70,
+   "no_py_line_human": 1506,
+   "other_ai": 7,
+   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
+   "status": "done"
+  },
+  {
+   "agent": 636,
+   "bot": 1842,
+   "head": "aaf9f0f0f2ede8f966d7f9610f870b768768f4e9",
+   "human": 533,
+   "in_window": 3013,
+   "no_py_line_agent": 88,
+   "no_py_line_human": 124,
+   "other_ai": 2,
+   "repo": "homeassistant-ai/ha-mcp",
+   "status": "done"
+  },
+  {
+   "agent": 398,
+   "bot": 41,
+   "head": "96d6cd083b2006ec540da0beb1a105120c290fba",
+   "human": 232,
+   "in_window": 695,
+   "no_py_line_agent": 289,
+   "no_py_line_human": 168,
+   "other_ai": 24,
+   "repo": "quay/quay",
+   "status": "done"
+  },
+  {
+   "agent": 92,
+   "head": "bd09d959514c34e72a33c24663b5946682b656ec",
+   "human": 86,
+   "in_window": 178,
+   "no_py_line_agent": 84,
+   "no_py_line_human": 75,
+   "repo": "mattermost/docs",
+   "status": "done"
+  },
+  {
+   "agent": 719,
+   "bot": 39,
+   "head": "c5d930d5b8b1ec6df61e2d78a7e6eeb934ec7e57",
+   "human": 659,
+   "in_window": 1417,
+   "no_py_line_agent": 387,
+   "no_py_line_human": 371,
+   "repo": "xr843/fojin",
+   "status": "done"
+  },
+  {
+   "agent": 439,
+   "bot": 163,
+   "head": "15b23c11407c26246d0c24af215f7849dfd94583",
+   "human": 225,
+   "in_window": 827,
+   "no_py_line_agent": 158,
+   "no_py_line_human": 75,
+   "repo": "PlanExeOrg/PlanExe",
+   "status": "done"
+  },
+  {
+   "agent": 1496,
+   "bot": 26,
+   "head": "8c06f75b4f296470af11f099ae880715e1b79d8b",
+   "human": 317,
+   "in_window": 1839,
+   "no_py_line_agent": 327,
+   "no_py_line_human": 37,
+   "repo": "igerber/diff-diff",
+   "status": "done"
+  },
+  {
+   "agent": 19,
+   "head": "c2a7cfd4645194de079bbfe8e4f0bc18c7cde2db",
+   "in_window": 19,
+   "no_py_line_agent": 9,
+   "repo": "Alfanous-team/alfanous",
+   "status": "done"
+  },
+  {
+   "head": "3aaff18c056de7cbe8f5b0a3e1e6e7e7895f544e",
+   "repo": "circuit-synth/circuit-synth",
+   "status": "done"
+  },
+  {
+   "agent": 404,
+   "bot": 70,
+   "head": "821155aa201a7a84f1e1f05ac1cf5799b4ca1acf",
+   "human": 982,
+   "in_window": 1467,
+   "no_py_line_agent": 163,
+   "no_py_line_human": 281,
+   "other_ai": 11,
+   "repo": "doobidoo/mcp-memory-service",
+   "status": "done"
+  },
+  {
+   "agent": 358,
+   "bot": 31,
+   "boundary": 1,
+   "head": "bf86a0ec3fe578ff6695c03e70e26f75a6558559",
+   "human": 138,
+   "in_window": 528,
+   "no_py_line_agent": 115,
+   "no_py_line_human": 41,
+   "repo": "mbailey/voicemode",
+   "status": "done"
+  },
+  {
+   "agent": 588,
+   "bot": 41,
+   "head": "4862b27832410fbf040fa6b9d76f7f331e946637",
+   "human": 1012,
+   "in_window": 1652,
+   "no_py_line_agent": 98,
+   "no_py_line_human": 470,
+   "other_ai": 11,
+   "repo": "ai-shifu/ai-shifu",
+   "status": "done"
+  },
+  {
+   "agent": 22,
+   "head": "d1ab031be4ccc113971f76a45898278eb96749fe",
+   "human": 325,
+   "in_window": 347,
+   "no_py_line_agent": 10,
+   "no_py_line_human": 124,
+   "repo": "AJaySi/ALwrity",
+   "status": "done"
+  },
+  {
+   "agent": 60,
+   "head": "52ad6a15ff32e11c4b4e3b7f99a3c0abb463127f",
+   "human": 22,
+   "in_window": 82,
+   "no_py_line_agent": 4,
+   "no_py_line_human": 4,
+   "repo": "talmolab/sleap",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "5e6483c1a052b4c7c3b45d324c8f23646fb9e274",
+   "human": 2,
+   "in_window": 3,
+   "repo": "mindspore-lab/mindnlp",
+   "status": "done"
+  }
+ ],
+ "window": [
+  "2026-04-01",
+  "2026-11-30"
+ ]
+}

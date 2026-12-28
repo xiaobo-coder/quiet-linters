@@ -1,0 +1,32 @@
+[
+ {
+  "id": "h-2411811233-159-42",
+  "file": "src/bespokelabs/curator/blocks/simplestrat.py",
+  "line": 159,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "E501"
+  ]
+ },
+ {
+  "id": "h-2411811233-132-43",
+  "file": "src/bespokelabs/curator/blocks/simplestrat.py",
+  "line": 132,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "E501"
+  ]
+ }
+]

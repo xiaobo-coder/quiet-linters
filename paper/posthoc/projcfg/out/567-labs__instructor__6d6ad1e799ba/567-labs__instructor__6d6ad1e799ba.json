@@ -1,0 +1,28 @@
+[
+ {
+  "id": "a-3210532278-251-145",
+  "file": "instructor/cache/__init__.py",
+  "line": 251,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "a-3210532278-256-180",
+  "file": "instructor/patch.py",
+  "line": 256,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

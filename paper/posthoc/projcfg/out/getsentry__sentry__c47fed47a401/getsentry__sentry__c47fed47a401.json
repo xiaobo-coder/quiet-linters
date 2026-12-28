@@ -1,0 +1,28 @@
+[
+ {
+  "id": "a-3377098712-28-123",
+  "file": "tests/sentry/testutils/thread_leaks/test_pytest.py",
+  "line": 28,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "pyproject.toml:1:1: error: Error importing plugin \"pydantic.mypy\": No module named 'pydantic'  [misc]\n",
+  "kept_unused": null,
+  "rm_rc": 2,
+  "rm_err": "pyproject.toml:1:1: error: Error importing plugin \"pydantic.mypy\": No module named 'pydantic'  [misc]\n",
+  "rm_codes": null
+ },
+ {
+  "id": "a-3377098712-121-169",
+  "file": "tests/sentry/testutils/thread_leaks/test_pytest.py",
+  "line": 121,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "pyproject.toml:1:1: error: Error importing plugin \"pydantic.mypy\": No module named 'pydantic'  [misc]\n",
+  "kept_unused": null,
+  "rm_rc": 2,
+  "rm_err": "pyproject.toml:1:1: error: Error importing plugin \"pydantic.mypy\": No module named 'pydantic'  [misc]\n",
+  "rm_codes": null
+ }
+]

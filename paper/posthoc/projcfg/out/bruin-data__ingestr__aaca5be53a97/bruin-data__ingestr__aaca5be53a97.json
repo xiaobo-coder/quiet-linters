@@ -1,0 +1,47 @@
+[
+ {
+  "id": "h-2548639363-4-47",
+  "file": "ingestr/src/smartsheets/__init__.py",
+  "line": 4,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ },
+ {
+  "id": "h-2548639363-6-48",
+  "file": "ingestr/tests/unit/test_smartsheets.py",
+  "line": 6,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ },
+ {
+  "id": "h-2548639363-5-49",
+  "file": "ingestr/tests/unit/test_smartsheets.py",
+  "line": 5,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ }
+]

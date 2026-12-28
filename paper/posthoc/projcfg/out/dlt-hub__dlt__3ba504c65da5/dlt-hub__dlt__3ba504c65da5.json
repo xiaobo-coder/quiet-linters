@@ -1,0 +1,17 @@
+[
+ {
+  "id": "h-2617719726-42-57",
+  "file": "dlt/helpers/studio/runner.py",
+  "line": 42,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "mypy.ini: [mypy]: python_version: Python 3.9 is not supported (must be 3.10 or higher)\n",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "mypy.ini: [mypy]: python_version: Python 3.9 is not supported (must be 3.10 or higher)\n",
+  "rm_codes": [
+   "arg-type"
+  ]
+ }
+]

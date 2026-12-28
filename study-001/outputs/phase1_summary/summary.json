@@ -1,0 +1,2552 @@
+{
+ "ALL": {
+  "prs": 43694,
+  "repos": 4160,
+  "patch_incomplete_share": 0.0575,
+  "pr_adds_sa": {
+   "est": 0.1279,
+   "lo": 0.113,
+   "hi": 0.1441,
+   "n": 43694,
+   "repos": 4160
+  },
+  "added_sa_total": 43488,
+  "added_py_kloc": 24220.6,
+  "added_sa_per_kloc": 1.795,
+  "broad_share_of_added": {
+   "est": 0.183,
+   "lo": 0.1309,
+   "hi": 0.2505,
+   "n": 43488,
+   "repos": 1190
+  },
+  "blanket_share_of_added": {
+   "est": 0.164,
+   "lo": 0.1177,
+   "hi": 0.2271,
+   "n": 43488,
+   "repos": 1190
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0212,
+   "lo": 0.0115,
+   "hi": 0.0346,
+   "n": 43488,
+   "repos": 1190
+  },
+  "added_in_new_files_share": 0.3958,
+  "added_by_kind": {
+   "noqa": 17949,
+   "ruff_file_noqa": 247,
+   "type_ignore": 20504,
+   "mypy_file_ignore": 35,
+   "pyright_ignore": 2024,
+   "pylint": 1811,
+   "nosec": 918
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.0362,
+   "lo": 0.023,
+   "hi": 0.0546,
+   "n": 43694,
+   "repos": 4160
+  },
+  "pr_removes_sa": {
+   "est": 0.0467,
+   "lo": 0.0357,
+   "hi": 0.064,
+   "n": 43694,
+   "repos": 4160
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0405,
+   "lo": 0.0305,
+   "hi": 0.0557,
+   "n": 43694,
+   "repos": 4160
+  },
+  "removed_sa_total": 21402,
+  "removed_by_file_deletion_total": 4963,
+  "removed_before_head_total": 9767,
+  "gross_added_sa_total": 59325,
+  "pr_config_weakening_lines": {
+   "est": 0.02,
+   "lo": 0.0154,
+   "hi": 0.0266,
+   "n": 43694,
+   "repos": 4160
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.6048,
+   "lo": 0.5567,
+   "hi": 0.6487,
+   "n": 5589,
+   "repos": 1190
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.6708,
+   "lo": 0.63,
+   "hi": 0.7065,
+   "n": 38105,
+   "repos": 3948
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.048,
+   "lo": 0.0353,
+   "hi": 0.0636,
+   "n": 5589,
+   "repos": 1190
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.4208,
+   "lo": 0.3569,
+   "hi": 0.4852,
+   "n": 5589,
+   "repos": 1190
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0098,
+   "lo": 0.0066,
+   "hi": 0.0136,
+   "n": 5589,
+   "repos": 1190
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.0349,
+   "lo": 0.0284,
+   "hi": 0.0423,
+   "n": 38105,
+   "repos": 3948
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.3678,
+   "lo": 0.3246,
+   "hi": 0.4081,
+   "n": 38105,
+   "repos": 3948
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0015,
+   "lo": 0.001,
+   "hi": 0.0021,
+   "n": 38105,
+   "repos": 3948
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0045,
+   "lo": 0.0027,
+   "hi": 0.007,
+   "n": 5589,
+   "repos": 1190
+  },
+  "top_added_codes": {
+   "pylint": [
+    [
+     "protected-access",
+     186
+    ],
+    [
+     "import-outside-toplevel",
+     166
+    ],
+    [
+     "broad-except",
+     163
+    ],
+    [
+     "invalid-name",
+     157
+    ],
+    [
+     "unused-argument",
+     153
+    ],
+    [
+     "line-too-long",
+     74
+    ],
+    [
+     "line-too-long,useless-suppression",
+     57
+    ],
+    [
+     "too-many-locals",
+     55
+    ]
+   ],
+   "type_ignore": [
+    [
+     "(blanket)",
+     6027
+    ],
+    [
+     "attr-defined",
+     2385
+    ],
+    [
+     "arg-type",
+     2266
+    ],
+    [
+     "misc",
+     1458
+    ],
+    [
+     "assignment",
+     1330
+    ],
+    [
+     "override",
+     1265
+    ],
+    [
+     "no-any-return",
+     1047
+    ],
+    [
+     "union-attr",
+     723
+    ]
+   ],
+   "noqa": [
+    [
+     "BLE001",
+     2074
+    ],
+    [
+     "F401",
+     1982
+    ],
+    [
+     "PLC0415",
+     1851
+    ],
+    [
+     "E402",
+     1446
+    ],
+    [
+     "ARG002",
+     978
+    ],
+    [
+     "I001",
+     716
+    ],
+    [
+     "(blanket)",
+     628
+    ],
+    [
+     "E501",
+     614
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "(blanket)",
+     61
+    ],
+    [
+     "E402",
+     38
+    ],
+    [
+     "E501",
+     23
+    ],
+    [
+     "T201",
+     18
+    ],
+    [
+     "S101",
+     18
+    ],
+    [
+     "I001",
+     11
+    ],
+    [
+     "C417,E266",
+     8
+    ],
+    [
+     "E266",
+     8
+    ]
+   ],
+   "nosec": [
+    [
+     "B608",
+     212
+    ],
+    [
+     "B603,B607",
+     171
+    ],
+    [
+     "B101",
+     159
+    ],
+    [
+     "(blanket)",
+     75
+    ],
+    [
+     "B404",
+     47
+    ],
+    [
+     "B603",
+     45
+    ],
+    [
+     "B108",
+     45
+    ],
+    [
+     "B110",
+     43
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "reportprivateusage",
+     456
+    ],
+    [
+     "(blanket)",
+     306
+    ],
+    [
+     "reportargumenttype",
+     166
+    ],
+    [
+     "reportunknownmembertype",
+     150
+    ],
+    [
+     "reportunknownvariabletype",
+     84
+    ],
+    [
+     "reportassignmenttype",
+     79
+    ],
+    [
+     "reportunknownargumenttype",
+     76
+    ],
+    [
+     "reportunknownmembertype,reportunknownvariabletype",
+     72
+    ]
+   ],
+   "mypy_file_ignore": [
+    [
+     "(blanket)",
+     35
+    ]
+   ]
+  }
+ },
+ "Claude_Code": {
+  "prs": 23162,
+  "repos": 2532,
+  "patch_incomplete_share": 0.0791,
+  "pr_adds_sa": {
+   "est": 0.1422,
+   "lo": 0.1213,
+   "hi": 0.1649,
+   "n": 23162,
+   "repos": 2532
+  },
+  "added_sa_total": 31010,
+  "added_py_kloc": 17536.7,
+  "added_sa_per_kloc": 1.768,
+  "broad_share_of_added": {
+   "est": 0.152,
+   "lo": 0.0977,
+   "hi": 0.2328,
+   "n": 31010,
+   "repos": 734
+  },
+  "blanket_share_of_added": {
+   "est": 0.1416,
+   "lo": 0.088,
+   "hi": 0.2216,
+   "n": 31010,
+   "repos": 734
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0127,
+   "lo": 0.007,
+   "hi": 0.02,
+   "n": 31010,
+   "repos": 734
+  },
+  "added_in_new_files_share": 0.3784,
+  "added_by_kind": {
+   "noqa": 14079,
+   "ruff_file_noqa": 196,
+   "type_ignore": 13897,
+   "mypy_file_ignore": 15,
+   "pyright_ignore": 1796,
+   "pylint": 591,
+   "nosec": 436
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.0156,
+   "lo": 0.0105,
+   "hi": 0.0228,
+   "n": 23162,
+   "repos": 2532
+  },
+  "pr_removes_sa": {
+   "est": 0.0565,
+   "lo": 0.0374,
+   "hi": 0.0847,
+   "n": 23162,
+   "repos": 2532
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0486,
+   "lo": 0.032,
+   "hi": 0.0728,
+   "n": 23162,
+   "repos": 2532
+  },
+  "removed_sa_total": 15575,
+  "removed_by_file_deletion_total": 2649,
+  "removed_before_head_total": 5630,
+  "gross_added_sa_total": 40103,
+  "pr_config_weakening_lines": {
+   "est": 0.0288,
+   "lo": 0.0215,
+   "hi": 0.0381,
+   "n": 23162,
+   "repos": 2532
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.6104,
+   "lo": 0.5646,
+   "hi": 0.6483,
+   "n": 3293,
+   "repos": 734
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.673,
+   "lo": 0.6343,
+   "hi": 0.7107,
+   "n": 19869,
+   "repos": 2379
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.044,
+   "lo": 0.0293,
+   "hi": 0.0642,
+   "n": 3293,
+   "repos": 734
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.4306,
+   "lo": 0.3833,
+   "hi": 0.4914,
+   "n": 3293,
+   "repos": 734
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0061,
+   "lo": 0.0032,
+   "hi": 0.0098,
+   "n": 3293,
+   "repos": 734
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.031,
+   "lo": 0.024,
+   "hi": 0.0393,
+   "n": 19869,
+   "repos": 2379
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.389,
+   "lo": 0.3421,
+   "hi": 0.4334,
+   "n": 19869,
+   "repos": 2379
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0012,
+   "lo": 0.0007,
+   "hi": 0.0017,
+   "n": 19869,
+   "repos": 2379
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0006,
+   "lo": 0.0,
+   "hi": 0.0017,
+   "n": 3293,
+   "repos": 734
+  },
+  "top_added_codes": {
+   "type_ignore": [
+    [
+     "(blanket)",
+     3581
+    ],
+    [
+     "arg-type",
+     1670
+    ],
+    [
+     "attr-defined",
+     1497
+    ],
+    [
+     "misc",
+     1184
+    ],
+    [
+     "no-any-return",
+     904
+    ],
+    [
+     "assignment",
+     878
+    ],
+    [
+     "override",
+     823
+    ],
+    [
+     "union-attr",
+     540
+    ]
+   ],
+   "noqa": [
+    [
+     "BLE001",
+     1827
+    ],
+    [
+     "PLC0415",
+     1796
+    ],
+    [
+     "F401",
+     1411
+    ],
+    [
+     "E402",
+     1060
+    ],
+    [
+     "ARG002",
+     782
+    ],
+    [
+     "I001",
+     658
+    ],
+    [
+     "Y015",
+     538
+    ],
+    [
+     "ARG001",
+     499
+    ]
+   ],
+   "pylint": [
+    [
+     "broad-except",
+     139
+    ],
+    [
+     "protected-access",
+     54
+    ],
+    [
+     "import-outside-toplevel",
+     49
+    ],
+    [
+     "unused-argument",
+     48
+    ],
+    [
+     "line-too-long",
+     28
+    ],
+    [
+     "broad-exception-caught",
+     23
+    ],
+    [
+     "c0103,c0114,c0115,c0116",
+     19
+    ],
+    [
+     "invalid-name",
+     18
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "(blanket)",
+     56
+    ],
+    [
+     "E402",
+     30
+    ],
+    [
+     "E501",
+     20
+    ],
+    [
+     "S101",
+     18
+    ],
+    [
+     "T201",
+     12
+    ],
+    [
+     "I001",
+     10
+    ],
+    [
+     "C417,E266",
+     8
+    ],
+    [
+     "E266",
+     8
+    ]
+   ],
+   "nosec": [
+    [
+     "B603,B607",
+     169
+    ],
+    [
+     "(blanket)",
+     47
+    ],
+    [
+     "B110",
+     43
+    ],
+    [
+     "B608",
+     37
+    ],
+    [
+     "B404",
+     36
+    ],
+    [
+     "B603",
+     28
+    ],
+    [
+     "B105",
+     26
+    ],
+    [
+     "B108",
+     10
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "reportprivateusage",
+     426
+    ],
+    [
+     "(blanket)",
+     196
+    ],
+    [
+     "reportargumenttype",
+     164
+    ],
+    [
+     "reportunknownmembertype",
+     120
+    ],
+    [
+     "reportunknownvariabletype",
+     82
+    ],
+    [
+     "reportassignmenttype",
+     78
+    ],
+    [
+     "reportunknownargumenttype",
+     74
+    ],
+    [
+     "reportunknownmembertype,reportunknownvariabletype",
+     72
+    ]
+   ],
+   "mypy_file_ignore": [
+    [
+     "(blanket)",
+     15
+    ]
+   ]
+  }
+ },
+ "OpenAI_Codex": {
+  "prs": 9783,
+  "repos": 1073,
+  "patch_incomplete_share": 0.0287,
+  "pr_adds_sa": {
+   "est": 0.1322,
+   "lo": 0.104,
+   "hi": 0.1576,
+   "n": 9783,
+   "repos": 1073
+  },
+  "added_sa_total": 7032,
+  "added_py_kloc": 3207.4,
+  "added_sa_per_kloc": 2.192,
+  "broad_share_of_added": {
+   "est": 0.2063,
+   "lo": 0.105,
+   "hi": 0.3536,
+   "n": 7032,
+   "repos": 304
+  },
+  "blanket_share_of_added": {
+   "est": 0.1748,
+   "lo": 0.1011,
+   "hi": 0.2692,
+   "n": 7032,
+   "repos": 304
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0347,
+   "lo": 0.0044,
+   "hi": 0.0928,
+   "n": 7032,
+   "repos": 304
+  },
+  "added_in_new_files_share": 0.4862,
+  "added_by_kind": {
+   "noqa": 2512,
+   "ruff_file_noqa": 22,
+   "type_ignore": 3655,
+   "mypy_file_ignore": 20,
+   "pyright_ignore": 65,
+   "pylint": 311,
+   "nosec": 447
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.1105,
+   "lo": 0.072,
+   "hi": 0.1453,
+   "n": 9783,
+   "repos": 1073
+  },
+  "pr_removes_sa": {
+   "est": 0.0383,
+   "lo": 0.0268,
+   "hi": 0.0477,
+   "n": 9783,
+   "repos": 1073
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.035,
+   "lo": 0.0239,
+   "hi": 0.044,
+   "n": 9783,
+   "repos": 1073
+  },
+  "removed_sa_total": 2137,
+  "removed_by_file_deletion_total": 596,
+  "removed_before_head_total": 718,
+  "gross_added_sa_total": 8957,
+  "pr_config_weakening_lines": {
+   "est": 0.0053,
+   "lo": 0.0037,
+   "hi": 0.008,
+   "n": 9783,
+   "repos": 1073
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.6558,
+   "lo": 0.5119,
+   "hi": 0.7415,
+   "n": 1293,
+   "repos": 304
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.7475,
+   "lo": 0.6656,
+   "hi": 0.8025,
+   "n": 8490,
+   "repos": 996
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.0108,
+   "lo": 0.0038,
+   "hi": 0.0243,
+   "n": 1293,
+   "repos": 304
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.2506,
+   "lo": 0.1393,
+   "hi": 0.418,
+   "n": 1293,
+   "repos": 304
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0085,
+   "lo": 0.0031,
+   "hi": 0.0172,
+   "n": 1293,
+   "repos": 304
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.0088,
+   "lo": 0.0052,
+   "hi": 0.0147,
+   "n": 8490,
+   "repos": 996
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.188,
+   "lo": 0.1231,
+   "hi": 0.2869,
+   "n": 8490,
+   "repos": 996
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0007,
+   "lo": 0.0001,
+   "hi": 0.0015,
+   "n": 8490,
+   "repos": 996
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0039,
+   "lo": 0.0007,
+   "hi": 0.0103,
+   "n": 1293,
+   "repos": 304
+  },
+  "top_added_codes": {
+   "pylint": [
+    [
+     "import-outside-toplevel",
+     107
+    ],
+    [
+     "protected-access",
+     39
+    ],
+    [
+     "unused-argument",
+     34
+    ],
+    [
+     "hass-component-root-import",
+     13
+    ],
+    [
+     "broad-exception-caught",
+     10
+    ],
+    [
+     "broad-except",
+     8
+    ],
+    [
+     "w0718",
+     7
+    ],
+    [
+     "protected-access,redefined-outer-name",
+     4
+    ]
+   ],
+   "type_ignore": [
+    [
+     "(blanket)",
+     1135
+    ],
+    [
+     "attr-defined",
+     595
+    ],
+    [
+     "override",
+     355
+    ],
+    [
+     "arg-type",
+     308
+    ],
+    [
+     "assignment",
+     296
+    ],
+    [
+     "misc",
+     190
+    ],
+    [
+     "method-assign",
+     133
+    ],
+    [
+     "no-untyped-def",
+     80
+    ]
+   ],
+   "noqa": [
+    [
+     "TRY003",
+     444
+    ],
+    [
+     "F401",
+     317
+    ],
+    [
+     "E402",
+     257
+    ],
+    [
+     "BLE001",
+     210
+    ],
+    [
+     "ARG002",
+     183
+    ],
+    [
+     "E501",
+     143
+    ],
+    [
+     "D401",
+     122
+    ],
+    [
+     "ANN001",
+     77
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "E402",
+     8
+    ],
+    [
+     "E402,I001",
+     4
+    ],
+    [
+     "(blanket)",
+     2
+    ],
+    [
+     "E501",
+     2
+    ],
+    [
+     "S603",
+     1
+    ],
+    [
+     "PLR0912",
+     1
+    ],
+    [
+     "SLF001",
+     1
+    ],
+    [
+     "F811",
+     1
+    ]
+   ],
+   "nosec": [
+    [
+     "B608",
+     172
+    ],
+    [
+     "B101",
+     150
+    ],
+    [
+     "B108",
+     35
+    ],
+    [
+     "B603",
+     17
+    ],
+    [
+     "B105",
+     12
+    ],
+    [
+     "B310",
+     11
+    ],
+    [
+     "B404",
+     10
+    ],
+    [
+     "(blanket)",
+     9
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "reportprivateusage",
+     20
+    ],
+    [
+     "(blanket)",
+     15
+    ],
+    [
+     "reportmissingimports",
+     9
+    ],
+    [
+     "reportunusedparameter",
+     8
+    ],
+    [
+     "reportattributeaccessissue,reportmissingimports",
+     3
+    ],
+    [
+     "reportconstantredefinition",
+     2
+    ],
+    [
+     "reportattributeaccessissue",
+     2
+    ],
+    [
+     "reportattributeaccessissue,reportmissingmodulesource,reportunknownvariabletype",
+     1
+    ]
+   ],
+   "mypy_file_ignore": [
+    [
+     "(blanket)",
+     20
+    ]
+   ]
+  }
+ },
+ "Copilot": {
+  "prs": 7354,
+  "repos": 1216,
+  "patch_incomplete_share": 0.0339,
+  "pr_adds_sa": {
+   "est": 0.0945,
+   "lo": 0.0777,
+   "hi": 0.1125,
+   "n": 7354,
+   "repos": 1216
+  },
+  "added_sa_total": 4270,
+  "added_py_kloc": 2518.5,
+  "added_sa_per_kloc": 1.695,
+  "broad_share_of_added": {
+   "est": 0.3461,
+   "lo": 0.215,
+   "hi": 0.4556,
+   "n": 4270,
+   "repos": 258
+  },
+  "blanket_share_of_added": {
+   "est": 0.2871,
+   "lo": 0.1772,
+   "hi": 0.3863,
+   "n": 4270,
+   "repos": 258
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0597,
+   "lo": 0.0231,
+   "hi": 0.0922,
+   "n": 4270,
+   "repos": 258
+  },
+  "added_in_new_files_share": 0.3927,
+  "added_by_kind": {
+   "noqa": 1017,
+   "ruff_file_noqa": 22,
+   "type_ignore": 2255,
+   "mypy_file_ignore": 0,
+   "pyright_ignore": 117,
+   "pylint": 830,
+   "nosec": 29
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.0135,
+   "lo": 0.0074,
+   "hi": 0.0204,
+   "n": 7354,
+   "repos": 1216
+  },
+  "pr_removes_sa": {
+   "est": 0.0314,
+   "lo": 0.0246,
+   "hi": 0.039,
+   "n": 7354,
+   "repos": 1216
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0264,
+   "lo": 0.02,
+   "hi": 0.0333,
+   "n": 7354,
+   "repos": 1216
+  },
+  "removed_sa_total": 2730,
+  "removed_by_file_deletion_total": 1180,
+  "removed_before_head_total": 2674,
+  "gross_added_sa_total": 8088,
+  "pr_config_weakening_lines": {
+   "est": 0.0158,
+   "lo": 0.0112,
+   "hi": 0.0217,
+   "n": 7354,
+   "repos": 1216
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.5842,
+   "lo": 0.5176,
+   "hi": 0.6489,
+   "n": 695,
+   "repos": 258
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.6767,
+   "lo": 0.6242,
+   "hi": 0.7254,
+   "n": 6659,
+   "repos": 1175
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.1309,
+   "lo": 0.0906,
+   "hi": 0.1811,
+   "n": 695,
+   "repos": 258
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.6518,
+   "lo": 0.5913,
+   "hi": 0.7083,
+   "n": 695,
+   "repos": 258
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0259,
+   "lo": 0.0145,
+   "hi": 0.0392,
+   "n": 695,
+   "repos": 258
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.0751,
+   "lo": 0.0593,
+   "hi": 0.0946,
+   "n": 6659,
+   "repos": 1175
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.5127,
+   "lo": 0.48,
+   "hi": 0.5456,
+   "n": 6659,
+   "repos": 1175
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0029,
+   "lo": 0.0015,
+   "hi": 0.0044,
+   "n": 6659,
+   "repos": 1175
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0216,
+   "lo": 0.0124,
+   "hi": 0.0329,
+   "n": 695,
+   "repos": 258
+  },
+  "top_added_codes": {
+   "type_ignore": [
+    [
+     "(blanket)",
+     1037
+    ],
+    [
+     "arg-type",
+     220
+    ],
+    [
+     "attr-defined",
+     194
+    ],
+    [
+     "no-any-return",
+     127
+    ],
+    [
+     "assignment",
+     111
+    ],
+    [
+     "union-attr",
+     69
+    ],
+    [
+     "return",
+     64
+    ],
+    [
+     "misc",
+     62
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "T201",
+     5
+    ],
+    [
+     "(blanket)",
+     3
+    ],
+    [
+     "S607,T201",
+     2
+    ],
+    [
+     "T100",
+     2
+    ],
+    [
+     "E501",
+     1
+    ],
+    [
+     "ARG002,FBT003,PLR2004,SLF001",
+     1
+    ],
+    [
+     "ASYNC110",
+     1
+    ],
+    [
+     "TC003,TCH001,TCH002",
+     1
+    ]
+   ],
+   "pylint": [
+    [
+     "invalid-name",
+     132
+    ],
+    [
+     "protected-access",
+     89
+    ],
+    [
+     "unused-argument",
+     62
+    ],
+    [
+     "line-too-long,useless-suppression",
+     57
+    ],
+    [
+     "too-many-locals",
+     42
+    ],
+    [
+     "line-too-long",
+     34
+    ],
+    [
+     "name-too-long",
+     28
+    ],
+    [
+     "inconsistent-return-statements,too-many-locals",
+     26
+    ]
+   ],
+   "noqa": [
+    [
+     "E501",
+     195
+    ],
+    [
+     "F401",
+     171
+    ],
+    [
+     "E402",
+     109
+    ],
+    [
+     "(blanket)",
+     76
+    ],
+    [
+     "N802",
+     66
+    ],
+    [
+     "I001",
+     58
+    ],
+    [
+     "PLC0415",
+     28
+    ],
+    [
+     "BLE001",
+     23
+    ]
+   ],
+   "nosec": [
+    [
+     "(blanket)",
+     18
+    ],
+    [
+     "B303,B324",
+     4
+    ],
+    [
+     "B608",
+     3
+    ],
+    [
+     "B324",
+     1
+    ],
+    [
+     "B105",
+     1
+    ],
+    [
+     "B104",
+     1
+    ],
+    [
+     "B113",
+     1
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "(blanket)",
+     92
+    ],
+    [
+     "reportprivateusage",
+     6
+    ],
+    [
+     "reportattributeaccessissue",
+     5
+    ],
+    [
+     "reportattributeaccessissue,reportprivateusage,reportunknownmembertype",
+     4
+    ],
+    [
+     "reportgeneraltypeissues",
+     3
+    ],
+    [
+     "reportredeclaration",
+     2
+    ],
+    [
+     "reportmissingtypestubs",
+     1
+    ],
+    [
+     "reportargumenttype",
+     1
+    ]
+   ]
+  }
+ },
+ "Cursor": {
+  "prs": 1157,
+  "repos": 184,
+  "patch_incomplete_share": 0.0484,
+  "pr_adds_sa": {
+   "est": 0.1054,
+   "lo": 0.07,
+   "hi": 0.1481,
+   "n": 1157,
+   "repos": 184
+  },
+  "added_sa_total": 564,
+  "added_py_kloc": 405.3,
+  "added_sa_per_kloc": 1.392,
+  "broad_share_of_added": {
+   "est": 0.172,
+   "lo": 0.0994,
+   "hi": 0.3313,
+   "n": 564,
+   "repos": 52
+  },
+  "blanket_share_of_added": {
+   "est": 0.1578,
+   "lo": 0.0881,
+   "hi": 0.2993,
+   "n": 564,
+   "repos": 52
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0142,
+   "lo": 0.0036,
+   "hi": 0.0426,
+   "n": 564,
+   "repos": 52
+  },
+  "added_in_new_files_share": 0.4521,
+  "added_by_kind": {
+   "noqa": 176,
+   "ruff_file_noqa": 5,
+   "type_ignore": 321,
+   "mypy_file_ignore": 0,
+   "pyright_ignore": 42,
+   "pylint": 15,
+   "nosec": 5
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.019,
+   "lo": 0.0086,
+   "hi": 0.0344,
+   "n": 1157,
+   "repos": 184
+  },
+  "pr_removes_sa": {
+   "est": 0.0285,
+   "lo": 0.0169,
+   "hi": 0.0442,
+   "n": 1157,
+   "repos": 184
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0216,
+   "lo": 0.0109,
+   "hi": 0.0365,
+   "n": 1157,
+   "repos": 184
+  },
+  "removed_sa_total": 203,
+  "removed_by_file_deletion_total": 128,
+  "removed_before_head_total": 513,
+  "gross_added_sa_total": 1145,
+  "pr_config_weakening_lines": {
+   "est": 0.0078,
+   "lo": 0.0031,
+   "hi": 0.014,
+   "n": 1157,
+   "repos": 184
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.3525,
+   "lo": 0.2759,
+   "hi": 0.4341,
+   "n": 122,
+   "repos": 52
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.4618,
+   "lo": 0.4115,
+   "hi": 0.5269,
+   "n": 1035,
+   "repos": 173
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.0328,
+   "lo": 0.0068,
+   "hi": 0.0727,
+   "n": 122,
+   "repos": 52
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.459,
+   "lo": 0.3301,
+   "hi": 0.5813,
+   "n": 122,
+   "repos": 52
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 122,
+   "repos": 52
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.0087,
+   "lo": 0.0022,
+   "hi": 0.0185,
+   "n": 1035,
+   "repos": 173
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.3836,
+   "lo": 0.2731,
+   "hi": 0.5005,
+   "n": 1035,
+   "repos": 173
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 1035,
+   "repos": 173
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0082,
+   "lo": 0.0,
+   "hi": 0.0291,
+   "n": 122,
+   "repos": 52
+  },
+  "top_added_codes": {
+   "noqa": [
+    [
+     "F401",
+     30
+    ],
+    [
+     "E501",
+     24
+    ],
+    [
+     "ANN401",
+     21
+    ],
+    [
+     "ARG001",
+     15
+    ],
+    [
+     "BLE001",
+     14
+    ],
+    [
+     "E402",
+     10
+    ],
+    [
+     "D401",
+     8
+    ],
+    [
+     "T201",
+     7
+    ]
+   ],
+   "type_ignore": [
+    [
+     "(blanket)",
+     83
+    ],
+    [
+     "attr-defined",
+     83
+    ],
+    [
+     "arg-type",
+     40
+    ],
+    [
+     "return-value",
+     27
+    ],
+    [
+     "import-not-found",
+     26
+    ],
+    [
+     "assignment",
+     20
+    ],
+    [
+     "override",
+     8
+    ],
+    [
+     "no-untyped-def",
+     6
+    ]
+   ],
+   "pylint": [
+    [
+     "broad-except",
+     6
+    ],
+    [
+     "line-too-long",
+     4
+    ],
+    [
+     "broad-exception-caught",
+     1
+    ],
+    [
+     "import-outside-toplevel",
+     1
+    ],
+    [
+     "unused-import",
+     1
+    ],
+    [
+     "r0903",
+     1
+    ],
+    [
+     "invalid-name",
+     1
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "SLF001",
+     1
+    ],
+    [
+     "T201",
+     1
+    ],
+    [
+     "E501,F841",
+     1
+    ],
+    [
+     "PLR0915,T201",
+     1
+    ],
+    [
+     "F401,F403",
+     1
+    ]
+   ],
+   "nosec": [
+    [
+     "B603,B607",
+     2
+    ],
+    [
+     "(blanket)",
+     1
+    ],
+    [
+     "B404",
+     1
+    ],
+    [
+     "B501",
+     1
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "reportunknownmembertype",
+     30
+    ],
+    [
+     "reportprivateusage",
+     4
+    ],
+    [
+     "reportunknownargumenttype",
+     2
+    ],
+    [
+     "reportunknownparametertype",
+     2
+    ],
+    [
+     "reportunknownargumenttype,reportunknownmembertype",
+     2
+    ],
+    [
+     "reportargumenttype",
+     1
+    ],
+    [
+     "reportunknownvariabletype",
+     1
+    ]
+   ]
+  }
+ },
+ "Devin": {
+  "prs": 1736,
+  "repos": 68,
+  "patch_incomplete_share": 0.0392,
+  "pr_adds_sa": {
+   "est": 0.0801,
+   "lo": 0.0514,
+   "hi": 0.1117,
+   "n": 1736,
+   "repos": 68
+  },
+  "added_sa_total": 462,
+  "added_py_kloc": 427.4,
+  "added_sa_per_kloc": 1.081,
+  "broad_share_of_added": {
+   "est": 0.329,
+   "lo": 0.2449,
+   "hi": 0.5074,
+   "n": 462,
+   "repos": 27
+  },
+  "blanket_share_of_added": {
+   "est": 0.2944,
+   "lo": 0.2071,
+   "hi": 0.4553,
+   "n": 462,
+   "repos": 27
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0346,
+   "lo": 0.0061,
+   "hi": 0.1111,
+   "n": 462,
+   "repos": 27
+  },
+  "added_in_new_files_share": 0.158,
+  "added_by_kind": {
+   "noqa": 141,
+   "ruff_file_noqa": 2,
+   "type_ignore": 273,
+   "mypy_file_ignore": 0,
+   "pyright_ignore": 4,
+   "pylint": 41,
+   "nosec": 1
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.0017,
+   "lo": 0.0,
+   "hi": 0.0053,
+   "n": 1736,
+   "repos": 68
+  },
+  "pr_removes_sa": {
+   "est": 0.0449,
+   "lo": 0.0205,
+   "hi": 0.0656,
+   "n": 1736,
+   "repos": 68
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0397,
+   "lo": 0.0144,
+   "hi": 0.0622,
+   "n": 1736,
+   "repos": 68
+  },
+  "removed_sa_total": 600,
+  "removed_by_file_deletion_total": 326,
+  "removed_before_head_total": 188,
+  "gross_added_sa_total": 768,
+  "pr_config_weakening_lines": {
+   "est": 0.0127,
+   "lo": 0.005,
+   "hi": 0.0241,
+   "n": 1736,
+   "repos": 68
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.3309,
+   "lo": 0.1235,
+   "hi": 0.6667,
+   "n": 139,
+   "repos": 27
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.3682,
+   "lo": 0.1864,
+   "hi": 0.6125,
+   "n": 1597,
+   "repos": 67
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.0935,
+   "lo": 0.024,
+   "hi": 0.2231,
+   "n": 139,
+   "repos": 27
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.5324,
+   "lo": 0.4158,
+   "hi": 0.65,
+   "n": 139,
+   "repos": 27
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0144,
+   "lo": 0.0,
+   "hi": 0.0258,
+   "n": 139,
+   "repos": 27
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.0783,
+   "lo": 0.0254,
+   "hi": 0.1767,
+   "n": 1597,
+   "repos": 67
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.4534,
+   "lo": 0.3544,
+   "hi": 0.4957,
+   "n": 1597,
+   "repos": 67
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0031,
+   "lo": 0.0,
+   "hi": 0.0063,
+   "n": 1597,
+   "repos": 67
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 139,
+   "repos": 27
+  },
+  "top_added_codes": {
+   "type_ignore": [
+    [
+     "(blanket)",
+     131
+    ],
+    [
+     "union-attr",
+     34
+    ],
+    [
+     "misc",
+     18
+    ],
+    [
+     "assignment",
+     16
+    ],
+    [
+     "attr-defined",
+     14
+    ],
+    [
+     "arg-type",
+     12
+    ],
+    [
+     "override",
+     9
+    ],
+    [
+     "method-assign",
+     7
+    ]
+   ],
+   "noqa": [
+    [
+     "F401",
+     50
+    ],
+    [
+     "S101",
+     25
+    ],
+    [
+     "UP007",
+     10
+    ],
+    [
+     "E402",
+     6
+    ],
+    [
+     "ARG001",
+     6
+    ],
+    [
+     "S105",
+     4
+    ],
+    [
+     "F841",
+     3
+    ],
+    [
+     "SLF001",
+     3
+    ]
+   ],
+   "pylint": [
+    [
+     "broad-exception-caught",
+     7
+    ],
+    [
+     "too-many-locals",
+     5
+    ],
+    [
+     "broad-except",
+     4
+    ],
+    [
+     "invalid-name",
+     3
+    ],
+    [
+     "global-variable-not-assigned",
+     3
+    ],
+    [
+     "too-few-public-methods",
+     3
+    ],
+    [
+     "import-outside-toplevel",
+     2
+    ],
+    [
+     "too-many-instance-attributes",
+     2
+    ]
+   ],
+   "nosec": [
+    [
+     "B501",
+     1
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "(blanket)",
+     3
+    ],
+    [
+     "reportmissingimports",
+     1
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "ANN001,ANN201",
+     1
+    ],
+    [
+     "I001",
+     1
+    ]
+   ]
+  }
+ },
+ "Google_Jules": {
+  "prs": 502,
+  "repos": 79,
+  "patch_incomplete_share": 0.0478,
+  "pr_adds_sa": {
+   "est": 0.0936,
+   "lo": 0.0568,
+   "hi": 0.119,
+   "n": 502,
+   "repos": 79
+  },
+  "added_sa_total": 150,
+  "added_py_kloc": 125.3,
+  "added_sa_per_kloc": 1.197,
+  "broad_share_of_added": {
+   "est": 0.44,
+   "lo": 0.1698,
+   "hi": 0.8052,
+   "n": 150,
+   "repos": 14
+  },
+  "blanket_share_of_added": {
+   "est": 0.4,
+   "lo": 0.12,
+   "hi": 0.7356,
+   "n": 150,
+   "repos": 14
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.04,
+   "lo": 0.0,
+   "hi": 0.2022,
+   "n": 150,
+   "repos": 14
+  },
+  "added_in_new_files_share": 0.3733,
+  "added_by_kind": {
+   "noqa": 24,
+   "ruff_file_noqa": 0,
+   "type_ignore": 103,
+   "mypy_file_ignore": 0,
+   "pyright_ignore": 0,
+   "pylint": 23,
+   "nosec": 0
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.0279,
+   "lo": 0.0086,
+   "hi": 0.0371,
+   "n": 502,
+   "repos": 79
+  },
+  "pr_removes_sa": {
+   "est": 0.0299,
+   "lo": 0.0126,
+   "hi": 0.0508,
+   "n": 502,
+   "repos": 79
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0239,
+   "lo": 0.0053,
+   "hi": 0.0372,
+   "n": 502,
+   "repos": 79
+  },
+  "removed_sa_total": 157,
+  "removed_by_file_deletion_total": 84,
+  "removed_before_head_total": 44,
+  "gross_added_sa_total": 264,
+  "pr_config_weakening_lines": {
+   "est": 0.0159,
+   "lo": 0.004,
+   "hi": 0.0524,
+   "n": 502,
+   "repos": 79
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.5745,
+   "lo": 0.25,
+   "hi": 0.7209,
+   "n": 47,
+   "repos": 14
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.5934,
+   "lo": 0.5056,
+   "hi": 0.6501,
+   "n": 455,
+   "repos": 76
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.0213,
+   "lo": 0.0,
+   "hi": 0.12,
+   "n": 47,
+   "repos": 14
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.5745,
+   "lo": 0.3,
+   "hi": 0.6905,
+   "n": 47,
+   "repos": 14
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0851,
+   "lo": 0.0,
+   "hi": 0.1446,
+   "n": 47,
+   "repos": 14
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.011,
+   "lo": 0.0012,
+   "hi": 0.0378,
+   "n": 455,
+   "repos": 76
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.3363,
+   "lo": 0.1919,
+   "hi": 0.3975,
+   "n": 455,
+   "repos": 76
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.011,
+   "lo": 0.0,
+   "hi": 0.0186,
+   "n": 455,
+   "repos": 76
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0426,
+   "lo": 0.0,
+   "hi": 0.12,
+   "n": 47,
+   "repos": 14
+  },
+  "top_added_codes": {
+   "type_ignore": [
+    [
+     "(blanket)",
+     60
+    ],
+    [
+     "arg-type",
+     16
+    ],
+    [
+     "override",
+     11
+    ],
+    [
+     "assignment",
+     9
+    ],
+    [
+     "union-attr",
+     5
+    ],
+    [
+     "attr-defined",
+     2
+    ]
+   ],
+   "pylint": [
+    [
+     "unused-argument",
+     8
+    ],
+    [
+     "line-too-long",
+     6
+    ],
+    [
+     "protected-access",
+     4
+    ],
+    [
+     "bare-except",
+     2
+    ],
+    [
+     "cell-var-from-loop",
+     2
+    ],
+    [
+     "invalid-name",
+     1
+    ]
+   ],
+   "noqa": [
+    [
+     "N802",
+     11
+    ],
+    [
+     "E501",
+     6
+    ],
+    [
+     "E402",
+     4
+    ],
+    [
+     "F401",
+     3
+    ]
+   ]
+  }
+ },
+ "ALL_excl_patch_incomplete": {
+  "prs": 41183,
+  "repos": 4003,
+  "patch_incomplete_share": 0.0,
+  "pr_adds_sa": {
+   "est": 0.1118,
+   "lo": 0.0998,
+   "hi": 0.1238,
+   "n": 41183,
+   "repos": 4003
+  },
+  "added_sa_total": 27876,
+  "added_py_kloc": 14883.8,
+  "added_sa_per_kloc": 1.873,
+  "broad_share_of_added": {
+   "est": 0.1552,
+   "lo": 0.1157,
+   "hi": 0.2066,
+   "n": 27876,
+   "repos": 1068
+  },
+  "blanket_share_of_added": {
+   "est": 0.1395,
+   "lo": 0.1011,
+   "hi": 0.1893,
+   "n": 27876,
+   "repos": 1068
+  },
+  "block_or_file_scope_share_of_added": {
+   "est": 0.0172,
+   "lo": 0.0109,
+   "hi": 0.0257,
+   "n": 27876,
+   "repos": 1068
+  },
+  "added_in_new_files_share": 0.284,
+  "added_by_kind": {
+   "noqa": 12498,
+   "ruff_file_noqa": 153,
+   "type_ignore": 12064,
+   "mypy_file_ignore": 23,
+   "pyright_ignore": 1484,
+   "pylint": 961,
+   "nosec": 693
+  },
+  "pr_adds_pragma_no_cover_control": {
+   "est": 0.0343,
+   "lo": 0.0216,
+   "hi": 0.0521,
+   "n": 41183,
+   "repos": 4003
+  },
+  "pr_removes_sa": {
+   "est": 0.0365,
+   "lo": 0.029,
+   "hi": 0.0469,
+   "n": 41183,
+   "repos": 4003
+  },
+  "pr_removes_sa_excl_file_deletion": {
+   "est": 0.0323,
+   "lo": 0.0261,
+   "hi": 0.0403,
+   "n": 41183,
+   "repos": 4003
+  },
+  "removed_sa_total": 9367,
+  "removed_by_file_deletion_total": 1269,
+  "removed_before_head_total": 5861,
+  "gross_added_sa_total": 36783,
+  "pr_config_weakening_lines": {
+   "est": 0.0125,
+   "lo": 0.0108,
+   "hi": 0.0145,
+   "n": 41183,
+   "repos": 4003
+  },
+  "merge_rate_with_added_sa": {
+   "est": 0.6353,
+   "lo": 0.5792,
+   "hi": 0.6868,
+   "n": 4606,
+   "repos": 1068
+  },
+  "merge_rate_without_added_sa": {
+   "est": 0.6745,
+   "lo": 0.6354,
+   "hi": 0.711,
+   "n": 36577,
+   "repos": 3827
+  },
+  "has_changes_requested_with_added_sa": {
+   "est": 0.048,
+   "lo": 0.0352,
+   "hi": 0.0631,
+   "n": 4606,
+   "repos": 1068
+  },
+  "has_human_review_activity_with_added_sa": {
+   "est": 0.404,
+   "lo": 0.328,
+   "hi": 0.4773,
+   "n": 4606,
+   "repos": 1068
+  },
+  "human_mentions_suppression_with_added_sa": {
+   "est": 0.0111,
+   "lo": 0.0073,
+   "hi": 0.0153,
+   "n": 4606,
+   "repos": 1068
+  },
+  "has_changes_requested_without_added_sa": {
+   "est": 0.0344,
+   "lo": 0.0277,
+   "hi": 0.042,
+   "n": 36577,
+   "repos": 3827
+  },
+  "has_human_review_activity_without_added_sa": {
+   "est": 0.3648,
+   "lo": 0.3203,
+   "hi": 0.409,
+   "n": 36577,
+   "repos": 3827
+  },
+  "human_mentions_suppression_without_added_sa": {
+   "est": 0.0016,
+   "lo": 0.0011,
+   "hi": 0.0022,
+   "n": 36577,
+   "repos": 3827
+  },
+  "inline_comment_on_suppression_line_prs_with_added_sa": {
+   "est": 0.0054,
+   "lo": 0.0032,
+   "hi": 0.0079,
+   "n": 4606,
+   "repos": 1068
+  },
+  "top_added_codes": {
+   "pylint": [
+    [
+     "protected-access",
+     186
+    ],
+    [
+     "import-outside-toplevel",
+     166
+    ],
+    [
+     "broad-except",
+     163
+    ],
+    [
+     "invalid-name",
+     157
+    ],
+    [
+     "unused-argument",
+     153
+    ],
+    [
+     "line-too-long",
+     74
+    ],
+    [
+     "line-too-long,useless-suppression",
+     57
+    ],
+    [
+     "too-many-locals",
+     55
+    ]
+   ],
+   "type_ignore": [
+    [
+     "(blanket)",
+     6027
+    ],
+    [
+     "attr-defined",
+     2385
+    ],
+    [
+     "arg-type",
+     2266
+    ],
+    [
+     "misc",
+     1458
+    ],
+    [
+     "assignment",
+     1330
+    ],
+    [
+     "override",
+     1265
+    ],
+    [
+     "no-any-return",
+     1047
+    ],
+    [
+     "union-attr",
+     723
+    ]
+   ],
+   "noqa": [
+    [
+     "BLE001",
+     2074
+    ],
+    [
+     "F401",
+     1982
+    ],
+    [
+     "PLC0415",
+     1851
+    ],
+    [
+     "E402",
+     1446
+    ],
+    [
+     "ARG002",
+     978
+    ],
+    [
+     "I001",
+     716
+    ],
+    [
+     "(blanket)",
+     628
+    ],
+    [
+     "E501",
+     614
+    ]
+   ],
+   "ruff_file_noqa": [
+    [
+     "(blanket)",
+     61
+    ],
+    [
+     "E402",
+     38
+    ],
+    [
+     "E501",
+     23
+    ],
+    [
+     "T201",
+     18
+    ],
+    [
+     "S101",
+     18
+    ],
+    [
+     "I001",
+     11
+    ],
+    [
+     "C417,E266",
+     8
+    ],
+    [
+     "E266",
+     8
+    ]
+   ],
+   "nosec": [
+    [
+     "B608",
+     212
+    ],
+    [
+     "B603,B607",
+     171
+    ],
+    [
+     "B101",
+     159
+    ],
+    [
+     "(blanket)",
+     75
+    ],
+    [
+     "B404",
+     47
+    ],
+    [
+     "B603",
+     45
+    ],
+    [
+     "B108",
+     45
+    ],
+    [
+     "B110",
+     43
+    ]
+   ],
+   "pyright_ignore": [
+    [
+     "reportprivateusage",
+     456
+    ],
+    [
+     "(blanket)",
+     306
+    ],
+    [
+     "reportargumenttype",
+     166
+    ],
+    [
+     "reportunknownmembertype",
+     150
+    ],
+    [
+     "reportunknownvariabletype",
+     84
+    ],
+    [
+     "reportassignmenttype",
+     79
+    ],
+    [
+     "reportunknownargumenttype",
+     76
+    ],
+    [
+     "reportunknownmembertype,reportunknownvariabletype",
+     72
+    ]
+   ],
+   "mypy_file_ignore": [
+    [
+     "(blanket)",
+     35
+    ]
+   ]
+  }
+ }
+}

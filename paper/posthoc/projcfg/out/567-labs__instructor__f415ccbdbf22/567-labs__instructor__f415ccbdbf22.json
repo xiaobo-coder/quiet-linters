@@ -1,0 +1,28 @@
+[
+ {
+  "id": "h-2429986559-100-2",
+  "file": "tests/llm/test_genai/test_stream.py",
+  "line": 100,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2429986559-368-3",
+  "file": "instructor/dsl/partial.py",
+  "line": 368,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

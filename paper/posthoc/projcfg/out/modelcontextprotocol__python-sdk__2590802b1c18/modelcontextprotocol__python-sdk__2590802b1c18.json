@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-3974596495-73-139",
+  "file": "tests/server/test_server_lifespan.py",
+  "line": 73,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

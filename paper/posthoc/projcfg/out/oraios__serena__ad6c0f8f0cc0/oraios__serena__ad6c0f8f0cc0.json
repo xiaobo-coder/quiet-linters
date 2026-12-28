@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-4049017206-68-130",
+  "file": "src/serena/tools/query_project_tools.py",
+  "line": 68,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "attr-defined"
+  ]
+ }
+]

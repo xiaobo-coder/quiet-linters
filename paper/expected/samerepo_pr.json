@@ -1,0 +1,102 @@
+{
+ "E1": {
+  "agent": 2.070095,
+  "clear": false,
+  "equiv90": {
+   "hi": 0.371818,
+   "inside": false,
+   "lo": -0.543926,
+   "margin": 0.539037
+  },
+  "est": -0.086054,
+  "hi": 0.501869,
+  "human": 2.156149,
+  "lo": -0.618791,
+  "nboot": 10000,
+  "p": 0.7316,
+  "repos": 93,
+  "sd": 0.278342
+ },
+ "E2": {
+  "agent": 0.140677,
+  "clear": true,
+  "est": 0.033486,
+  "hi": 0.062484,
+  "human": 0.107191,
+  "lo": 0.004351,
+  "n_agent": 19200,
+  "n_human": 52318,
+  "nboot": 10000,
+  "p": 0.0236,
+  "repos": 93,
+  "sd": 0.014638
+ },
+ "E3": {
+  "bound90": {
+   "hi": 0.017399,
+   "lo": -0.001824,
+   "within1pp": false,
+   "within2pp": true
+  },
+  "clear": false,
+  "est": 0.007787,
+  "p": 0.1546,
+  "repos": 93,
+  "sd": 0.005843
+ },
+ "E4": {
+  "agent": 0.148903,
+  "clear": false,
+  "est": -0.010274,
+  "hi": 0.120897,
+  "human": 0.159177,
+  "human_top4_share": 0.37135,
+  "lo": -0.111471,
+  "n_agent": 11530.9987,
+  "n_human": 22120.002,
+  "nboot": 10000,
+  "p": 0.8448,
+  "repos": 63,
+  "sd": 0.058625
+ },
+ "X5": {
+  "agent": 0.086276,
+  "clear": false,
+  "dropped": [
+   "Azure__azure-sdk-for-python",
+   "pytorch__pytorch",
+   "BerriAI__litellm",
+   "Skyvern-AI__skyvern"
+  ],
+  "est": -0.046337,
+  "hi": 0.037164,
+  "human": 0.132612,
+  "lo": -0.146491,
+  "nboot": 10000,
+  "p": 0.3096,
+  "repos": 59,
+  "sd": 0.047712
+ },
+ "desc": {
+  "agent_commits": 19203,
+  "agent_share_of_units": 0.267351,
+  "agents": {
+   "Claude_Code": 13520,
+   "Copilot": 960,
+   "Cursor": 846,
+   "Devin": 3419,
+   "OpenAI_Codex": 458
+  },
+  "capped_agent": 482,
+  "capped_human": 636,
+  "dropped": {
+   "bot": 20247,
+   "boundary": 37,
+   "other_ai": 1591
+  },
+  "human_commits": 52624,
+  "median_lines_agent": 99,
+  "median_lines_human": 61,
+  "repos_with_units": 112
+ }
+}

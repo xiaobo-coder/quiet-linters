@@ -1,0 +1,675 @@
+{
+  "567-labs/instructor": {
+    "header_squash": 195,
+    "marked_control": 20,
+    "spine_in_window": 320
+  },
+  "AgentOps-AI/agentops": {
+    "header_squash": 241,
+    "marked_control": 14,
+    "spine_in_window": 244
+  },
+  "Azure/azure-sdk-for-python": {
+    "header_squash": 3152,
+    "marked_control": 303,
+    "spine_in_window": 3159
+  },
+  "Beckschen/TransUNet": {
+    "spine_in_window": 3
+  },
+  "BerriAI/litellm": {
+    "header_merge": 2135,
+    "header_squash": 4280,
+    "marked_control": 226,
+    "side_unqualified": 188,
+    "spine_in_window": 9769
+  },
+  "Blaizzy/mlx-audio": {
+    "header_merge": 28,
+    "header_squash": 246,
+    "marked_control": 8,
+    "side_unqualified": 1,
+    "spine_in_window": 344
+  },
+  "Blaizzy/mlx-vlm": {
+    "header_squash": 294,
+    "marked_control": 7,
+    "spine_in_window": 310
+  },
+  "Chainlit/chainlit": {
+    "header_squash": 447,
+    "marked_control": 14,
+    "spine_in_window": 458
+  },
+  "Doriandarko/deepseek-engineer": {
+    "spine_in_window": 17
+  },
+  "Flagsmith/flagsmith": {
+    "header_squash": 1126,
+    "marked_control": 255,
+    "spine_in_window": 1127
+  },
+  "GodsScion/Auto_job_applier_linkedIn": {
+    "header_merge": 6,
+    "spine_in_window": 27
+  },
+  "JessicaTegner/pypandoc": {
+    "header_merge": 19,
+    "header_squash": 13,
+    "side_unqualified": 4,
+    "spine_in_window": 42
+  },
+  "JoshuaC215/agent-service-toolkit": {
+    "header_merge": 3,
+    "header_squash": 66,
+    "marked_control": 1,
+    "spine_in_window": 69
+  },
+  "Kanaries/pygwalker": {
+    "header_merge": 7,
+    "header_squash": 4,
+    "spine_in_window": 25
+  },
+  "Kiln-AI/Kiln": {
+    "header_merge": 514,
+    "header_squash": 40,
+    "marked_control": 2,
+    "side_unqualified": 17,
+    "spine_in_window": 843
+  },
+  "Maciek-roboblog/Claude-Code-Usage-Monitor": {
+    "header_merge": 8,
+    "spine_in_window": 36
+  },
+  "Netflix/metaflow": {
+    "header_squash": 413,
+    "marked_control": 19,
+    "spine_in_window": 417
+  },
+  "NousResearch/atropos": {
+    "header_merge": 221,
+    "header_squash": 12,
+    "marked_control": 4,
+    "side_unqualified": 6,
+    "spine_in_window": 270
+  },
+  "Open-LLM-VTuber/Open-LLM-VTuber": {
+    "header_merge": 17,
+    "header_squash": 6,
+    "marked_control": 2,
+    "spine_in_window": 108
+  },
+  "OpenAdaptAI/OpenAdapt": {
+    "header_merge": 10,
+    "header_squash": 22,
+    "marked_control": 4,
+    "spine_in_window": 58
+  },
+  "OpenPipe/ART": {
+    "header_merge": 36,
+    "header_squash": 240,
+    "marked_control": 39,
+    "side_unqualified": 1,
+    "spine_in_window": 787
+  },
+  "Panchovix/stable-diffusion-webui-reForge": {
+    "header_merge": 23,
+    "header_squash": 12,
+    "marked_control": 1,
+    "spine_in_window": 437
+  },
+  "PrefectHQ/marvin": {
+    "header_merge": 30,
+    "header_squash": 92,
+    "marked_control": 2,
+    "spine_in_window": 235
+  },
+  "PrefectHQ/prefect": {
+    "duplicate": 2,
+    "header_squash": 2813,
+    "marked_control": 463,
+    "spine_in_window": 2815
+  },
+  "PriorLabs/TabPFN": {
+    "header_merge": 31,
+    "header_squash": 338,
+    "marked_control": 85,
+    "spine_in_window": 462
+  },
+  "PrunaAI/pruna": {
+    "header_squash": 298,
+    "marked_control": 30,
+    "spine_in_window": 299
+  },
+  "PythonNest/PyNest": {
+    "header_squash": 4,
+    "spine_in_window": 5
+  },
+  "Significant-Gravitas/AutoGPT": {
+    "header_squash": 1574,
+    "marked_control": 224,
+    "spine_in_window": 1775
+  },
+  "SirVer/ultisnips": {
+    "header_squash": 8,
+    "marked_control": 2,
+    "spine_in_window": 9
+  },
+  "Skyvern-AI/skyvern": {
+    "header_squash": 3073,
+    "marked_control": 183,
+    "spine_in_window": 3085
+  },
+  "TTPlanetPig/Comfyui_TTP_Toolset": {
+    "spine_in_window": 17
+  },
+  "TheAlgorithms/Python": {
+    "header_squash": 180,
+    "marked_control": 108,
+    "spine_in_window": 180
+  },
+  "TracecatHQ/tracecat": {
+    "header_squash": 1371,
+    "marked_control": 86,
+    "spine_in_window": 2771
+  },
+  "Uberi/speech_recognition": {
+    "header_merge": 43,
+    "side_unqualified": 3,
+    "spine_in_window": 59
+  },
+  "VRSEN/agency-swarm": {
+    "header_merge": 189,
+    "header_squash": 13,
+    "marked_control": 4,
+    "side_unqualified": 2,
+    "spine_in_window": 286
+  },
+  "Wan-Video/Wan2.1": {
+    "header_squash": 23,
+    "spine_in_window": 51
+  },
+  "ZeyueT/AudioX": {
+    "spine_in_window": 26
+  },
+  "a16z/halmos": {
+    "header_squash": 77,
+    "spine_in_window": 84
+  },
+  "ag2ai/ag2": {
+    "header_merge": 91,
+    "header_squash": 936,
+    "marked_control": 131,
+    "spine_in_window": 1032
+  },
+  "aipotheosis-labs/aci": {
+    "duplicate": 2,
+    "header_squash": 420,
+    "marked_control": 14,
+    "spine_in_window": 572
+  },
+  "airbytehq/airbyte": {
+    "duplicate": 2,
+    "header_squash": 20188,
+    "marked_control": 6198,
+    "spine_in_window": 20200
+  },
+  "alexanderjeurissen/ranger_devicons": {
+    "header_squash": 15,
+    "spine_in_window": 15
+  },
+  "allenai/open-instruct": {
+    "header_squash": 748,
+    "marked_control": 122,
+    "spine_in_window": 756
+  },
+  "allenai/reward-bench": {
+    "header_squash": 22,
+    "spine_in_window": 24
+  },
+  "basetenlabs/truss": {
+    "header_merge": 139,
+    "spine_in_window": 140
+  },
+  "bentoml/BentoML": {
+    "header_squash": 305,
+    "marked_control": 59,
+    "spine_in_window": 315
+  },
+  "bespokelabsai/curator": {
+    "header_merge": 31,
+    "header_squash": 106,
+    "marked_control": 3,
+    "side_unqualified": 1,
+    "spine_in_window": 530
+  },
+  "blorm-network/ZerePy": {
+    "header_merge": 42,
+    "spine_in_window": 57
+  },
+  "br-g/openf1": {
+    "header_squash": 10,
+    "spine_in_window": 103
+  },
+  "bruin-data/ingestr": {
+    "header_merge": 243,
+    "header_squash": 88,
+    "marked_control": 2,
+    "side_unqualified": 11,
+    "spine_in_window": 420
+  },
+  "cartography-cncf/cartography": {
+    "header_squash": 715,
+    "marked_control": 212,
+    "spine_in_window": 716
+  },
+  "clemlesne/scrape-it-now": {},
+  "comet-ml/opik": {
+    "header_squash": 3771,
+    "marked_control": 933,
+    "spine_in_window": 4419
+  },
+  "commaai/opendbc": {
+    "header_squash": 953,
+    "marked_control": 13,
+    "spine_in_window": 1129
+  },
+  "commaai/openpilot": {
+    "header_squash": 2063,
+    "marked_control": 155,
+    "spine_in_window": 2518
+  },
+  "crewAIInc/crewAI": {
+    "header_merge": 21,
+    "header_squash": 713,
+    "marked_control": 27,
+    "spine_in_window": 1032
+  },
+  "crewAIInc/crewAI-tools": {
+    "header_merge": 33,
+    "header_squash": 115,
+    "marked_control": 6,
+    "spine_in_window": 178
+  },
+  "dagster-io/dagster": {
+    "duplicate": 2,
+    "header_squash": 4617,
+    "marked_control": 123,
+    "spine_in_window": 5172
+  },
+  "devitocodes/devito": {
+    "header_merge": 266,
+    "spine_in_window": 272
+  },
+  "dlt-hub/dlt": {
+    "header_squash": 667,
+    "marked_control": 1,
+    "spine_in_window": 701
+  },
+  "dropseed/plain": {
+    "header_squash": 15,
+    "spine_in_window": 2914
+  },
+  "electricitymaps/electricitymaps-contrib": {
+    "header_squash": 653,
+    "marked_control": 145,
+    "spine_in_window": 824
+  },
+  "exo-lang/exo": {
+    "header_squash": 33,
+    "marked_control": 15,
+    "spine_in_window": 33
+  },
+  "facebookresearch/fastMRI": {
+    "header_squash": 1,
+    "spine_in_window": 1
+  },
+  "featureform/enrichmcp": {
+    "header_squash": 82,
+    "marked_control": 7,
+    "spine_in_window": 83
+  },
+  "fishaudio/fish-speech": {
+    "header_squash": 90,
+    "marked_control": 48,
+    "spine_in_window": 98
+  },
+  "frenck/spook": {
+    "header_merge": 10,
+    "header_squash": 161,
+    "marked_control": 135,
+    "spine_in_window": 174
+  },
+  "getsentry/sentry": {
+    "header_squash": 22874,
+    "marked_control": 1299,
+    "spine_in_window": 23252
+  },
+  "getsentry/sentry-python": {
+    "header_squash": 839,
+    "marked_control": 99,
+    "spine_in_window": 891
+  },
+  "gptme/gptme": {
+    "header_squash": 1098,
+    "marked_control": 73,
+    "spine_in_window": 1611
+  },
+  "huggingface/huggingface_hub": {
+    "header_squash": 615,
+    "marked_control": 68,
+    "spine_in_window": 644
+  },
+  "huggingface/smolagents": {
+    "header_merge": 15,
+    "header_squash": 814,
+    "marked_control": 5,
+    "spine_in_window": 872
+  },
+  "ikamensh/flynt": {
+    "header_squash": 39,
+    "marked_control": 5,
+    "spine_in_window": 64
+  },
+  "janbjorge/pgqueuer": {
+    "header_squash": 165,
+    "marked_control": 2,
+    "spine_in_window": 221
+  },
+  "joshyattridge/smart-money-concepts": {
+    "header_merge": 9,
+    "spine_in_window": 22
+  },
+  "keephq/keep": {
+    "header_squash": 1024,
+    "marked_control": 43,
+    "spine_in_window": 1025
+  },
+  "kohya-ss/sd-scripts": {
+    "header_merge": 20,
+    "spine_in_window": 21
+  },
+  "langchain-ai/langgraph": {
+    "header_squash": 1344,
+    "marked_control": 160,
+    "spine_in_window": 1826
+  },
+  "langchain-ai/langsmith-sdk": {
+    "header_squash": 746,
+    "marked_control": 81,
+    "spine_in_window": 746
+  },
+  "marimo-team/marimo": {
+    "header_squash": 3169,
+    "marked_control": 513,
+    "spine_in_window": 3347
+  },
+  "mem0ai/mem0": {
+    "header_squash": 825,
+    "marked_control": 41,
+    "spine_in_window": 849
+  },
+  "microsoft/Olive": {
+    "header_squash": 525,
+    "marked_control": 10,
+    "spine_in_window": 525
+  },
+  "microsoft/RD-Agent": {
+    "header_squash": 588,
+    "marked_control": 14,
+    "spine_in_window": 595
+  },
+  "microsoft/autogen": {
+    "header_squash": 767,
+    "marked_control": 13,
+    "spine_in_window": 823
+  },
+  "microsoft/debugpy": {
+    "header_squash": 51,
+    "spine_in_window": 51
+  },
+  "microsoft/graphrag": {
+    "header_squash": 174,
+    "marked_control": 2,
+    "spine_in_window": 174
+  },
+  "microsoft/magentic-ui": {
+    "header_squash": 122,
+    "marked_control": 7,
+    "spine_in_window": 523
+  },
+  "microsoft/promptflow": {
+    "header_squash": 41,
+    "marked_control": 1,
+    "spine_in_window": 41
+  },
+  "mistralai/mistral-common": {
+    "header_merge": 22,
+    "header_squash": 74,
+    "marked_control": 4,
+    "spine_in_window": 96
+  },
+  "mlflow/mlflow": {
+    "header_merge": 2,
+    "header_squash": 4542,
+    "marked_control": 634,
+    "spine_in_window": 4547
+  },
+  "modelcontextprotocol/python-sdk": {
+    "header_merge": 23,
+    "header_squash": 492,
+    "marked_control": 25,
+    "spine_in_window": 556
+  },
+  "morphik-org/morphik-core": {
+    "header_squash": 144,
+    "spine_in_window": 540
+  },
+  "mrwadams/stride-gpt": {
+    "header_merge": 3,
+    "header_squash": 9,
+    "marked_control": 6,
+    "spine_in_window": 41
+  },
+  "n3d1117/chatgpt-telegram-bot": {},
+  "nerfstudio-project/nerfstudio": {
+    "header_squash": 22,
+    "spine_in_window": 22
+  },
+  "netket/netket": {
+    "header_squash": 119,
+    "marked_control": 9,
+    "spine_in_window": 312
+  },
+  "onnx/onnx": {
+    "header_squash": 690,
+    "marked_control": 160,
+    "spine_in_window": 691
+  },
+  "onyx-dot-app/onyx": {
+    "header_merge": 25,
+    "header_squash": 3805,
+    "marked_control": 411,
+    "spine_in_window": 4039
+  },
+  "open-webui/open-webui": {
+    "header_merge": 99,
+    "header_squash": 1,
+    "marked_control": 1,
+    "spine_in_window": 131
+  },
+  "openai/openai-agents-python": {
+    "header_merge": 36,
+    "header_squash": 905,
+    "marked_control": 149,
+    "spine_in_window": 1098
+  },
+  "oraios/serena": {
+    "header_merge": 211,
+    "header_squash": 86,
+    "marked_control": 11,
+    "side_unqualified": 10,
+    "spine_in_window": 1008
+  },
+  "patched-codes/patchwork": {
+    "header_merge": 8,
+    "header_squash": 28,
+    "marked_control": 1,
+    "spine_in_window": 76
+  },
+  "potpie-ai/potpie": {
+    "header_merge": 35,
+    "header_squash": 194,
+    "marked_control": 66,
+    "spine_in_window": 238
+  },
+  "pydata/pandas-datareader": {
+    "header_merge": 3,
+    "spine_in_window": 3
+  },
+  "python/devguide": {
+    "header_squash": 173,
+    "marked_control": 7,
+    "spine_in_window": 209
+  },
+  "pytorch/pytorch": {
+    "header_squash": 26,
+    "marked_control": 16,
+    "spine_in_window": 19064
+  },
+  "ray-project/ray": {
+    "header_squash": 6316,
+    "marked_control": 225,
+    "spine_in_window": 6320
+  },
+  "reflex-dev/reflex": {
+    "header_squash": 861,
+    "marked_control": 15,
+    "spine_in_window": 861
+  },
+  "roboflow/inference": {
+    "header_merge": 731,
+    "header_squash": 213,
+    "marked_control": 18,
+    "side_unqualified": 20,
+    "spine_in_window": 948
+  },
+  "saturday06/VRM-Addon-for-Blender": {
+    "header_merge": 153,
+    "header_squash": 214,
+    "marked_control": 215,
+    "side_unqualified": 59,
+    "spine_in_window": 1642
+  },
+  "simonw/llm": {
+    "header_squash": 54,
+    "marked_control": 1,
+    "spine_in_window": 393
+  },
+  "skypilot-org/skypilot": {
+    "header_squash": 2730,
+    "marked_control": 140,
+    "spine_in_window": 2734
+  },
+  "sooperset/mcp-atlassian": {
+    "header_merge": 6,
+    "header_squash": 474,
+    "marked_control": 7,
+    "spine_in_window": 529
+  },
+  "spcl/dace": {
+    "header_squash": 223,
+    "marked_control": 3,
+    "spine_in_window": 232
+  },
+  "stair-lab/kg-gen": {
+    "header_merge": 19,
+    "spine_in_window": 59
+  },
+  "stanfordnlp/dspy": {
+    "header_squash": 745,
+    "marked_control": 24,
+    "spine_in_window": 886
+  },
+  "strawberry-graphql/strawberry": {
+    "header_squash": 367,
+    "marked_control": 181,
+    "spine_in_window": 518
+  },
+  "superlinear-ai/raglite": {
+    "header_squash": 67,
+    "marked_control": 1,
+    "spine_in_window": 72
+  },
+  "test-zeus-ai/testzeus-hercules": {
+    "header_squash": 23,
+    "marked_control": 5,
+    "spine_in_window": 146
+  },
+  "tinygrad/tinygrad": {
+    "header_merge": 2,
+    "header_squash": 5265,
+    "marked_control": 8,
+    "spine_in_window": 5415
+  },
+  "unclecode/crawl4ai": {
+    "header_merge": 9,
+    "header_squash": 12,
+    "marked_control": 5,
+    "side_unqualified": 1,
+    "spine_in_window": 227
+  },
+  "virattt/ai-hedge-fund": {
+    "header_merge": 42,
+    "spine_in_window": 601
+  },
+  "vllm-project/vllm": {
+    "header_squash": 11441,
+    "marked_control": 369,
+    "spine_in_window": 11452
+  },
+  "vlm-run/vlmrun-hub": {
+    "header_squash": 84,
+    "marked_control": 1,
+    "spine_in_window": 103
+  },
+  "wandb/wandb": {
+    "header_squash": 1660,
+    "marked_control": 352,
+    "spine_in_window": 1660
+  },
+  "wandb/weave": {
+    "header_squash": 1957,
+    "marked_control": 25,
+    "spine_in_window": 2276
+  },
+  "weecology/DeepForest": {
+    "header_merge": 94,
+    "header_squash": 91,
+    "marked_control": 1,
+    "spine_in_window": 186
+  },
+  "whitphx/streamlit-webrtc": {
+    "header_squash": 220,
+    "marked_control": 123,
+    "spine_in_window": 398
+  },
+  "writer/writer-framework": {
+    "header_merge": 404,
+    "header_squash": 74,
+    "side_unqualified": 3,
+    "spine_in_window": 522
+  },
+  "zauberzeug/nicegui": {
+    "header_merge": 2,
+    "header_squash": 485,
+    "marked_control": 66,
+    "spine_in_window": 746
+  },
+  "zenml-io/zenml": {
+    "header_merge": 52,
+    "header_squash": 774,
+    "marked_control": 118,
+    "spine_in_window": 828
+  }
+}

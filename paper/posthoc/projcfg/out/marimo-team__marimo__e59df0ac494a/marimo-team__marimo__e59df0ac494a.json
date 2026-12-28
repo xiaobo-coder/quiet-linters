@@ -1,0 +1,32 @@
+[
+ {
+  "id": "a-2892580326-130-156",
+  "file": "marimo/_ast/compiler.py",
+  "line": 130,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "attr-defined"
+  ]
+ },
+ {
+  "id": "a-2892580326-1200-179",
+  "file": "marimo/_plugins/ui/_impl/input.py",
+  "line": 1200,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "no-untyped-call"
+  ]
+ }
+]

@@ -1,0 +1,630 @@
+{
+  "additional_archives": {
+    "candidate_flow": {
+      "agent/agent_any": {
+        "candidates": 696,
+        "cap": 1,
+        "diff_unavailable": 21,
+        "eligible": 608,
+        "root_missing": 34,
+        "zero": 32
+      },
+      "agent/agent_both": {
+        "candidates": 93,
+        "cap": 4,
+        "diff_unavailable": 5,
+        "eligible": 80,
+        "root_missing": 3,
+        "zero": 1
+      },
+      "agent/agent_supp": {
+        "candidates": 107,
+        "cap": 5,
+        "diff_unavailable": 1,
+        "eligible": 99,
+        "zero": 2
+      },
+      "agent/unsampled": {
+        "candidates": 4627,
+        "cap": 14,
+        "diff_unavailable": 1135,
+        "eligible": 893,
+        "root_missing": 88,
+        "zero": 2497
+      },
+      "comparison/human": {
+        "candidates": 191,
+        "cap": 4,
+        "diff_unavailable": 9,
+        "eligible": 106,
+        "root_missing": 10,
+        "zero": 62
+      },
+      "comparison/unsampled": {
+        "candidates": 29336,
+        "cap": 285,
+        "diff_unavailable": 11760,
+        "eligible": 4108,
+        "root_missing": 2754,
+        "zero": 10429
+      }
+    },
+    "exclude_all_phase2": {
+      "breadth": {
+        "arm_repos": [
+          11,
+          19
+        ],
+        "ci95": [
+          -17.675792824845747,
+          24.71536775245215
+        ],
+        "diff_pp": 5.2957318853272595,
+        "informative": false,
+        "percent": [
+          35.35353535353536,
+          30.0578034682081
+        ],
+        "raw_units": [
+          99.0,
+          208.0
+        ],
+        "repos": 9
+      },
+      "frequency": {
+        "agent": 534,
+        "agent_pct": 4.119850187265918,
+        "ci90": [
+          -4.2744564493395085,
+          -0.2823475456667297
+        ],
+        "ci95": [
+          -4.6839517043583,
+          0.12714770935206143
+        ],
+        "comparison": 1181,
+        "comparison_pct": 6.398252184769037,
+        "diff_pp": -2.2784019975031193,
+        "repos": 27,
+        "se_pp": 1.1702822940076212,
+        "tost": {
+          "1": {
+            "lower_p": 0.8576590991530848,
+            "passes": false,
+            "upper_p": 0.004739045259634258
+          },
+          "2": {
+            "lower_p": 0.5930855739459497,
+            "passes": false,
+            "upper_p": 0.0005696311876317884
+          }
+        }
+      },
+      "unused": {
+        "arm_repos": [
+          4,
+          11
+        ],
+        "ci95": [
+          -66.66666666666666,
+          14.285714285714285
+        ],
+        "diff_pp": -0.526870389884089,
+        "informative": false,
+        "percent": [
+          7.6923076923076925,
+          8.219178082191782
+        ],
+        "raw_units": [
+          13.0,
+          21.0
+        ],
+        "repos": 3,
+        "undecidable_all": [
+          0.0,
+          0.0
+        ],
+        "undecidable_on_support": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "exclude_enrichment_only": {
+      "breadth": {
+        "arm_repos": [
+          22,
+          32
+        ],
+        "ci95": [
+          -36.90075732738537,
+          18.032837403718545
+        ],
+        "diff_pp": -7.858521599652018,
+        "informative": true,
+        "percent": [
+          35.82089552238806,
+          43.67941712204008
+        ],
+        "raw_units": [
+          201.0,
+          463.0
+        ],
+        "repos": 17
+      },
+      "frequency": {
+        "agent": 825,
+        "agent_pct": 6.0606060606060606,
+        "ci90": [
+          -3.7941390708514358,
+          0.19817947489183751
+        ],
+        "ci95": [
+          -4.187461465393489,
+          0.5915018694338909
+        ],
+        "comparison": 1730,
+        "comparison_pct": 7.858585858585859,
+        "diff_pp": -1.7979797979797991,
+        "repos": 64,
+        "se_pp": 1.1957329677150863,
+        "tost": {
+          "1": {
+            "lower_p": 0.7465090824907767,
+            "passes": false,
+            "upper_p": 0.011233501508436165
+          },
+          "2": {
+            "lower_p": 0.43318826141867944,
+            "passes": false,
+            "upper_p": 0.0011552275642674856
+          }
+        }
+      },
+      "unused": {
+        "arm_repos": [
+          9,
+          18
+        ],
+        "ci95": [
+          -37.72191673212883,
+          34.434897554527424
+        ],
+        "diff_pp": -0.32821474621967106,
+        "informative": false,
+        "percent": [
+          21.05263157894737,
+          21.380846325167038
+        ],
+        "raw_units": [
+          19.0,
+          100.0
+        ],
+        "repos": 6,
+        "undecidable_all": [
+          0.0,
+          0.012658227848101266
+        ],
+        "undecidable_on_support": [
+          0.0,
+          0.0196078431372549
+        ]
+      }
+    },
+    "matched_agent_counts_by_phase2_role": {
+      "agent_any": {
+        "adding": 0,
+        "agent_prs": 279
+      },
+      "agent_both": {
+        "adding": 28,
+        "agent_prs": 28
+      },
+      "agent_supp": {
+        "adding": 54,
+        "agent_prs": 58
+      },
+      "unsampled": {
+        "adding": 22,
+        "agent_prs": 510
+      }
+    },
+    "newly_measured_prs": 28,
+    "original": {
+      "breadth": {
+        "arm_repos": [
+          26,
+          32
+        ],
+        "ci95": [
+          -32.38117847211137,
+          8.63422923245559
+        ],
+        "diff_pp": -14.191184308709104,
+        "informative": true,
+        "percent": [
+          33.64779874213836,
+          47.83898305084746
+        ],
+        "raw_units": [
+          318.0,
+          1060.0
+        ],
+        "repos": 20
+      },
+      "frequency": {
+        "agent": 875,
+        "agent_pct": 11.885714285714286,
+        "ci90": [
+          1.187987772373893,
+          5.726297941911824
+        ],
+        "ci95": [
+          0.7408743963732598,
+          6.173411317912457
+        ],
+        "comparison": 1799,
+        "comparison_pct": 8.428571428571427,
+        "diff_pp": 3.4571428571428586,
+        "repos": 64,
+        "se_pp": 1.3592620491716911,
+        "tost": {
+          "1": {
+            "lower_p": 0.0008491345742067136,
+            "passes": false,
+            "upper_p": 0.9622865851601063
+          },
+          "2": {
+            "lower_p": 8.042019168182901e-05,
+            "passes": false,
+            "upper_p": 0.8560975543126945
+          }
+        }
+      },
+      "unused": {
+        "arm_repos": [
+          16,
+          19
+        ],
+        "ci95": [
+          -35.416666666666664,
+          13.450506186726658
+        ],
+        "diff_pp": -4.04452690166976,
+        "informative": false,
+        "percent": [
+          16.363636363636363,
+          20.408163265306122
+        ],
+        "raw_units": [
+          55.0,
+          114.0
+        ],
+        "repos": 10,
+        "undecidable_all": [
+          0.0,
+          0.012422360248447204
+        ],
+        "undecidable_on_support": [
+          0.0,
+          0.017241379310344827
+        ]
+      }
+    }
+  },
+  "extra_matched_measurements_after_recovery": 111,
+  "first_archives": {
+    "candidate_flow": {
+      "agent/agent_any": {
+        "candidates": 696,
+        "cap": 1,
+        "diff_unavailable": 21,
+        "eligible": 608,
+        "root_missing": 34,
+        "zero": 32
+      },
+      "agent/agent_both": {
+        "candidates": 93,
+        "cap": 4,
+        "diff_unavailable": 5,
+        "eligible": 80,
+        "root_missing": 3,
+        "zero": 1
+      },
+      "agent/agent_supp": {
+        "candidates": 107,
+        "cap": 5,
+        "diff_unavailable": 1,
+        "eligible": 99,
+        "zero": 2
+      },
+      "agent/unsampled": {
+        "candidates": 4627,
+        "cap": 14,
+        "diff_unavailable": 1173,
+        "eligible": 858,
+        "root_missing": 88,
+        "zero": 2494
+      },
+      "comparison/human": {
+        "candidates": 191,
+        "cap": 4,
+        "diff_unavailable": 9,
+        "eligible": 106,
+        "root_missing": 10,
+        "zero": 62
+      },
+      "comparison/unsampled": {
+        "candidates": 29336,
+        "cap": 284,
+        "diff_unavailable": 11884,
+        "eligible": 3988,
+        "root_missing": 2754,
+        "zero": 10426
+      }
+    },
+    "exclude_all_phase2": {
+      "breadth": {
+        "arm_repos": [
+          11,
+          18
+        ],
+        "ci95": [
+          -18.167443905962184,
+          24.403426822042263
+        ],
+        "diff_pp": 4.872878847087519,
+        "informative": false,
+        "percent": [
+          35.35353535353536,
+          30.480656506447836
+        ],
+        "raw_units": [
+          99.0,
+          207.0
+        ],
+        "repos": 9
+      },
+      "frequency": {
+        "agent": 506,
+        "agent_pct": 4.3478260869565215,
+        "ci90": [
+          -4.146759263396174,
+          -0.06931451789499432
+        ],
+        "ci95": [
+          -4.56500794252111,
+          0.3489341612299417
+        ],
+        "comparison": 1123,
+        "comparison_pct": 6.455862977602106,
+        "diff_pp": -2.108036890645584,
+        "repos": 27,
+        "se_pp": 1.1952984013197572,
+        "tost": {
+          "1": {
+            "lower_p": 0.8187728262394709,
+            "passes": false,
+            "upper_p": 0.0075808189832797844
+          },
+          "2": {
+            "lower_p": 0.5356629497837877,
+            "passes": false,
+            "upper_p": 0.0009953772452744563
+          }
+        }
+      },
+      "unused": {
+        "arm_repos": [
+          4,
+          11
+        ],
+        "ci95": [
+          -66.66666666666666,
+          14.285714285714285
+        ],
+        "diff_pp": -0.526870389884089,
+        "informative": false,
+        "percent": [
+          7.6923076923076925,
+          8.219178082191782
+        ],
+        "raw_units": [
+          13.0,
+          21.0
+        ],
+        "repos": 3,
+        "undecidable_all": [
+          0.0,
+          0.0
+        ],
+        "undecidable_on_support": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "exclude_enrichment_only": {
+      "breadth": {
+        "arm_repos": [
+          22,
+          31
+        ],
+        "ci95": [
+          -36.55990451503745,
+          20.317339061086567
+        ],
+        "diff_pp": -6.655294953802421,
+        "informative": true,
+        "percent": [
+          35.82089552238806,
+          42.47619047619048
+        ],
+        "raw_units": [
+          201.0,
+          443.0
+        ],
+        "repos": 17
+      },
+      "frequency": {
+        "agent": 792,
+        "agent_pct": 6.313131313131313,
+        "ci90": [
+          -3.6717678356439905,
+          0.43102709490324553
+        ],
+        "ci95": [
+          -4.075974340688141,
+          0.8352335999473968
+        ],
+        "comparison": 1663,
+        "comparison_pct": 7.933501683501685,
+        "diff_pp": -1.6203703703703725,
+        "repos": 64,
+        "se_pp": 1.2288215737344945,
+        "tost": {
+          "1": {
+            "lower_p": 0.6922871200343288,
+            "passes": false,
+            "upper_p": 0.018438102492750783
+          },
+          "2": {
+            "lower_p": 0.37919404408460344,
+            "passes": false,
+            "upper_p": 0.0022521718974991604
+          }
+        }
+      },
+      "unused": {
+        "arm_repos": [
+          9,
+          18
+        ],
+        "ci95": [
+          -37.72191673212883,
+          34.434897554527424
+        ],
+        "diff_pp": -0.32821474621967106,
+        "informative": false,
+        "percent": [
+          21.05263157894737,
+          21.380846325167038
+        ],
+        "raw_units": [
+          19.0,
+          100.0
+        ],
+        "repos": 6,
+        "undecidable_all": [
+          0.0,
+          0.012738853503184714
+        ],
+        "undecidable_on_support": [
+          0.0,
+          0.0196078431372549
+        ]
+      }
+    },
+    "matched_agent_counts_by_phase2_role": {
+      "agent_any": {
+        "adding": 0,
+        "agent_prs": 274
+      },
+      "agent_both": {
+        "adding": 28,
+        "agent_prs": 28
+      },
+      "agent_supp": {
+        "adding": 52,
+        "agent_prs": 56
+      },
+      "unsampled": {
+        "adding": 22,
+        "agent_prs": 483
+      }
+    },
+    "newly_measured_prs": 28,
+    "original": {
+      "breadth": {
+        "arm_repos": [
+          26,
+          31
+        ],
+        "ci95": [
+          -32.684461955052285,
+          7.9751409499328325
+        ],
+        "diff_pp": -14.16049535945279,
+        "informative": true,
+        "percent": [
+          33.01587301587302,
+          47.17636837532581
+        ],
+        "raw_units": [
+          315.0,
+          1039.0
+        ],
+        "repos": 20
+      },
+      "frequency": {
+        "agent": 841,
+        "agent_pct": 12.128418549346017,
+        "ci90": [
+          1.1341232856688284,
+          5.9209698574148035
+        ],
+        "ci95": [
+          0.6625241549050735,
+          6.392568988178558
+        ],
+        "comparison": 1730,
+        "comparison_pct": 8.600871977804202,
+        "diff_pp": 3.527546571541816,
+        "repos": 64,
+        "se_pp": 1.4337007910687574,
+        "tost": {
+          "1": {
+            "lower_p": 0.001219677760521208,
+            "passes": false,
+            "upper_p": 0.9586209154360169
+          },
+          "2": {
+            "lower_p": 0.0001368775410320629,
+            "passes": false,
+            "upper_p": 0.8546322127175221
+          }
+        }
+      },
+      "unused": {
+        "arm_repos": [
+          16,
+          19
+        ],
+        "ci95": [
+          -36.54165805195054,
+          13.27178617998385
+        ],
+        "diff_pp": -4.3910806174957155,
+        "informative": false,
+        "percent": [
+          16.363636363636363,
+          20.754716981132077
+        ],
+        "raw_units": [
+          55.0,
+          113.0
+        ],
+        "repos": 10,
+        "undecidable_all": [
+          0.0,
+          0.0125
+        ],
+        "undecidable_on_support": [
+          0.0,
+          0.017391304347826087
+        ]
+      }
+    }
+  },
+  "resolved_eligibility": 162
+}

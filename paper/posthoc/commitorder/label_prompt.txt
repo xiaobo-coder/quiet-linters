@@ -1,0 +1,10 @@
+items.txt has 560 git commit messages, one per line: an id, a tab, then the message (line breaks shown as " / "; some
+trailer lines were removed). Label each message by its stated purpose:
+S = the message says, at least in part, that the commit fixes, addresses or silences findings of a static checker:
+    a linter (ruff, flake8, pylint, eslint...), a type checker (mypy, pyright, pyre...), pre-commit hooks, or lint/type
+    errors or warnings in general (e.g. "fix mypy errors", "fix lint", "add type: ignore", "satisfy pyright",
+    "resolve type-checking issues", "add noqa").
+T = not S, but the message says the commit fixes CI or failing tests/builds (e.g. "fix CI", "fix failing tests").
+N = neither: feature work, refactoring, docs, formatting-only ("apply ruff format" without lint findings counts as N),
+    or a purpose not stated. Mentions of type annotations or typing as a feature are N unless they fix checker errors.
+Judge only the text. Output exactly 560 lines and nothing else, each "<id> <label>", e.g. "C0001 N", in id order.

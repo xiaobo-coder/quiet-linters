@@ -1,0 +1,41 @@
+[
+ {
+  "id": "a-3118862430-9-100",
+  "file": "mace/cli/convert_cueq_e3nn.py",
+  "line": 9,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": ".mypy.ini: [mypy]: python_version: Python 3.8 is not supported (must be 3.10 or higher)\n",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": ".mypy.ini: [mypy]: python_version: Python 3.8 is not supported (must be 3.10 or higher)\n",
+  "rm_codes": []
+ },
+ {
+  "id": "a-3118862430-42-117",
+  "file": "mace/tools/cg_cueq_tools.py",
+  "line": 42,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": ".mypy.ini: [mypy]: python_version: Python 3.8 is not supported (must be 3.10 or higher)\n",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": ".mypy.ini: [mypy]: python_version: Python 3.8 is not supported (must be 3.10 or higher)\n",
+  "rm_codes": []
+ },
+ {
+  "id": "a-3118862430-43-126",
+  "file": "mace/tools/cg_cueq_tools.py",
+  "line": 43,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": ".mypy.ini: [mypy]: python_version: Python 3.8 is not supported (must be 3.10 or higher)\n",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": ".mypy.ini: [mypy]: python_version: Python 3.8 is not supported (must be 3.10 or higher)\n",
+  "rm_codes": []
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "h-2417907396-7-4",
+  "file": "agentops/helpers/system.py",
+  "line": 7,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-untyped"
+  ]
+ }
+]

@@ -1,0 +1,254 @@
+{
+ "items": [
+  {
+   "item_id": "A051",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Windows-only attribute used under a platform guard."
+  },
+  {
+   "item_id": "A052",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely a typing limitation of the third-party decorator."
+  },
+  {
+   "item_id": "A053",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Async-dispatch decoration may obscure the override signature; the base signature is not shown."
+  },
+  {
+   "item_id": "A054",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Suppresses function complexity and branch-count limits."
+  },
+  {
+   "item_id": "A055",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "C",
+   "notes": "Assigns None to an imported callable; safe subsequent handling is not shown."
+  },
+  {
+   "item_id": "A056",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint;noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "The comment explains that imports force lazy modules to load before patching."
+  },
+  {
+   "item_id": "A057",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "The ignored diagnostic and enclosing return annotation are not shown."
+  },
+  {
+   "item_id": "A058",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Leaves the generic serializer base unparameterized."
+  },
+  {
+   "item_id": "A059",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "The nearby comment explicitly describes mode-dependent response types."
+  },
+  {
+   "item_id": "A060",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely reflects dynamically populated configuration being treated as indexable."
+  },
+  {
+   "item_id": "A061",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Class-name checking does not statically narrow the parent to Project."
+  },
+  {
+   "item_id": "A062",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely a typing limitation around the response object's runtime class method."
+  },
+  {
+   "item_id": "A063",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Executable negative test intentionally supplies None to verify validation."
+  },
+  {
+   "item_id": "A064",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Suppresses dependency resolution and attribute typing issues in a type-checking import."
+  },
+  {
+   "item_id": "A065",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Uses a private dataclasses attribute while constructing a class dynamically."
+  },
+  {
+   "item_id": "A066",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Compatibility fallback for Python 3.9, where zip lacks strict."
+  },
+  {
+   "item_id": "A067",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Checks a runtime response extension guarded by hasattr."
+  },
+  {
+   "item_id": "A068",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Intentional wildcard re-export for legacy import compatibility."
+  },
+  {
+   "item_id": "A069",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Runtime subclass dispatch selects a model-specific streaming method."
+  },
+  {
+   "item_id": "A070",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Async-generator __aiter__ can trigger an overridden-method classification mismatch; no generation evidence is shown."
+  },
+  {
+   "item_id": "A071",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "block",
+   "Q5_reason": "A",
+   "notes": "Standalone disable covers the remaining class block; likely concerns async-generator method classification."
+  },
+  {
+   "item_id": "A072",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Dynamically patches an attribute onto a third-party class."
+  },
+  {
+   "item_id": "A073",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "The scaler type and ignored diagnostic are not visible."
+  },
+  {
+   "item_id": "A074",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "The container declaration and ignored diagnostic are not shown."
+  },
+  {
+   "item_id": "A075",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "D401 concerns imperative wording in docstrings; no docstring is visible here."
+  }
+ ]
+}

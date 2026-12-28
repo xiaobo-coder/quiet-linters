@@ -1,0 +1,3 @@
+Note added 2026-12-16 after hashing, before computing: PREDICTIONS-M.md quotes the pooled Python-PR estimate as +4.9 pp
+from memory; the value in Table 7 (macro HOnePyEst) is +3.5 pp. The predictions are the orderings, evaluated against
+the actual reference values (+3.5 pp pooled; -0.1 pp Mantel-Haenszel; window: the window rows of Table 7).

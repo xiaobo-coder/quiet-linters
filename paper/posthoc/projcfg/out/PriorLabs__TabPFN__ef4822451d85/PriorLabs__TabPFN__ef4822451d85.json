@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-3767910150-3-163",
+  "file": "src/tabpfn/preprocessors/nan_handling_polynomial_features_step.py",
+  "line": 3,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F403"
+  ]
+ }
+]

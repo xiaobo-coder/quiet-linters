@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-3991501728-27-165",
+  "file": "src/mcp_atlassian/servers/context.py",
+  "line": 27,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "assignment"
+  ]
+ }
+]

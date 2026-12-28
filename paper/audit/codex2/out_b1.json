@@ -1,0 +1,254 @@
+{
+ "items": [
+  {
+   "item_id": "A001",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Docker annotation depends on an import whose type is unavailable."
+  },
+  {
+   "item_id": "A002",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "Y",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "SDK-client path and response-parsing style suggest generated code; likely a parse_obj_as typing limitation."
+  },
+  {
+   "item_id": "A003",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Intentional runtime monkey patch of a method."
+  },
+  {
+   "item_id": "A004",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Suppresses the too-many-statements rule."
+  },
+  {
+   "item_id": "A005",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "The type of self.config and the unpacking error are not shown."
+  },
+  {
+   "item_id": "A006",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Intentional runtime replacement of library functions."
+  },
+  {
+   "item_id": "A007",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Uses the generic Context base without supplying type arguments."
+  },
+  {
+   "item_id": "A008",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "No particular lint violation is apparent."
+  },
+  {
+   "item_id": "A009",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Windows-only attribute is protected by a platform check."
+  },
+  {
+   "item_id": "A010",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Uses None as the fallback when an optional dependency cannot be imported."
+  },
+  {
+   "item_id": "A011",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Retains an unused variable for future subcommand registration."
+  },
+  {
+   "item_id": "A012",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely missing or incomplete typing for a third-party import."
+  },
+  {
+   "item_id": "A013",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "C",
+   "notes": "The json field appears to conflict with an inherited method. A rule is named in parentheses, but the ignore directive itself is unqualified."
+  },
+  {
+   "item_id": "A014",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "IPython injects this global at runtime; absence is handled explicitly."
+  },
+  {
+   "item_id": "A015",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Provider-specific attribute is checked dynamically with hasattr."
+  },
+  {
+   "item_id": "A016",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Intentional broad exception boundary produces a failure result containing the error and traceback."
+  },
+  {
+   "item_id": "A017",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely unavailable or incomplete typing for the optional wandb import."
+  },
+  {
+   "item_id": "A018",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "D",
+   "notes": "The base-class definition and underlying type issue are not shown."
+  },
+  {
+   "item_id": "A019",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely a conditional or dynamic package export absent from static typing."
+  },
+  {
+   "item_id": "A020",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Class-name checking does not statically narrow the parent to Task."
+  },
+  {
+   "item_id": "A021",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Comment is outside the prompt string; likely suppresses line length."
+  },
+  {
+   "item_id": "A022",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Intentional invalid assignment tests that a frozen instance rejects mutation."
+  },
+  {
+   "item_id": "A023",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Suppresses docstring wording and line-length style rules."
+  },
+  {
+   "item_id": "A024",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Comment follows the closed SQL string; likely suppresses line length."
+  },
+  {
+   "item_id": "A025",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely a fixture-decorator typing limitation involving an async generator."
+  }
+ ]
+}

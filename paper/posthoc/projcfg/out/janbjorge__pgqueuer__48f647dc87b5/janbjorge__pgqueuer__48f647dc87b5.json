@@ -1,0 +1,45 @@
+[
+ {
+  "id": "h-2320723217-462-63",
+  "file": "pgqueuer/qb.py",
+  "line": 462,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "E501"
+  ]
+ },
+ {
+  "id": "h-2320723217-454-64",
+  "file": "pgqueuer/qb.py",
+  "line": 454,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "E501"
+  ]
+ },
+ {
+  "id": "h-2320723217-448-65",
+  "file": "pgqueuer/qb.py",
+  "line": 448,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

@@ -1,0 +1,538 @@
+{
+  "apr_nov": {
+    "any_percent": {
+      "difference": 9.086802581144562,
+      "merges_on_support": {
+        "signed": 1381,
+        "unsigned": 1377
+      },
+      "numerator_denominator": {
+        "signed": [
+          302,
+          1381
+        ],
+        "unsigned": [
+          176,
+          1377
+        ]
+      },
+      "paired_repositories": 22,
+      "percentile_95": [
+        3.096282669169386,
+        19.074726867522873
+      ],
+      "signed": 21.868211440984794,
+      "unsigned": 12.781408859840232
+    },
+    "broad_percent": {
+      "difference": -4.366619772379071,
+      "merges_on_support": {
+        "signed": 1343,
+        "unsigned": 1199
+      },
+      "numerator_denominator": {
+        "signed": [
+          27,
+          1139
+        ],
+        "unsigned": [
+          51,
+          757
+        ]
+      },
+      "paired_repositories": 10,
+      "percentile_95": [
+        -48.93150488589893,
+        0.5997816314925188
+      ],
+      "signed": 2.370500438981563,
+      "unsigned": 6.737120211360634
+    },
+    "descriptive_size_scope": {
+      "signed": {
+        "included": {
+          "added_lines": 574147,
+          "directives": 1195,
+          "merges": 1384
+        },
+        "size_cap": {
+          "added_lines": 1576752,
+          "directives": 2396,
+          "merges": 98
+        }
+      },
+      "unsigned": {
+        "included": {
+          "added_lines": 526908,
+          "directives": 838,
+          "merges": 1422
+        },
+        "size_cap": {
+          "added_lines": 136652,
+          "directives": 255,
+          "merges": 24
+        }
+      }
+    },
+    "eligible": {
+      "signed": 1384,
+      "unsigned": 1422
+    },
+    "eligible_repositories": 33,
+    "flow": {
+      "included": 2806,
+      "incomplete_history": 14,
+      "no_python_additions": 1033,
+      "other_signature": 1335,
+      "size_cap": 122
+    },
+    "frame": 5310,
+    "frame_repositories": 36,
+    "per_kloc": {
+      "difference": 0.5105270862403017,
+      "merges_on_support": {
+        "signed": 1381,
+        "unsigned": 1377
+      },
+      "numerator_denominator": {
+        "signed": [
+          1194,
+          573487
+        ],
+        "unsigned": [
+          813,
+          517349
+        ]
+      },
+      "paired_repositories": 22,
+      "percentile_95": [
+        -0.22091932186402066,
+        1.216655933691316
+      ],
+      "signed": 2.0820001150854335,
+      "unsigned": 1.5714730288451315
+    },
+    "pooled_size_cutpoints": [
+      33,
+      97,
+      213,
+      507
+    ],
+    "size_adjusted_percent": {
+      "difference": 6.166461655341565,
+      "merges_on_support": {
+        "signed": 1363,
+        "unsigned": 1240
+      },
+      "numerator_denominator": {
+        "signed": [
+          91.57022065930147,
+          418.1895443023254
+        ],
+        "unsigned": [
+          65.78272276325094,
+          418.1895443023254
+        ]
+      },
+      "paired_cells": 57,
+      "paired_repositories": 21,
+      "percentile_95": [
+        2.274146376281525,
+        10.325006133031946
+      ],
+      "signed": 21.896822124539256,
+      "unsigned": 15.73036046919769
+    }
+  },
+  "dec_1_14": {
+    "any_percent": {
+      "difference": 13.122923588039868,
+      "merges_on_support": {
+        "signed": 28,
+        "unsigned": 86
+      },
+      "numerator_denominator": {
+        "signed": [
+          4,
+          28
+        ],
+        "unsigned": [
+          1,
+          86
+        ]
+      },
+      "paired_repositories": 6,
+      "signed": 14.285714285714286,
+      "unsigned": 1.1627906976744187
+    },
+    "broad_percent": {
+      "merges_on_support": {
+        "signed": 0,
+        "unsigned": 0
+      },
+      "paired_repositories": 0
+    },
+    "descriptive_size_scope": {
+      "signed": {
+        "included": {
+          "added_lines": 12865,
+          "directives": 7,
+          "merges": 31
+        },
+        "size_cap": {
+          "added_lines": 10221,
+          "directives": 7,
+          "merges": 1
+        }
+      },
+      "unsigned": {
+        "included": {
+          "added_lines": 63253,
+          "directives": 116,
+          "merges": 161
+        },
+        "size_cap": {
+          "added_lines": 134854,
+          "directives": 683,
+          "merges": 7
+        }
+      }
+    },
+    "eligible": {
+      "signed": 31,
+      "unsigned": 161
+    },
+    "eligible_repositories": 12,
+    "flow": {
+      "included": 192,
+      "incomplete_history": 1,
+      "no_python_additions": 52,
+      "other_signature": 27,
+      "size_cap": 8
+    },
+    "frame": 280,
+    "frame_repositories": 17,
+    "per_kloc": {
+      "difference": 0.533358109751009,
+      "merges_on_support": {
+        "signed": 28,
+        "unsigned": 86
+      },
+      "numerator_denominator": {
+        "signed": [
+          7,
+          12032
+        ],
+        "unsigned": [
+          1,
+          20651
+        ]
+      },
+      "paired_repositories": 6,
+      "signed": 0.581781914893617,
+      "unsigned": 0.048423805142608106
+    },
+    "pooled_size_cutpoints": [
+      28,
+      75,
+      176,
+      441
+    ],
+    "size_adjusted_percent": {
+      "difference": 8.173750583839329,
+      "merges_on_support": {
+        "signed": 17,
+        "unsigned": 43
+      },
+      "numerator_denominator": {
+        "signed": [
+          0.8333333333333334,
+          10.195238095238095
+        ],
+        "unsigned": [
+          0.0,
+          10.195238095238095
+        ]
+      },
+      "paired_cells": 9,
+      "paired_repositories": 4,
+      "signed": 8.173750583839329,
+      "unsigned": 0.0
+    }
+  },
+  "exploratory_leave_one_out": [
+    {
+      "adjusted_difference": 6.166461655341565,
+      "omitted_repository": "567-labs/instructor"
+    },
+    {
+      "adjusted_difference": 6.166461655341565,
+      "omitted_repository": "ACEsuit/mace"
+    },
+    {
+      "adjusted_difference": 7.008635968435867,
+      "omitted_repository": "BerriAI/litellm"
+    },
+    {
+      "adjusted_difference": 6.500574352614438,
+      "omitted_repository": "Blaizzy/mlx-audio"
+    },
+    {
+      "adjusted_difference": 5.9506519196320635,
+      "omitted_repository": "Blaizzy/mlx-vlm"
+    },
+    {
+      "adjusted_difference": 6.225565167131619,
+      "omitted_repository": "GodsScion/Auto_job_applier_linkedIn"
+    },
+    {
+      "adjusted_difference": 6.1716383663174526,
+      "omitted_repository": "JoshuaC215/agent-service-toolkit"
+    },
+    {
+      "adjusted_difference": 6.298733621848754,
+      "omitted_repository": "Kanaries/pygwalker"
+    },
+    {
+      "adjusted_difference": 6.732178243600698,
+      "omitted_repository": "Kiln-AI/Kiln"
+    },
+    {
+      "adjusted_difference": 4.999265946784814,
+      "omitted_repository": "MervinPraison/PraisonAI"
+    },
+    {
+      "adjusted_difference": 3.874717575971967,
+      "omitted_repository": "OpenAdaptAI/OpenAdapt"
+    },
+    {
+      "adjusted_difference": 6.166461655341565,
+      "omitted_repository": "PythonNest/PyNest"
+    },
+    {
+      "adjusted_difference": 6.116708115894312,
+      "omitted_repository": "Tasshack/dreame-vacuum"
+    },
+    {
+      "adjusted_difference": 6.107634989822108,
+      "omitted_repository": "Uberi/speech_recognition"
+    },
+    {
+      "adjusted_difference": 6.227087891813915,
+      "omitted_repository": "VRSEN/agency-swarm"
+    },
+    {
+      "adjusted_difference": 6.1786839355430025,
+      "omitted_repository": "basetenlabs/truss"
+    },
+    {
+      "adjusted_difference": 6.214933030943692,
+      "omitted_repository": "bespokelabsai/curator"
+    },
+    {
+      "adjusted_difference": 6.155764498303784,
+      "omitted_repository": "bruin-data/ingestr"
+    },
+    {
+      "adjusted_difference": 5.866777932637074,
+      "omitted_repository": "devitocodes/devito"
+    },
+    {
+      "adjusted_difference": 6.057044191210989,
+      "omitted_repository": "kohya-ss/musubi-tuner"
+    },
+    {
+      "adjusted_difference": 6.249005681613315,
+      "omitted_repository": "kohya-ss/sd-scripts"
+    },
+    {
+      "adjusted_difference": 6.1716383663174526,
+      "omitted_repository": "mrwadams/stride-gpt"
+    },
+    {
+      "adjusted_difference": 6.176850103644002,
+      "omitted_repository": "open-webui/open-webui"
+    },
+    {
+      "adjusted_difference": 5.911598249552252,
+      "omitted_repository": "oraios/serena"
+    },
+    {
+      "adjusted_difference": 6.1716383663174526,
+      "omitted_repository": "pydata/pandas-datareader"
+    },
+    {
+      "adjusted_difference": 6.1716383663174526,
+      "omitted_repository": "reflex-dev/reflex"
+    },
+    {
+      "adjusted_difference": 6.1716383663174526,
+      "omitted_repository": "saturday06/VRM-Addon-for-Blender"
+    },
+    {
+      "adjusted_difference": 6.1716383663174526,
+      "omitted_repository": "tinygrad/tinygrad"
+    },
+    {
+      "adjusted_difference": 6.380546547411595,
+      "omitted_repository": "unclecode/crawl4ai"
+    },
+    {
+      "adjusted_difference": 6.186564215006049,
+      "omitted_repository": "virattt/ai-hedge-fund"
+    },
+    {
+      "adjusted_difference": 6.025929785397563,
+      "omitted_repository": "weecology/DeepForest"
+    },
+    {
+      "adjusted_difference": 5.970874437417955,
+      "omitted_repository": "wizarrrr/wizarr"
+    },
+    {
+      "adjusted_difference": 6.166461655341565,
+      "omitted_repository": "zenml-io/zenml"
+    }
+  ],
+  "exploratory_single_side_commit": {
+    "any_percent": {
+      "difference": 2.8004116991165633,
+      "merges_on_support": {
+        "signed": 262,
+        "unsigned": 623
+      },
+      "numerator_denominator": {
+        "signed": [
+          25,
+          262
+        ],
+        "unsigned": [
+          42,
+          623
+        ]
+      },
+      "paired_repositories": 15,
+      "percentile_95": [
+        -4.436894985948585,
+        7.534098392634209
+      ],
+      "signed": 9.541984732824428,
+      "unsigned": 6.741573033707865
+    },
+    "broad_percent": {
+      "difference": 5.42068506817426,
+      "merges_on_support": {
+        "signed": 215,
+        "unsigned": 207
+      },
+      "numerator_denominator": {
+        "signed": [
+          4,
+          62
+        ],
+        "unsigned": [
+          1,
+          97
+        ]
+      },
+      "paired_repositories": 5,
+      "signed": 6.451612903225806,
+      "unsigned": 1.0309278350515463
+    },
+    "descriptive_size_scope": {
+      "signed": {
+        "included": {
+          "added_lines": 27302,
+          "directives": 63,
+          "merges": 264
+        },
+        "size_cap": {
+          "added_lines": 9,
+          "directives": 0,
+          "merges": 1
+        }
+      },
+      "unsigned": {
+        "included": {
+          "added_lines": 116681,
+          "directives": 128,
+          "merges": 673
+        },
+        "size_cap": {
+          "added_lines": 9527,
+          "directives": 18,
+          "merges": 1
+        }
+      }
+    },
+    "eligible": {
+      "signed": 264,
+      "unsigned": 673
+    },
+    "eligible_repositories": 29,
+    "flow": {
+      "included": 937,
+      "incomplete_history": 3,
+      "no_python_additions": 537,
+      "other_signature": 510,
+      "size_cap": 2
+    },
+    "frame": 1989,
+    "frame_repositories": 33,
+    "per_kloc": {
+      "difference": 1.2351897852335294,
+      "merges_on_support": {
+        "signed": 262,
+        "unsigned": 623
+      },
+      "numerator_denominator": {
+        "signed": [
+          62,
+          27136
+        ],
+        "unsigned": [
+          118,
+          112424
+        ]
+      },
+      "paired_repositories": 15,
+      "percentile_95": [
+        -1.3158107891602038,
+        2.733949035209508
+      ],
+      "signed": 2.2847877358490565,
+      "unsigned": 1.0495979506155269
+    },
+    "pooled_size_cutpoints": [
+      10,
+      31,
+      62,
+      155
+    ],
+    "size_adjusted_percent": {
+      "difference": -1.4087621472566036,
+      "merges_on_support": {
+        "signed": 258,
+        "unsigned": 512
+      },
+      "numerator_denominator": {
+        "signed": [
+          8.650780379041247,
+          123.49122941409205
+        ],
+        "unsigned": [
+          10.39047807420879,
+          123.49122941409205
+        ]
+      },
+      "paired_cells": 40,
+      "paired_repositories": 13,
+      "percentile_95": [
+        -3.956484807511515,
+        1.9673245559486625
+      ],
+      "signed": 7.005177954811157,
+      "unsigned": 8.413940102067762
+    }
+  }
+}

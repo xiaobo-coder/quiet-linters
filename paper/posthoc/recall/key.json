@@ -1,0 +1,2402 @@
+[
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2540997654",
+  "repo": "skypilot-org__skypilot",
+  "text": "# filter out the clouds that are disabled in the workspace config",
+  "id": "R001"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3149341709",
+  "repo": "getsentry__sentry-python",
+  "text": "# type: () -> None",
+  "id": "R002"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2482247793",
+  "repo": "oraios__serena",
+  "text": "# Check error message contains info about the conflict",
+  "id": "R003"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3176887903",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# Copyright (c) Microsoft Corporation. All rights reserved.",
+  "id": "R004"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2583817801",
+  "repo": "awslabs__mcp",
+  "text": "self.secret_arn = 'dummy_secret_arn'  # pragma: allowlist secret",
+  "id": "R005"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2321211115",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# Verify that all these objects get serialized into the same dictionary",
+  "id": "R006"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2347982033",
+  "repo": "test-zeus-ai__testzeus-hercules",
+  "text": "# ------------------------------------------------------------------------------",
+  "id": "R007"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2528652587",
+  "repo": "cartography-cncf__cartography",
+  "text": "# Get attributes",
+  "id": "R008"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2393147939",
+  "repo": "microsoft__Olive",
+  "text": "# self.io_config[\"input_shapes\"] = dict(zip(self.io_config[\"input_names\"], self.io_config[\"input_shapes\"]))",
+  "id": "R009"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4025801094",
+  "repo": "BerriAI__litellm",
+  "text": "\"litellm_params\": {\"custom_llm_provider\": \"openai\"},  # Not in enabled_providers",
+  "id": "R010"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2512266582",
+  "repo": "allenai__open-instruct",
+  "text": "# @vwxyzjn: ToolUseLLM change 1: override the sampling params to have n=1",
+  "id": "R011"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3695409737",
+  "repo": "spcl__dace",
+  "text": "# Copyright 2019-2025 ETH Zurich and the DaCe authors. All rights reserved.",
+  "id": "R012"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "2922602225",
+  "repo": "OpenAdaptAI__OpenAdapt",
+  "text": "self.conditions = {}  # Maps (from_state, action, to_state) to condition logic",
+  "id": "R013"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3232202968",
+  "repo": "huggingface__huggingface_hub",
+  "text": "# Copyright 2020 The HuggingFace Team. All rights reserved.",
+  "id": "R014"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2576345996",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Ignore event bus errors to avoid breaking execution",
+  "id": "R015"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3783817707",
+  "repo": "stanfordnlp__dspy",
+  "text": "This is a regression test for issue #8715 where using the same Pydantic model",
+  "id": "R016"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3871980091",
+  "repo": "airbytehq__airbyte",
+  "text": "# Monkey-patch the CDK's HttpClient to disable caching for tests",
+  "id": "R017"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2512266582",
+  "repo": "allenai__open-instruct",
+  "text": "ray.init(dashboard_host=\"0.0.0.0\")  # enable debugging from a different machine (e.g., phobos)",
+  "id": "R018"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4008525951",
+  "repo": "sooperset__mcp-atlassian",
+  "text": "data_row = table[\"content\"][1]  # skip header",
+  "id": "R019"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2583817801",
+  "repo": "awslabs__mcp",
+  "text": "# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "id": "R020"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2426094327",
+  "repo": "AgentOps-AI__agentops",
+  "text": "set_opt_out_sentry(False)  # Enable Sentry",
+  "id": "R021"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2278725213",
+  "repo": "clemlesne__scrape-it-now",
+  "text": "# Skip if the lease file already exists and is not expired",
+  "id": "R022"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3945194401",
+  "repo": "spcl__dace",
+  "text": "# Copyright 2019-2026 ETH Zurich and the DaCe authors. All rights reserved.",
+  "id": "R023"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2576345996",
+  "repo": "crewAIInc__crewAI",
+  "text": "# For each criterion, analyze progress deterministically",
+  "id": "R024"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4089917945",
+  "repo": "basetenlabs__truss",
+  "text": "# Add checkpoint sync status if present",
+  "id": "R025"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2576345996",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Take meaningful lines that look like steps (skip headers, empty lines, etc.)",
+  "id": "R026"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3400099583",
+  "repo": "weecology__DeepForest",
+  "text": "# Skip NMS if there's is one or less prediction",
+  "id": "R027"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3336167875",
+  "repo": "PrefectHQ__marvin",
+  "text": "# Check if we should skip decoration",
+  "id": "R028"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3767910150",
+  "repo": "PriorLabs__TabPFN",
+  "text": "# Feature subsampling was disabled in v2, so choose a threshold that will never be",
+  "id": "R029"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3116482876",
+  "repo": "onyx-dot-app__onyx",
+  "text": "# Skip empty or very large files",
+  "id": "R030"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2512266582",
+  "repo": "allenai__open-instruct",
+  "text": "ray.init(dashboard_host=\"0.0.0.0\")  # enable debugging from a different machine (e.g., phobos)",
+  "id": "R031"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3112083526",
+  "repo": "morphik-org__morphik-core",
+  "text": "# Message with multimodal content",
+  "id": "R032"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2297625611",
+  "repo": "blorm-network__ZerePy",
+  "text": "# Wipe all memories",
+  "id": "R033"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2277915906",
+  "repo": "marimo-team__marimo",
+  "text": "# If there are syntax errors, we just skip",
+  "id": "R034"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2271365651",
+  "repo": "onyx-dot-app__onyx",
+  "text": "# if auth is disabled, just delete the prompt",
+  "id": "R035"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2553341049",
+  "repo": "awslabs__mcp",
+  "text": "# Remove all checkov skip annotations",
+  "id": "R036"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2552315306",
+  "repo": "AgentOps-AI__agentops",
+  "text": "self.assertEqual(len(spans), 5)  # 2 sequential + 1 parent + 2 concurrent",
+  "id": "R037"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2600773171",
+  "repo": "spcl__dace",
+  "text": "# Copyright 2019-2025 ETH Zurich and the DaCe authors. All rights reserved.",
+  "id": "R038"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3687095001",
+  "repo": "airbytehq__airbyte",
+  "text": "# Copyright (c) 2024 Airbyte, Inc., all rights reserved.",
+  "id": "R039"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2619492805",
+  "repo": "OpenPipe__ART",
+  "text": "# Suppress the \"dictionary changed size during iteration\" errors from Langfuse",
+  "id": "R040"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2305841700",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+  "id": "R041"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3118862430",
+  "repo": "ACEsuit__mace",
+  "text": "else:  # pragma: no cover - make type checker happy without dependency",
+  "id": "R042"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3687095001",
+  "repo": "airbytehq__airbyte",
+  "text": "# Copyright (c) 2024 Airbyte, Inc., all rights reserved.",
+  "id": "R043"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3985487235",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "def get_weather(city: str) -> str:  # pragma: no cover",
+  "id": "R044"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2576345996",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Skip empty lines",
+  "id": "R045"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3824318232",
+  "repo": "Flagsmith__flagsmith",
+  "text": "if self.host in allowed_hosts:  # pragma: no cover",
+  "id": "R046"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2339999642",
+  "repo": "unclecode__crawl4ai",
+  "text": "fields[\"title\"] * 3,  # Title weight",
+  "id": "R047"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3150621873",
+  "repo": "open-webui__open-webui",
+  "text": "# If not using Google groups or Google groups fetch failed, use traditional claims method",
+  "id": "R048"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3305516514",
+  "repo": "Chainlit__chainlit",
+  "text": ")  # New callback is also available",
+  "id": "R049"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2591406037",
+  "repo": "awslabs__mcp",
+  "text": "# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "id": "R050"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2420201980",
+  "repo": "PrefectHQ__prefect",
+  "text": "# ignore namespace if it is None",
+  "id": "R051"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3125821877",
+  "repo": "facebookresearch__fastMRI",
+  "text": "# 2\ufe0f\u20e3 \u53bb\u9664\u4e0d\u5408\u903b\u8f91\u7684\u503c\uff08\u4f8b\u5982\u5e74\u9f84 < 0\uff09",
+  "id": "R052"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2324049421",
+  "repo": "pytorch__pytorch",
+  "text": "msg=\"The fusion not happend because it do not speedup on XPU, see issue #146568\"",
+  "id": "R053"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3484070710",
+  "repo": "Kiln-AI__Kiln",
+  "text": ") -> tuple[str, str | None]:  # pragma: no cover - handled upstream",
+  "id": "R054"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "2817177399",
+  "repo": "ag2ai__ag2",
+  "text": "# Compile the list of messages into a single string with the name value and the content value. Ignore anything where the role contains tool'",
+  "id": "R055"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3985487235",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "def get_config() -> str:  # pragma: no cover",
+  "id": "R056"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2576345996",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Prefer LiteAgent > Agent > Task as parent",
+  "id": "R057"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4174258084",
+  "repo": "MervinPraison__PraisonAI",
+  "text": "# Create vector search index if enabled and using Atlas",
+  "id": "R058"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "2762301500",
+  "repo": "crewAIInc__crewAI-tools",
+  "text": "# Execute the code using the sandbox",
+  "id": "R059"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2619492805",
+  "repo": "OpenPipe__ART",
+  "text": "# Copyright (c) Meta Platforms, Inc. and affiliates.",
+  "id": "R060"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2608571818",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# TODO: extract out into common utils",
+  "id": "R061"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2492959696",
+  "repo": "facebookresearch__fastMRI",
+  "text": "# Create LoRA-enabled model",
+  "id": "R062"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3176887903",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# Copyright (c) Microsoft Corporation. All rights reserved.",
+  "id": "R063"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3140877316",
+  "repo": "featureform__enrichmcp",
+  "text": "# Skip fields marked with exclude in info",
+  "id": "R064"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4058837487",
+  "repo": "PrefectHQ__prefect",
+  "text": "yield  # pragma: no cover",
+  "id": "R065"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2363986187",
+  "repo": "PriorLabs__TabPFN",
+  "text": "# Skip if no metadata exists",
+  "id": "R066"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3338102807",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "# Need to capture param_name in closure properly",
+  "id": "R067"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2504161646",
+  "repo": "microsoft__autogen",
+  "text": "#                 logger.warning(f\"Potentially unsupported file type: {file.get('type')} for file {file.get('name')}\")",
+  "id": "R068"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2512266582",
+  "repo": "allenai__open-instruct",
+  "text": "# upload to huggingface",
+  "id": "R069"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4156298156",
+  "repo": "mem0ai__mem0",
+  "text": "# (entity_app registered at module level, below sub-group definitions)",
+  "id": "R070"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3822339682",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "# Auto-enable DNS rebinding protection for localhost (IPv4 and IPv6)",
+  "id": "R071"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2583817801",
+  "repo": "awslabs__mcp",
+  "text": "# Unless required by applicable law or agreed to in writing, software",
+  "id": "R072"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2500796031",
+  "repo": "zenml-io__zenml",
+  "text": "# Submit all URLs (GitHub links will be auto-skipped in check_link_validity)",
+  "id": "R073"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2540997654",
+  "repo": "skypilot-org__skypilot",
+  "text": "# So, the keys of enabled_clouds_with_capabilities are the enabled cloud",
+  "id": "R074"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3075243153",
+  "repo": "microsoft__autogen",
+  "text": "# Check if the string condition is in each message text",
+  "id": "R075"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "2802381070",
+  "repo": "marimo-team__marimo",
+  "text": "continue  # Skip this cell after extracting metadata",
+  "id": "R076"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2426094327",
+  "repo": "AgentOps-AI__agentops",
+  "text": "set_opt_out_sentry(True)  # Disable Sentry",
+  "id": "R077"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2350409043",
+  "repo": "exo-lang__exo",
+  "text": "wp_window_3a = wp_window_2a[1:]         # window_parameter[i+1:i+16,3+i]",
+  "id": "R078"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2305841700",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# The above copyright notice and this permission notice shall be included in",
+  "id": "R079"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3810014942",
+  "repo": "Flagsmith__flagsmith",
+  "text": "# required traits to receive an enabled feature state from a segment override.",
+  "id": "R080"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2324329172",
+  "repo": "wandb__weave",
+  "text": "# mypy: disable-error-code=\"empty-body\"",
+  "id": "R081"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2259921353",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Ignore all \"PydanticDeprecatedSince20\" warnings globally",
+  "id": "R082"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2369253951",
+  "repo": "joshyattridge__smart-money-concepts",
+  "text": "# Skip if this candidate has already been used.",
+  "id": "R083"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2305841700",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# The above copyright notice and this permission notice shall be included in",
+  "id": "R084"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2511573741",
+  "repo": "Kiln-AI__Kiln",
+  "text": "assert len(res[\"options\"]) == 1  # Only Score 1, Overall Rating is skipped",
+  "id": "R085"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3090570894",
+  "repo": "spcl__dace",
+  "text": "# Convert to SDFG",
+  "id": "R086"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3225256791",
+  "repo": "saturday06__VRM-Addon-for-Blender",
+  "text": "# Skip if already registered in chain",
+  "id": "R087"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3074258030",
+  "repo": "Kanaries__pygwalker",
+  "text": "# Fixed: Use consistent path (BASE_URL_PATH already has leading slash)",
+  "id": "R088"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4144750864",
+  "repo": "basetenlabs__truss",
+  "text": "# If all patches have hot_reload set, apply_patch above skipped the",
+  "id": "R089"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4142702200",
+  "repo": "huggingface__huggingface_hub",
+  "text": "# Suppress noisy features for agent consumers: update check, progress bars",
+  "id": "R090"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4040728825",
+  "repo": "dagster-io__dagster",
+  "text": "# dagster-components calls (when cache is disabled for pip).",
+  "id": "R091"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2377287639",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Re-raise to allow caller to handle or ignore",
+  "id": "R092"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2508359703",
+  "repo": "a16z__halmos",
+  "text": "# follow foundry's behavior where excludeSelector is ignored if targetSelector is given",
+  "id": "R093"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2347982033",
+  "repo": "test-zeus-ai__testzeus-hercules",
+  "text": "# Skip saving when dynamic LTM is disabled",
+  "id": "R094"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2619492805",
+  "repo": "OpenPipe__ART",
+  "text": "# If float8 training is enabled, perform a single all-reduce to compute the",
+  "id": "R095"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2404972295",
+  "repo": "reflex-dev__reflex",
+  "text": "# DEPRECATED. Number of requests before a worker is restarted; set to 0 to disable",
+  "id": "R096"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2512329986",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# Invalid usage type (should be ignored)",
+  "id": "R097"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2580469170",
+  "repo": "unclecode__crawl4ai",
+  "text": "# Handle exceptions and return error responsen in case if stream is enabled",
+  "id": "R098"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2540997654",
+  "repo": "skypilot-org__skypilot",
+  "text": "# enabled.",
+  "id": "R099"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3345962719",
+  "repo": "oraios__serena",
+  "text": "# But validation should fail due to gitignore patterns",
+  "id": "R100"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3467507211",
+  "repo": "onyx-dot-app__onyx",
+  "text": "# Global MCP server instance",
+  "id": "R101"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3629208452",
+  "repo": "livekit__agents",
+  "text": "# Audio-based detectors will use frames, text-based will ignore them",
+  "id": "R102"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2324329172",
+  "repo": "wandb__weave",
+  "text": "# Skip sensitive headers",
+  "id": "R103"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3687095001",
+  "repo": "airbytehq__airbyte",
+  "text": "# Copyright (c) 2024 Airbyte, Inc., all rights reserved.",
+  "id": "R104"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2347982033",
+  "repo": "test-zeus-ai__testzeus-hercules",
+  "text": "# Only query memory if dynamic LTM is enabled",
+  "id": "R105"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4025801094",
+  "repo": "BerriAI__litellm",
+  "text": "# Legacy chat completion hook is intentionally disabled",
+  "id": "R106"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3232202968",
+  "repo": "huggingface__huggingface_hub",
+  "text": "# See the License for the specific language governing permissions and",
+  "id": "R107"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4125675721",
+  "repo": "Blaizzy__mlx-audio",
+  "text": "# Reassemble full codes for conversation history",
+  "id": "R108"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2313076850",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# Yes we parse then dump again. This ensures it's valid JSON, and ensures it goes to 1 line",
+  "id": "R109"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3997620300",
+  "repo": "VRSEN__agency-swarm",
+  "text": "# Always include so clients can tell if local file access is enabled and what paths are allowed.",
+  "id": "R110"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3974596495",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "# Context should also be available via context variable",
+  "id": "R111"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3149341709",
+  "repo": "getsentry__sentry-python",
+  "text": "# type: (...) -> None",
+  "id": "R112"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3918684662",
+  "repo": "OpenPipe__ART",
+  "text": "assert choice.logprobs or allow_training_without_logprobs, (  # ty:ignore[possibly-missing-attribute]",
+  "id": "R113"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3998152601",
+  "repo": "potpie-ai__potpie",
+  "text": "# Inline comment via discussion",
+  "id": "R114"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3125458401",
+  "repo": "microsoft__Olive",
+  "text": "# Set input model from args",
+  "id": "R115"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2587797965",
+  "repo": "featureform__enrichmcp",
+  "text": "# Skip fields marked with exclude in info",
+  "id": "R116"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3958045705",
+  "repo": "getsentry__sentry-python",
+  "text": "# Ignored segments should drop the whole span tree.",
+  "id": "R117"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4178142203",
+  "repo": "Blaizzy__mlx-vlm",
+  "text": "# Filter excluded classes",
+  "id": "R118"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2554739240",
+  "repo": "netket__netket",
+  "text": "# Copyright 2021 The NetKet Authors - All rights reserved.",
+  "id": "R119"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2500796031",
+  "repo": "zenml-io__zenml",
+  "text": "# Skip GitHub links",
+  "id": "R120"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2326721288",
+  "repo": "marimo-team__marimo",
+  "text": "# Copyright 2024 Marimo. All rights reserved.",
+  "id": "R121"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4040728825",
+  "repo": "dagster-io__dagster",
+  "text": "# dagster-components calls (when cache is disabled for pip).",
+  "id": "R122"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2476004130",
+  "repo": "gptme__gptme",
+  "text": "# Get tree output if enabled",
+  "id": "R123"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2545179720",
+  "repo": "NousResearch__atropos",
+  "text": "except Exception as e:  # pragma: no cover - optional dependency",
+  "id": "R124"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4102429308",
+  "repo": "roboflow__inference",
+  "text": "## Note on Append Log Mode",
+  "id": "R125"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2363986187",
+  "repo": "PriorLabs__TabPFN",
+  "text": "# Return False to skip test",
+  "id": "R126"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2508664511",
+  "repo": "Significant-Gravitas__AutoGPT",
+  "text": "# Define the type of credentials input expected for Enrichlayer API",
+  "id": "R127"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2482247793",
+  "repo": "oraios__serena",
+  "text": "# Skip directories like \"contexts\" and \"modes\" that will be handled separately",
+  "id": "R128"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2327061220",
+  "repo": "getsentry__sentry-python",
+  "text": "# type: (dict[int, Any]) -> FlagBuffer",
+  "id": "R129"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3743820054",
+  "repo": "onnx__onnx",
+  "text": "# Copyright (c) ONNX Project Contributors",
+  "id": "R130"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3172939109",
+  "repo": "crewAIInc__crewAI",
+  "text": "(\"@#$invalid/\", \"contains no valid characters.*Python module name\"),",
+  "id": "R131"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2312226914",
+  "repo": "netket__netket",
+  "text": "# FIXME: enable Bose Hubbard Complex once fixed",
+  "id": "R132"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3495819513",
+  "repo": "tinygrad__tinygrad",
+  "text": "# Case 3: Operation with sources - recursively reconstruct",
+  "id": "R133"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2271365651",
+  "repo": "onyx-dot-app__onyx",
+  "text": "# If we have a user, left join to InputPrompt__User so we can check \"disabled\"",
+  "id": "R134"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4105688370",
+  "repo": "OpenPipe__ART",
+  "text": "kl_penalty_source=\"current_learner\",  # ty:ignore[invalid-argument-type]",
+  "id": "R135"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2525418787",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# Skip instrumentation if it's suppressed in the current context",
+  "id": "R136"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3692097661",
+  "repo": "TracecatHQ__tracecat",
+  "text": "# Determine token_name from either action-declared secrets or expression-based secrets",
+  "id": "R137"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3013519880",
+  "repo": "mrwadams__stride-gpt",
+  "text": "# Configure the generation based on whether thinking mode is enabled",
+  "id": "R138"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2587797965",
+  "repo": "featureform__enrichmcp",
+  "text": "except ImportError:  # pragma: no cover - optional dependency",
+  "id": "R139"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2393147939",
+  "repo": "microsoft__Olive",
+  "text": "# skip has an additional input",
+  "id": "R140"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4003505250",
+  "repo": "Skyvern-AI__skyvern",
+  "text": "# TODO: Re-enable inline script regeneration after the script reviewer (workflow_script_service)",
+  "id": "R141"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2324329172",
+  "repo": "wandb__weave",
+  "text": "# If the batch is too big, recursively split it in half",
+  "id": "R142"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3814463018",
+  "repo": "dagster-io__dagster",
+  "text": "# dagster-components calls (when cache is disabled for pip).",
+  "id": "R143"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2377302116",
+  "repo": "commaai__opendbc",
+  "text": "# Adds low speed warning as some models disable cruise at various speeds, ignore warning under 3mph",
+  "id": "R144"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4072551787",
+  "repo": "vllm-project__vllm",
+  "text": "# --no-skip-special-tokens sets False",
+  "id": "R145"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2591406037",
+  "repo": "awslabs__mcp",
+  "text": "#     http://www.apache.org/licenses/LICENSE-2.0",
+  "id": "R146"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2324329172",
+  "repo": "wandb__weave",
+  "text": "# My current batching is not safe in notebooks, disable it for now",
+  "id": "R147"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3814463018",
+  "repo": "dagster-io__dagster",
+  "text": "# dagster-components calls (when cache is disabled for pip).",
+  "id": "R148"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2583817801",
+  "repo": "awslabs__mcp",
+  "text": "r\"(?i)\\bor\\b\\s*'[^']+'\\s*=\\s*'[^']+'\",  # string tautology e.g. OR '1'='1'",
+  "id": "R149"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2566068573",
+  "repo": "mlflow__mlflow",
+  "text": "# Trace state should be updated to ERROR from span status",
+  "id": "R150"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4023627665",
+  "repo": "langchain-ai__langgraph",
+  "text": "# message. Skip these no-op events so the stream doesn't",
+  "id": "R151"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3817168787",
+  "repo": "getsentry__sentry-python",
+  "text": "# User messages are stored separately",
+  "id": "R152"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2512329986",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# Invalid cost type (should be ignored)",
+  "id": "R153"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3288751740",
+  "repo": "getsentry__sentry-python",
+  "text": "# Initialize Sentry with PII enabled (this triggers the bug)",
+  "id": "R154"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2583817801",
+  "repo": "awslabs__mcp",
+  "text": "# For direct connection, we need:",
+  "id": "R155"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4023255286",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "def dummy_func() -> str:  # pragma: no cover",
+  "id": "R156"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3871138364",
+  "repo": "basetenlabs__truss",
+  "text": "# Should succeed but skip the external_dir",
+  "id": "R157"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2525418787",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# If we have trace context from OpenAI Agents SDK, add it as attributes",
+  "id": "R158"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "2901620466",
+  "repo": "marimo-team__marimo",
+  "text": "# Test that http_request_context can set None",
+  "id": "R159"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2441758104",
+  "repo": "GodsScion__Auto_job_applier_linkedIn",
+  "text": "# Your user_information_all letter in quotes, use \\n to add line breaks if using single quotes \"user_information_all\".You can skip \\n if using triple quotes \"\"\"user_information_all\"\"\" (This question m",
+  "id": "R160"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2591406037",
+  "repo": "awslabs__mcp",
+  "text": "'Test template',  # description",
+  "id": "R161"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3695409737",
+  "repo": "spcl__dace",
+  "text": "# Copyright 2019-2025 ETH Zurich and the DaCe authors. All rights reserved.",
+  "id": "R162"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3345962719",
+  "repo": "oraios__serena",
+  "text": "# Create files that match common gitignore patterns",
+  "id": "R163"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "2881953650",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# This is difficult to test directly, so we'll skip it for now",
+  "id": "R164"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2497199317",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# Use placeholders for metrics if not enabled, to avoid errors in wrapper calls",
+  "id": "R165"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4023255286",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "for header_name, header_value in msg.get(\"headers\", []):  # pragma: no branch",
+  "id": "R166"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4040146530",
+  "repo": "OpenPipe__ART",
+  "text": "return TrainingJobEvents(cast(AsyncOpenAI, self._client))  # ty:ignore[redundant-cast]",
+  "id": "R167"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2569356508",
+  "repo": "OpenAdaptAI__OpenAdapt",
+  "text": "# TODO: LLM-based error recovery if self.enable_error_recovery",
+  "id": "R168"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4072551787",
+  "repo": "vllm-project__vllm",
+  "text": "# Client explicitly set skip_special_tokens",
+  "id": "R169"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3767910150",
+  "repo": "PriorLabs__TabPFN",
+  "text": "# Avoid RuntimeWarning raised by np.log when the variance is too low",
+  "id": "R170"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2554739240",
+  "repo": "netket__netket",
+  "text": "# Copyright 2021 The NetKet Authors - All rights reserved.",
+  "id": "R171"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3259161670",
+  "repo": "devitocodes__devito",
+  "text": "# Look for SIMD pragmas",
+  "id": "R172"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2591406037",
+  "repo": "awslabs__mcp",
+  "text": "patch.object(server_module, 'allow_writes', True),  # Enable writes for testing",
+  "id": "R173"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3950688195",
+  "repo": "livekit__agents",
+  "text": "# ------------------------------------------------------------------",
+  "id": "R174"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3998393026",
+  "repo": "Skyvern-AI__skyvern",
+  "text": "# Close the fresh session we created so it doesn't linger",
+  "id": "R175"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3544859019",
+  "repo": "BerriAI__litellm",
+  "text": "# Disable timezone awareness to reduce computation",
+  "id": "R176"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2492959696",
+  "repo": "facebookresearch__fastMRI",
+  "text": "#model.load_state_dict(torch.load(\"epoch=9-step=5210.ckpt\", map_location=device))",
+  "id": "R177"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4106190922",
+  "repo": "mem0ai__mem0",
+  "text": "# First: auth enabled",
+  "id": "R178"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4027117578",
+  "repo": "skypilot-org__skypilot",
+  "text": "# Compute duration_ms from start_time and send_time (nanoseconds).",
+  "id": "R179"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3558287134",
+  "repo": "weecology__DeepForest",
+  "text": "# Verify that GeoDataFrame methods work (like those used in preprocess.split_raster)",
+  "id": "R180"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3832560606",
+  "repo": "Blaizzy__mlx-vlm",
+  "text": "# PREFIX CACHING: Skip full forward pass if cache is pre-populated",
+  "id": "R181"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2591406037",
+  "repo": "awslabs__mcp",
+  "text": "# Add summary statistics",
+  "id": "R182"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3577365539",
+  "repo": "open-webui__open-webui",
+  "text": "# Should not process when disabled",
+  "id": "R183"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4079577762",
+  "repo": "skypilot-org__skypilot",
+  "text": "# Instead, we will just assume consolidation mode is enabled if using",
+  "id": "R184"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3176887903",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# --------------------------------------------------------------------------",
+  "id": "R185"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3072178726",
+  "repo": "NousResearch__atropos",
+  "text": "except Exception:  # pragma: no cover - optional dependency",
+  "id": "R186"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2309714629",
+  "repo": "microsoft__autogen",
+  "text": "model_client_stream=True,  # Enable streaming for the model client.",
+  "id": "R187"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2553341049",
+  "repo": "awslabs__mcp",
+  "text": "# Create mock file content for templates with checkov skip annotations",
+  "id": "R188"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "2763308355",
+  "repo": "crewAIInc__crewAI-tools",
+  "text": "# Headers and proxy_location are handled by SerplyBaseTool",
+  "id": "R189"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3176759438",
+  "repo": "keephq__keep",
+  "text": "# Create a workflow with the exact CEL expression from the bug report",
+  "id": "R190"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3888513307",
+  "repo": "oraios__serena",
+  "text": "# Update cache",
+  "id": "R191"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3985487235",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "async def mock_receive():  # pragma: no cover",
+  "id": "R192"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2587797965",
+  "repo": "featureform__enrichmcp",
+  "text": "if TYPE_CHECKING:  # pragma: no cover - optional dependency",
+  "id": "R193"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2559292377",
+  "repo": "awslabs__mcp",
+  "text": "# limitations under the License.",
+  "id": "R194"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "2904296517",
+  "repo": "marimo-team__marimo",
+  "text": "# Copyright 2024 Marimo. All rights reserved.",
+  "id": "R195"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3910126506",
+  "repo": "oraios__serena",
+  "text": "# should not normally happen, since config file should exist when the dashboard is started",
+  "id": "R196"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2509164686",
+  "repo": "unclecode__crawl4ai",
+  "text": "# Skip last segment if page height is exact multiple of viewport",
+  "id": "R197"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3140877316",
+  "repo": "featureform__enrichmcp",
+  "text": "# Date type should be converted properly",
+  "id": "R198"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2492959696",
+  "repo": "facebookresearch__fastMRI",
+  "text": "return  # silently skip if format unexpected",
+  "id": "R199"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3314886991",
+  "repo": "open-webui__open-webui",
+  "text": "# IAM auth: generate token as password when enabled",
+  "id": "R200"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4003010384",
+  "repo": "roboflow__inference",
+  "text": "# then",
+  "id": "R201"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2507136336",
+  "repo": "microsoft__Olive",
+  "text": "# Copyright (C) 2025, Advanced Micro Devices, Inc. All rights reserved.",
+  "id": "R202"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4079577762",
+  "repo": "skypilot-org__skypilot",
+  "text": "# Local API server: don't auto-enable",
+  "id": "R203"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3915604501",
+  "repo": "getsentry__sentry",
+  "text": "# Enable Open Team Membership",
+  "id": "R204"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3950688195",
+  "repo": "livekit__agents",
+  "text": "# 2 partials only (final is skipped to avoid duplicate text)",
+  "id": "R205"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2500796031",
+  "repo": "zenml-io__zenml",
+  "text": "# Count and report GitHub links that will be skipped in validation",
+  "id": "R206"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4165521168",
+  "repo": "Blaizzy__mlx-vlm",
+  "text": "# Skip 4D tensors that are not conv weights (e.g., positional encodings)",
+  "id": "R207"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2332197870",
+  "repo": "a16z__halmos",
+  "text": "# check if we have a contract name for this address in our deployment mapper",
+  "id": "R208"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2278725213",
+  "repo": "clemlesne__scrape-it-now",
+  "text": "# Skip if the blob doesn't exist",
+  "id": "R209"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3844329571",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "# This simulates the real-world scenario that was failing",
+  "id": "R210"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2497199317",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# Set dummy API keys for testing if not already set",
+  "id": "R211"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2608571818",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# TODO: move {mime_type:kind} mapping out of GeminiExtractor and into here",
+  "id": "R212"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3986360195",
+  "repo": "Kanaries__pygwalker",
+  "text": "_dsl_to_workflow_js = None  # type: Optional[Callable]",
+  "id": "R213"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4142702200",
+  "repo": "huggingface__huggingface_hub",
+  "text": "# Copyright 2026 The HuggingFace Team. All rights reserved.",
+  "id": "R214"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2461755763",
+  "repo": "onyx-dot-app__onyx",
+  "text": "# instead of continually restarting",
+  "id": "R215"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2278725213",
+  "repo": "clemlesne__scrape-it-now",
+  "text": "# Skip if the blob exists and overwrite is not set",
+  "id": "R216"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4054797627",
+  "repo": "pytorch__pytorch",
+  "text": "# reference modes can evaluate.  DisableTorchFunction prevents",
+  "id": "R217"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3547077716",
+  "repo": "onyx-dot-app__onyx",
+  "text": "timeout = QA_TIMEOUT * 10  # Reasoning models are slow",
+  "id": "R218"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4146248560",
+  "repo": "livekit__agents",
+  "text": "# requires LiveKit Cloud; leave disabled on self-hosted servers",
+  "id": "R219"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3119199734",
+  "repo": "exo-lang__exo",
+  "text": "# We first need the merge node before the body, but the problem is that we don't know what the last node is until doing the body",
+  "id": "R220"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3327561545",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# Mock agent class",
+  "id": "R221"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3013519880",
+  "repo": "mrwadams__stride-gpt",
+  "text": "# Configure the generation based on whether thinking mode is enabled",
+  "id": "R222"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2583817801",
+  "repo": "awslabs__mcp",
+  "text": "# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "id": "R223"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2492959696",
+  "repo": "facebookresearch__fastMRI",
+  "text": "# Freeze encoder, train decoder (including LoRA adapters)",
+  "id": "R224"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "2922676503",
+  "repo": "OpenAdaptAI__OpenAdapt",
+  "text": "# If we get here, we need to deploy a new instance",
+  "id": "R225"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2482247793",
+  "repo": "oraios__serena",
+  "text": "# If agent creation fails due to language server, we'll skip",
+  "id": "R226"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2381033827",
+  "repo": "mrwadams__stride-gpt",
+  "text": "# Basic URL validation",
+  "id": "R227"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3532099216",
+  "repo": "BerriAI__litellm",
+  "text": "# Skip invalid images and continue processing",
+  "id": "R228"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2594152725",
+  "repo": "virattt__ai-hedge-fund",
+  "text": "# Test company info",
+  "id": "R229"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3553876217",
+  "repo": "virattt__ai-hedge-fund",
+  "text": "model_name: Optional[str] = None  # Claude model to use (e.g., \"sonnet\", \"haiku\", \"opus\") or None for default cli model",
+  "id": "R230"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2409417159",
+  "repo": "Significant-Gravitas__AutoGPT",
+  "text": "# Create a new field",
+  "id": "R231"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2540997654",
+  "repo": "skypilot-org__skypilot",
+  "text": "# before #4787.",
+  "id": "R232"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2512266582",
+  "repo": "allenai__open-instruct",
+  "text": "# Apply snippet masking if enabled",
+  "id": "R233"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2271365651",
+  "repo": "onyx-dot-app__onyx",
+  "text": "# i.e. keep only those where (IPU.disabled is NULL or False)",
+  "id": "R234"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3369700638",
+  "repo": "stanfordnlp__dspy",
+  "text": "litellm.cache = None  # By default we disable LiteLLM cache and use DSPy on-disk cache.",
+  "id": "R235"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3140906273",
+  "repo": "featureform__enrichmcp",
+  "text": "# Skip relationships marked with exclude",
+  "id": "R236"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2559873105",
+  "repo": "unclecode__crawl4ai",
+  "text": "# Skip last segment if page height is exact multiple of viewport",
+  "id": "R237"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3169470058",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# a client based on a mock studio path (skipping remote model list loading)",
+  "id": "R238"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2393147939",
+  "repo": "microsoft__Olive",
+  "text": "# TODO(jambayk): provide flags to enable/disable prefill+decode inputs",
+  "id": "R239"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3327548483",
+  "repo": "virattt__ai-hedge-fund",
+  "text": "# Skip if yfinance_name is None (not available in yfinance)",
+  "id": "R240"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2358893378",
+  "repo": "bespokelabsai__curator",
+  "text": "# raise Exception(\"Video file not found\")",
+  "id": "R241"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4025801094",
+  "repo": "BerriAI__litellm",
+  "text": "# Default should have bedrock enabled",
+  "id": "R242"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2553341049",
+  "repo": "awslabs__mcp",
+  "text": "# Test case 1: YAML with only checkov skip annotations (should remove annotations completely)",
+  "id": "R243"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3131000993",
+  "repo": "NousResearch__atropos",
+  "text": "# Messages without reward field should be accepted",
+  "id": "R244"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2334471363",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Skip if we already have a token callback registered",
+  "id": "R245"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4052650610",
+  "repo": "oraios__serena",
+  "text": "# find the language with the highest percentage and enable it",
+  "id": "R246"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3249787030",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# Sequential execution",
+  "id": "R247"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2278725213",
+  "repo": "clemlesne__scrape-it-now",
+  "text": "# Remove the lease file",
+  "id": "R248"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2511573741",
+  "repo": "Kiln-AI__Kiln",
+  "text": "# Skip overall rating. It's added by default.",
+  "id": "R249"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4092246399",
+  "repo": "ray-project__ray",
+  "text": "# After failure, there should be pending checkpoint files (written in",
+  "id": "R250"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3954388564",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "# Provide a token that appears valid so the eager OAuth flow is skipped;",
+  "id": "R251"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2347982033",
+  "repo": "test-zeus-ai__testzeus-hercules",
+  "text": "# Skip initialization if not using dynamic LTM",
+  "id": "R252"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3143219464",
+  "repo": "oraios__serena",
+  "text": "# Get type hierarchy using the symbol's method",
+  "id": "R253"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2559292377",
+  "repo": "awslabs__mcp",
+  "text": "# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "id": "R254"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3824330283",
+  "repo": "OpenAdaptAI__OpenAdapt",
+  "text": "# Enable audio recording by default",
+  "id": "R255"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3532099216",
+  "repo": "BerriAI__litellm",
+  "text": "disable_copilot_system_to_assistant: bool = False  # If false (default), converts all 'system' role messages to 'assistant' for GitHub Copilot compatibility. Set to true to disable this behavior.",
+  "id": "R256"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2305841700",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+  "id": "R257"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2591406037",
+  "repo": "awslabs__mcp",
+  "text": "# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "id": "R258"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2350409043",
+  "repo": "exo-lang__exo",
+  "text": "class MemoryImpl(Memory):  # class name is ignored",
+  "id": "R259"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2492959696",
+  "repo": "facebookresearch__fastMRI",
+  "text": "# \u2500\u2500 Override nn.Module.to to ignore unwanted CPU moves \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500",
+  "id": "R260"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2326721288",
+  "repo": "marimo-team__marimo",
+  "text": "# Create choropleth map",
+  "id": "R261"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3084677251",
+  "repo": "567-labs__instructor",
+  "text": "# Test partial data",
+  "id": "R262"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2326721288",
+  "repo": "marimo-team__marimo",
+  "text": "# Copyright 2024 Marimo. All rights reserved.",
+  "id": "R263"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2339999642",
+  "repo": "unclecode__crawl4ai",
+  "text": "# Keyword Scorer Tests",
+  "id": "R264"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2530024859",
+  "repo": "awslabs__mcp",
+  "text": "# Register a dummy tool",
+  "id": "R265"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "2881636530",
+  "repo": "potpie-ai__potpie",
+  "text": "# If caching is disabled, process all nodes",
+  "id": "R266"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2420201980",
+  "repo": "PrefectHQ__prefect",
+  "text": "# ignore namespace if it is None",
+  "id": "R267"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2612880882",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Create a src/templates directory that should be ignored",
+  "id": "R268"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3577306549",
+  "repo": "open-webui__open-webui",
+  "text": "# Auto-inject tools if enabled",
+  "id": "R269"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2363986187",
+  "repo": "PriorLabs__TabPFN",
+  "text": "# Not forced and not reference platform, so skip",
+  "id": "R270"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2309445706",
+  "repo": "netket__netket",
+  "text": "# Copyright 2021 The NetKet Authors - All rights reserved.",
+  "id": "R271"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2492959696",
+  "repo": "facebookresearch__fastMRI",
+  "text": "lr=0.001,  # RMSProp learning rate",
+  "id": "R272"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2393147939",
+  "repo": "microsoft__Olive",
+  "text": "# hfmodelhandler: part of load_kwargs, rest: check model_attributes",
+  "id": "R273"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2552315306",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# All worker trace IDs should be the same",
+  "id": "R274"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2497199317",
+  "repo": "AgentOps-AI__agentops",
+  "text": "async_response_hook, # Pass the inner async wrapper function returned by the factory",
+  "id": "R275"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "3281380811",
+  "repo": "567-labs__instructor",
+  "text": "\"\"\"Test if aggressive prompting helps Enum support for issue #1756",
+  "id": "R276"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2277915906",
+  "repo": "marimo-team__marimo",
+  "text": "# If watch is true, disable auto-save and format-on-save,",
+  "id": "R277"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3176887903",
+  "repo": "Azure__azure-sdk-for-python",
+  "text": "# Copyright (c) Microsoft Corporation. All rights reserved.",
+  "id": "R278"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2426094327",
+  "repo": "AgentOps-AI__agentops",
+  "text": "set_opt_out_sentry(False, test_module)  # Module enable",
+  "id": "R279"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2542555750",
+  "repo": "Skyvern-AI__skyvern",
+  "text": "# recreating the table. Skip enforcing NOT NULL here.",
+  "id": "R280"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2590345700",
+  "repo": "kohya-ss__sd-scripts",
+  "text": "cos, sin = freqs_cis  # [S, D]",
+  "id": "R281"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2277915906",
+  "repo": "marimo-team__marimo",
+  "text": "# Create a session manager with watch mode enabled",
+  "id": "R282"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2326721288",
+  "repo": "marimo-team__marimo",
+  "text": "# Copyright 2024 Marimo. All rights reserved.",
+  "id": "R283"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2471938138",
+  "repo": "openai__openai-agents-python",
+  "text": "# Skip voice tests on Python 3.9",
+  "id": "R284"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3890876511",
+  "repo": "Flagsmith__flagsmith",
+  "text": "EdgeIdentity(engine_identity).save()  # pragma: no cover",
+  "id": "R285"
+ },
+ {
+  "group": "agent",
+  "kind": "plain",
+  "pr_id": "4022458461",
+  "repo": "huggingface__huggingface_hub",
+  "text": "# Repo id is not always required",
+  "id": "R286"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2552315306",
+  "repo": "AgentOps-AI__agentops",
+  "text": "# Type variables for better typing",
+  "id": "R287"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4023255286",
+  "repo": "modelcontextprotocol__python-sdk",
+  "text": "for msg in sent_messages:  # pragma: no branch",
+  "id": "R288"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "4088136248",
+  "repo": "mlflow__mlflow",
+  "text": "# when the version is wrong, to ensure non-matching markers truly are skipped",
+  "id": "R289"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3592364283",
+  "repo": "Kanaries__pygwalker",
+  "text": "except Exception:  # pragma: no cover - platform dependent import",
+  "id": "R290"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3275147811",
+  "repo": "microsoft__autogen",
+  "text": "# Ignore tool call messages.",
+  "id": "R291"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3460910254",
+  "repo": "PrefectHQ__prefect",
+  "text": "# Skip test modules",
+  "id": "R292"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3118735492",
+  "repo": "a16z__halmos",
+  "text": "# if the user explicitly enabled dumping, we don't want to delete the directory on exit",
+  "id": "R293"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3170718599",
+  "repo": "OpenPipe__ART",
+  "text": "# Copyright Sierra",
+  "id": "R294"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3963741109",
+  "repo": "huggingface__huggingface_hub",
+  "text": "# Warn user if patterns are ignored (only if regular filenames are provided)",
+  "id": "R295"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2393147939",
+  "repo": "microsoft__Olive",
+  "text": "# Copyright (c) Microsoft Corporation. All rights reserved.",
+  "id": "R296"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2326721288",
+  "repo": "marimo-team__marimo",
+  "text": "# Generate clustered 3D data",
+  "id": "R297"
+ },
+ {
+  "group": "human",
+  "kind": "plain",
+  "pr_id": "2585293213",
+  "repo": "featureform__enrichmcp",
+  "text": "# Query the database",
+  "id": "R298"
+ },
+ {
+  "group": "human",
+  "kind": "kw",
+  "pr_id": "2334471363",
+  "repo": "crewAIInc__crewAI",
+  "text": "# Skip if LangGraph is not installed",
+  "id": "R299"
+ },
+ {
+  "group": "agent",
+  "kind": "kw",
+  "pr_id": "3140906273",
+  "repo": "featureform__enrichmcp",
+  "text": "except ImportError:  # pragma: no cover - optional dependency",
+  "id": "R300"
+ }
+]

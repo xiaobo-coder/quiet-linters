@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-3304963627-2-168",
+  "file": "tracecat/ee/interactions/models.py",
+  "line": 2,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F403"
+  ]
+ }
+]

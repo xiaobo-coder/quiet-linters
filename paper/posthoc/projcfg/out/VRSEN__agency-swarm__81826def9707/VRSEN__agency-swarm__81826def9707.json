@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-4154940970-33-132",
+  "file": "tests/integration/fastapi/test_openclaw_proxy_streaming.py",
+  "line": 33,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

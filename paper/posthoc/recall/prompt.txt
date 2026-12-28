@@ -1,0 +1,5 @@
+You label single lines of Python source code taken from public pull requests. For each line in items.txt (format: ID<TAB>line), decide whether the line contains a directive that tells a static-analysis tool (linter, type checker, security scanner, secret scanner, or similar) to suppress or skip a warning or a check. Coverage pragmas (for example "pragma: no cover") and formatter directives (for example "fmt: off", "isort: skip") are NOT suppressions for this task. Type comments that declare a type (for example "# type: () -> None" or "# type: List[int]") are NOT suppressions. Ordinary comments that only talk about ignoring or disabling something are NOT suppressions.
+
+Answer with exactly one output line per item, in the input order, tab-separated:
+ID<TAB>Y or N<TAB>tool name if Y, otherwise -
+Do not add any other text. Do not skip items.

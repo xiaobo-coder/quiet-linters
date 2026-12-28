@@ -1,0 +1,41 @@
+[
+ {
+  "id": "h-2555850827-291-81",
+  "file": "tests/genai/optimize/test_dspy_mipro_optimizer.py",
+  "line": 291,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "ruff failed\n  Cause: Required version `==0.9.3` does not match the running version `0.17.5`\n",
+  "kept_unused": false,
+  "rm_rc": 2,
+  "rm_err": "ruff failed\n  Cause: Required version `==0.9.3` does not match the running version `0.17.5`\n",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2555850827-290-82",
+  "file": "tests/genai/optimize/test_dspy_mipro_optimizer.py",
+  "line": 290,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "ruff failed\n  Cause: Required version `==0.9.3` does not match the running version `0.17.5`\n",
+  "kept_unused": false,
+  "rm_rc": 2,
+  "rm_err": "ruff failed\n  Cause: Required version `==0.9.3` does not match the running version `0.17.5`\n",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2555850827-165-83",
+  "file": "mlflow/genai/optimize/optimizers/dspy_mipro_optimizer.py",
+  "line": 165,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "ruff failed\n  Cause: Required version `==0.9.3` does not match the running version `0.17.5`\n",
+  "kept_unused": false,
+  "rm_rc": 2,
+  "rm_err": "ruff failed\n  Cause: Required version `==0.9.3` does not match the running version `0.17.5`\n",
+  "rm_codes": []
+ }
+]

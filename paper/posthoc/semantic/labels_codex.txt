@@ -1,0 +1,122 @@
+Q001	S	The imported name is available for pytest fixture discovery.
+Q002	S	The unused alias forces lazy loading before the controlnet patch.
+Q003	S	The optional import fallback binds the class name to None at runtime.
+Q004	S	The SQL declaration exceeds the configured line length.
+Q005	R	Opening the temporary file synchronously can stall the event loop that runs the watcher.
+Q006	S	The test installs dependency mocks before importing the callback.
+Q007	F	The marked call is valid Python, and the reported tokens occur inside its comment.
+Q008	F	Pydantic accepts typing aliases as parsing targets.
+Q009	F	The 64-entry cache bounds retention of immutable configuration layers.
+Q010	S	The unused binding comes from an intentional check that pytinytex can be imported.
+Q011	S	Multiprocessing.Event is a factory, so the annotation should describe its returned event object.
+Q012	F	Pydantic accepts Optional[Any] as a parsing target.
+Q013	F	Pydantic accepts Optional[Any] as a parsing target.
+Q014	F	The all-isinstance check verifies that every element passed to retrieval is a Chunk.
+Q015	S	The prompt string exceeds the configured line length.
+Q016	S	The StateManager re-export appears at the bottom of the module.
+Q017	S	The commented assertion documents a current type-checker limitation.
+Q018	S	The Poisson result is intentionally unused in the dead-code elimination test.
+Q019	S	The prompt string exceeds the configured line length.
+Q020	S	The get_state_manager re-export appears at the bottom of the module.
+Q021	R	Synchronous file opening can stall the event loop that runs the polling callbacks.
+Q022	F	The dictionary lookup handles unsupported provider keys through the explicit None check.
+Q023	S	The optional imports intentionally expose the integration when it is available.
+Q024	S	Pytest injects a caplog fixture with at_level, and the object annotation is too broad.
+Q025	S	The CLI intentionally prints its serialized result to standard output.
+Q026	S	The StateManagerRedis re-export appears at the bottom of the module.
+Q027	S	The container command string exceeds the configured line length.
+Q028	F	The assignment deliberately creates an attribute on the fake module.
+Q029	F	This branch uses AnyIO's task group, which provides cancel_scope.
+Q030	S	The prompt string exceeds the configured line length.
+Q031	S	The import makes the processing submodule available through the package.
+Q032	R	Synchronous file opening can delay watcher processing on the event loop.
+Q033	S	The runtime annotation uses the dynamically supplied model class, which mypy cannot express here.
+Q034	S	The unused binding exposes VisionModel at package scope.
+Q035	F	Python function objects allow assigning __signature__ for runtime introspection.
+Q036	S	The docstring uses unrecognized escape sequences to display a regex example.
+Q037	S	The unused binding loads the submodule before the qualified reference to fourier_filter.
+Q038	F	Pydantic accepts Optional[Any] as a parsing target.
+Q039	S	The import makes Webhook available when Pydantic rebuilds NodeModel's forward references.
+Q040	R	Opening the second temporary file synchronously can block the async test's event loop.
+Q041	S	The parameter name shadows the built-in type within the constructor.
+Q042	F	The dispatch decorator registers both implementations under the same function name.
+Q043	R	time.sleep pauses the event loop along with the test coroutine.
+Q044	R	Synchronous file opening can delay watcher processing on the event loop.
+Q045	S	The randperm result is intentionally unused in the dead-code elimination test.
+Q046	S	The SQL index declaration exceeds the configured line length.
+Q047	U	The excerpt omits whether the CLI restricts storage to valid SpaceStorage values.
+Q048	U	The excerpt omits the snippet's trust level and the execution environment's isolation.
+Q049	S	The SQL index declaration exceeds the configured line length.
+Q050	S	The optional generated version intentionally replaces the source checkout's fallback version.
+Q051	S	The unused alias forces lazy loading before the transformer patches.
+Q052	R	A zip-backed resource can satisfy Traversable and still cause Path to raise TypeError.
+Q053	S	The optional imports intentionally expose the integration when it is available.
+Q054	S	Combining the async context managers would preserve their entry and exit order.
+Q055	F	The reference probes for an IPython-provided name and handles its absence explicitly.
+Q056	S	The SQL index declaration exceeds the configured line length.
+Q057	S	The SQL constraint declaration exceeds the configured line length.
+Q058	R	Synchronous file opening can stall the loop that runs the polling callbacks.
+Q059	F	The method declaration is valid Python, and the reported text is inside its comment.
+Q060	U	The excerpt leaves open whether chosen_input_ids can be a list when packing is disabled.
+Q061	R	Opening the first temporary file synchronously can block the async test's event loop.
+Q062	F	The closing parenthesis is valid Python, and the explanation is inside a comment.
+Q063	S	The generic return annotation uses a model class selected at runtime.
+Q064	F	Pytest provides a typed fixture decorator when the dependency is installed.
+Q065	S	The mismatch comes from list invariance, and each item has an accepted runtime type.
+Q066	R	Synchronous file opening can delay watcher processing on the event loop.
+Q067	F	The preceding check verifies every element is a ChunkSpan before assigning the list.
+Q068	S	The unused binding exposes LanguageModel at package scope.
+Q069	S	The findings measure statement count, branch count, and complexity against configured limits.
+Q070	R	Unexpected parser failures return the same None value as malformed JSON.
+Q071	F	The import is valid Python, and the listener-registration explanation is inside a comment.
+Q072	S	The rand result is intentionally unused in the dead-code elimination test.
+Q073	R	With a nonempty task list, an unset task_type causes AttributeError.
+Q074	R	Opening the file synchronously can stall the event loop that runs the watcher.
+Q075	S	The SQL constraint declaration exceeds the configured line length.
+Q076	S	Pytest injects a caplog fixture with at_level, and the object annotation is too broad.
+Q077	S	The parser instance supports method replacement at runtime, which mypy rejects statically.
+Q078	S	The StateManagerDisk re-export appears at the bottom of the module.
+Q079	F	Union subscripting deliberately constructs a union from a runtime list of types.
+Q080	F	The AST object allows attaching col_offset dynamically.
+Q081	F	Pydantic accepts Optional[Any] as a parsing target.
+Q082	S	The reset_disk_state_manager re-export appears at the bottom of the module.
+Q083	S	The build script intentionally emits its warning through the root logger.
+Q084	S	The wildcard import intentionally re-exports the preprocessing API for compatibility.
+Q085	F	Pydantic accepts Optional[Any] as a parsing target.
+Q086	S	The suggestion concerns boilerplate in a class with a working explicit initializer.
+Q087	F	EnrichParameter supplies declaration-time metadata for the decorated update operation.
+Q088	S	The local settings import follows environment loading.
+Q089	S	The block has a formatting finding, and the unused alias forces lazy loading.
+Q090	U	The excerpt omits whether consumers of self.actions invoke entries or only read their metadata.
+Q091	U	The excerpt does not establish whether this component's get_schema can return None.
+Q092	S	The SQL index declaration exceeds the configured line length.
+Q093	S	The SQL index declaration exceeds the configured line length.
+Q094	R	A response containing tasks causes AttributeError if task_type is None.
+Q095	R	Synchronous file opening can stall the loop that runs the polling callbacks.
+Q096	S	The six parameters exceed the configured argument count threshold.
+Q097	F	Pydantic accepts Optional[Any] as a parsing target.
+Q098	F	The AST object allows attaching lineno dynamically.
+Q099	S	The imported name is available for pytest fixture discovery.
+Q100	S	The SQL constraint declaration exceeds the configured line length.
+Q101	S	The serialized strings are valid LSP markup kinds despite the enum annotation.
+Q102	S	The SQL constraint declaration exceeds the configured line length.
+Q103	F	Calling the class obtained from a dataclass instance can reconstruct it with merged fields.
+Q104	S	The function exceeds the configured statement count threshold.
+Q105	U	The excerpt omits whether every watched session receives the callback before closure.
+Q106	F	The fallback class is defined only when the optional import fails.
+Q107	F	The assignment dynamically attaches the file watcher callback to the session.
+Q108	F	Pydantic accepts Optional[Any] as a parsing target.
+Q109	R	The instance method breaks class-level calls supported by Runner.run.
+Q110	U	Only part of the initialization payload is shown, so its required fields cannot be checked.
+Q111	F	Pydantic accepts Optional[Any] as a parsing target.
+Q112	S	The SQL index declaration exceeds the configured line length.
+Q113	F	Pydantic accepts typing aliases as parsing targets.
+Q114	S	The public API imports follow package logging setup.
+Q115	S	The prompt string exceeds the configured line length.
+Q116	U	The excerpt omits whether the old watcher callback is guaranteed to exist before renaming.
+Q117	S	The SQL migration statement exceeds the configured line length.
+Q118	F	Pydantic accepts Optional[Any] as a parsing target.
+Q119	S	The wrapper returns None as expected by the shown test, despite the generic return mismatch.
+Q120	S	The import block has a formatting finding, and the unused alias forces lazy loading.
+Q121	S	The constructor exceeds the configured parameter count threshold.
+Q122	F	Pydantic accepts Optional[Any] as a parsing target.

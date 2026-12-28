@@ -1,0 +1,417 @@
+=== D001  file: tests/durability/test_wal_end_to_end.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [attr-defined] "object" has no attribute "at_level"
+Code (the marked line still shows the comment):
+     142 |     def test_unknown_type_logs_warning(self, tmp_path: str, caplog: object) -> None:
+     143 |         """Records with a type that has no handler log a warning."""
+     144 |         mgr = FileWALDirectoryManager(str(tmp_path))
+     145 |         with mgr.create_file() as writer:
+     146 |             writer.write({"type": "obj_create", "seq": 0})
+     147 |             writer.write({"type": "unknown_future_type", "data": 123})
+     148 |             writer.write({"type": "obj_create", "seq": 2})
+     149 | 
+     150 |         received: list[WALRecord] = []
+     151 |         consumer = JSONLWALConsumer(mgr.list_files()[0])
+>>   152 |         with caplog.at_level(logging.WARNING):  # type: ignore[union-attr]
+     153 |             count = drain(consumer, {"obj_create": received.append})
+     154 | 
+     155 |         assert count == 2
+     156 |         assert any("unknown_future_type" in msg for msg in caplog.messages)  # type: ignore[union-attr]
+     157 |         # All records (including unknown) are acknowledged past.
+     158 |         assert list(consumer.read_pending()) == []
+     159 | 
+     160 |     def test_max_records_limits_processing(self, tmp_path: str) -> None:
+     161 |         """drain() stops after max_records have been processed."""
+     162 |         mgr = FileWALDirectoryManager(str(tmp_path))
+
+=== D002  file: src/huggingface_hub/cli/repos.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [arg-type] Argument "space_storage" to "duplicate_repo" of "HfApi" has incompatible type "str | None"; expected "SpaceStorage | None"
+Code (the marked line still shows the comment):
+     213 |     """Duplicate a repo on the Hub (model, dataset, or Space)."""
+     214 |     api = get_hf_api(token=token)
+     215 |     repo_url = api.duplicate_repo(
+     216 |         from_id=from_id,
+     217 |         to_id=to_id,
+     218 |         repo_type=repo_type.value,
+     219 |         visibility="private" if private else "public" if public else "protected" if protected else None,  # type: ignore [arg-type]
+     220 |         token=token,
+     221 |         exist_ok=exist_ok,
+     222 |         space_hardware=hardware,  # type: ignore[arg-type]
+>>   223 |         space_storage=storage,  # type: ignore[arg-type]
+     224 |         space_sleep_time=sleep_time,
+     225 |         space_secrets=env_map_to_key_value_list(parse_env_map(secrets, secrets_file)),
+     226 |         space_variables=env_map_to_key_value_list(parse_env_map(env, env_file)),
+     227 |     )
+     228 |     print(f"Successfully duplicated {ANSI.bold(from_id)} to {ANSI.bold(repo_url.repo_id)} on the Hub.")
+     229 |     print(f"Your repo is now available at {ANSI.bold(repo_url)}")
+     230 | 
+     231 | 
+     232 | @repos_cli.command("delete", examples=["hf repos delete my-model"])
+     233 | def repo_delete(
+
+=== D003  file: src/raglite/_typing.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [attr-defined] "TypeEngine[Any]" has no attribute "dim"
+Code (the marked line still shows the comment):
+     108 | 
+     109 | 
+     110 | @compiles(EmbeddingDistance, "duckdb")
+     111 | def _embedding_distance_duckdb(element: EmbeddingDistance, compiler: Any, **kwargs: Any) -> str:
+     112 |     func_map: dict[DistanceMetric, str] = {
+     113 |         "cosine": "array_cosine_distance",
+     114 |         "dot": "array_negative_inner_product",
+     115 |         "l2": "array_distance",
+     116 |     }
+     117 |     left, right = list(element.clauses)
+>>   118 |     dim = left.type.dim  # type: ignore[attr-defined]
+     119 |     func_name = func_map[element.metric]
+     120 |     right_cast = f"{compiler.process(right)}::FLOAT[{dim}]"
+     121 |     return f"{func_name}({compiler.process(left)}, {right_cast})"
+     122 | 
+     123 | 
+     124 | class EmbeddingComparator(UserDefinedType.Comparator[FloatVector]):
+     125 |     """An embedding distance comparator."""
+     126 | 
+     127 |     def distance(self, other: FloatVector, *, metric: DistanceMetric) -> Operators:
+     128 |         rhs = literal(other, type_=self.expr.type)
+
+=== D004  file: tests/durability/test_wal_end_to_end.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [attr-defined] "object" has no attribute "at_level"
+Code (the marked line still shows the comment):
+     228 |         advances so the record doesn't block future drains.
+     229 |         """
+     230 |         mgr = FileWALDirectoryManager(str(tmp_path))
+     231 |         with mgr.create_file() as writer:
+     232 |             writer.write({"type": "obj_create", "seq": 0})
+     233 |             writer.write({"no_type_here": True})
+     234 |             writer.write({"type": "obj_create", "seq": 2})
+     235 | 
+     236 |         received: list[WALRecord] = []
+     237 |         consumer = JSONLWALConsumer(mgr.list_files()[0])
+>>   238 |         with caplog.at_level(logging.WARNING):  # type: ignore[union-attr]
+     239 |             count = drain(consumer, {"obj_create": received.append})
+     240 | 
+     241 |         assert count == 2
+     242 |         assert [r["seq"] for r in received] == [0, 2]
+     243 |         # All three records (including the untyped one) are acknowledged.
+     244 |         assert list(consumer.read_pending()) == []
+     245 | 
+     246 | 
+     247 | class TestDrainAll:
+     248 |     def test_drains_and_cleans_up_single_file(self, tmp_path: str) -> None:
+
+=== D005  file: src/mcp/shared/taskgroup.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [attr-defined] "TaskGroup" has no attribute "cancel_scope"
+Code (the marked line still shows the comment):
+      22 |     """Minimal compatibility layer mimicking ``anyio.TaskGroup``."""
+      23 | 
+      24 |     def __init__(self) -> None:
+      25 |         self._use_asyncio = sys.version_info >= (3, 11)
+      26 |         if self._use_asyncio:
+      27 |             self._tg = asyncio.TaskGroup()
+      28 |             self._tasks: set[asyncio.Task[Any]] = set()
+      29 |             self.cancel_scope = _AsyncioCancelScope(self._tasks)
+      30 |         else:
+      31 |             self._tg = anyio.create_task_group()
+>>    32 |             self.cancel_scope = self._tg.cancel_scope  # type: ignore[attr-defined]
+      33 | 
+      34 |     async def __aenter__(self) -> CompatTaskGroup:
+      35 |         await self._tg.__aenter__()
+      36 |         return self
+      37 | 
+      38 |     async def __aexit__(self, exc_type, exc, tb) -> bool | None:
+      39 |         return await self._tg.__aexit__(exc_type, exc, tb)
+      40 | 
+      41 |     def start_soon(
+      42 |         self,
+
+=== D006  file: alembic/versions/328d927c631b_add_case_dropdown_tables_and_event_.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [attr-defined] Module has no attribute "sync_enum_values"
+Code (the marked line still shows the comment):
+      15 | 
+      16 | # revision identifiers, used by Alembic.
+      17 | revision: str = "328d927c631b"
+      18 | down_revision: str | None = "0fd1f09cd98b"
+      19 | branch_labels: str | Sequence[str] | None = None
+      20 | depends_on: str | Sequence[str] | None = None
+      21 | 
+      22 | 
+      23 | def upgrade() -> None:
+      24 |     # Add DROPDOWN_VALUE_CHANGED to caseeventtype enum
+>>    25 |     op.sync_enum_values(  # type: ignore[attr-defined]
+      26 |         enum_schema="public",
+      27 |         enum_name="caseeventtype",
+      28 |         new_values=[
+      29 |             "CASE_CREATED",
+      30 |             "CASE_UPDATED",
+      31 |             "CASE_CLOSED",
+      32 |             "CASE_REOPENED",
+      33 |             "CASE_VIEWED",
+      34 |             "PRIORITY_CHANGED",
+      35 |             "SEVERITY_CHANGED",
+
+=== D007  file: skyvern/client/workflows/client.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [arg-type] Argument "type_" to "parse_obj_as" has incompatible type "<typing special form>"; expected "type[Never]"
+Code (the marked line still shows the comment):
+     519 |                     parse_obj_as(
+     520 |                         type_=typing.List[Workflow],  # type: ignore
+     521 |                         object_=_response.json(),
+     522 |                     ),
+     523 |                 )
+     524 |             if _response.status_code == 422:
+     525 |                 raise UnprocessableEntityError(
+     526 |                     typing.cast(
+     527 |                         typing.Optional[typing.Any],
+     528 |                         parse_obj_as(
+>>   529 |                             type_=typing.Optional[typing.Any],  # type: ignore
+     530 |                             object_=_response.json(),
+     531 |                         ),
+     532 |                     )
+     533 |                 )
+     534 |             _response_json = _response.json()
+     535 |         except JSONDecodeError:
+     536 |             raise ApiError(status_code=_response.status_code, body=_response.text)
+     537 |         raise ApiError(status_code=_response.status_code, body=_response_json)
+     538 | 
+     539 |     async def update_workflow(
+
+=== D008  file: src/raglite/_rag.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [arg-type] Argument 1 to "retrieve_chunk_spans" has incompatible type "list[Chunk] | list[ChunkSpan]"; expected "list[str] | list[Chunk]"
+Code (the marked line still shows the comment):
+      41 | ) -> list[ChunkSpan]:
+      42 |     """Retrieve context for RAG."""
+      43 |     # Call the search method.
+      44 |     config = config or RAGLiteConfig()
+      45 |     results = config.search_method(query, num_results=num_chunks, config=config)
+      46 |     # Convert results to chunk spans.
+      47 |     chunk_spans = []
+      48 |     if isinstance(results, tuple):
+      49 |         chunk_spans = retrieve_chunk_spans(results[0], config=config)
+      50 |     elif all(isinstance(result, Chunk) for result in results):
+>>    51 |         chunk_spans = retrieve_chunk_spans(results, config=config)  # type: ignore[arg-type]
+      52 |     elif all(isinstance(result, ChunkSpan) for result in results):
+      53 |         chunk_spans = results  # type: ignore[assignment]
+      54 |     return chunk_spans
+      55 | 
+      56 | 
+      57 | def add_context(
+      58 |     user_prompt: str,
+      59 |     context: list[ChunkSpan],
+      60 |     *,
+      61 |     rag_instruction_template: str = RAG_INSTRUCTION_TEMPLATE,
+
+=== D009  file: src/enrichmcp/sqlalchemy/auto.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [valid-type] Variable "enrich_model" is not valid as a type
+   [] See https://mypy.readthedocs.io/en/stable/common_issues.html#variables-vs-type-aliases
+Code (the marked line still shows the comment):
+      54 |             has_next = page * page_size < int(total or 0)
+      55 |             return PageResult.create(
+      56 |                 items=items,
+      57 |                 page=page,
+      58 |                 page_size=page_size,
+      59 |                 total_items=int(total or 0),
+      60 |                 has_next=has_next,
+      61 |             )
+      62 | 
+      63 |     @app.resource(name=get_name, description=get_description)
+>>    64 |     async def get_resource(ctx: EnrichContext, **kwargs: int) -> enrich_model | None:  # type: ignore[name-defined]
+      65 |         entity_id = kwargs[param_name]
+      66 |         session_factory = ctx.request_context.lifespan_context[session_key]
+      67 |         async with session_factory() as session:
+      68 |             obj = await session.get(sa_model, entity_id)
+      69 |             return _sa_to_enrich(obj, enrich_model) if obj else None
+      70 | 
+      71 | 
+      72 | def _register_relationship_resolvers(
+      73 |     app: EnrichMCP,
+      74 |     sa_model: type,
+
+=== D010  file: marimo/_ast/compiler.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [attr-defined] "Expression" has no attribute "col_offset"
+Code (the marked line still shows the comment):
+     186 |         expr.lineno = final_expr.lineno  # type: ignore[attr-defined]
+     187 |     else:
+     188 |         const = ast.Constant(value=None)
+     189 |         const.col_offset = final_expr.end_col_offset
+     190 |         const.end_col_offset = final_expr.end_col_offset
+     191 |         expr = ast.Expression(const)
+     192 |         # use code over body since lineno corresponds to source
+     193 |         const.lineno = len(code.splitlines()) + 1
+     194 |         expr.lineno = const.lineno  # type: ignore[attr-defined]
+     195 |     # Creating an expression clears source info, so it needs to be set back
+>>   196 |     expr.col_offset = final_expr.end_col_offset  # type: ignore[attr-defined]
+     197 |     expr.end_col_offset = final_expr.end_col_offset  # type: ignore[attr-defined]
+     198 | 
+     199 |     filename: str
+     200 |     if source_position:
+     201 |         # Modify the "source" position for meaningful stacktraces
+     202 |         fix_source_position(module, source_position)
+     203 |         fix_source_position(expr, source_position)
+     204 |         filename = source_position.filename
+     205 |     else:
+     206 |         # store the cell's code in Python's linecache so debuggers can find it
+
+=== D011  file: instructor/dsl/iterable.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [union-attr] Item "None" of "type[BaseModel] | None" has no attribute "model_validate"
+Code (the marked line still shows the comment):
+      24 | 
+      25 |             response = next(json_chunks)
+      26 |             if not response:
+      27 |                 return
+      28 | 
+      29 |             json_response = json.loads(response)
+      30 |             if not json_response["tasks"]:
+      31 |                 return
+      32 | 
+      33 |             for item in json_response["tasks"]:
+>>    34 |                 yield cls.task_type.model_validate(item)  # type: ignore
+      35 | 
+      36 |         yield from cls.tasks_from_chunks(json_chunks, **kwargs)
+      37 | 
+      38 |     @classmethod
+      39 |     async def from_streaming_response_async(
+      40 |         cls, completion: AsyncGenerator[Any, None], mode: Mode, **kwargs: Any
+      41 |     ) -> AsyncGenerator[BaseModel, None]:
+      42 |         json_chunks = cls.extract_json_async(completion, mode)
+      43 | 
+      44 |         if mode == Mode.MD_JSON:
+
+=== D012  file: weave/integrations/openai_agents/openai_agents.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [no-redef] Name "TracingProcessor" already defined (possibly by an import)
+Code (the marked line still shows the comment):
+      16 | from weave.trace.weave_client import Call
+      17 | 
+      18 | _openai_agents_patcher: OpenAIAgentsPatcher | None = None
+      19 | 
+      20 | 
+      21 | try:
+      22 |     from agents import tracing
+      23 |     from agents.tracing import TracingProcessor
+      24 | except ImportError:
+      25 | 
+>>    26 |     class TracingProcessor: ...  # type: ignore[no-redef]
+      27 | 
+      28 | 
+      29 | def _call_type(span: tracing.Span[Any]) -> str:
+      30 |     """Determine the appropriate call type for a given OpenAI Agent span."""
+      31 |     return span.span_data.type or "task"
+      32 | 
+      33 | 
+      34 | def _call_name(span: tracing.Span[Any]) -> str:
+      35 |     """Determine the name for a given OpenAI Agent span."""
+      36 |     if name := getattr(span.span_data, "name", None):
+
+=== D013  file: tests/_server/rtc/test_rtc_doc.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [untyped-decorator] Untyped decorator makes function "setup_doc_manager" untyped
+Code (the marked line still shows the comment):
+       5 | import pytest
+       6 | from loro import LoroDoc, LoroText
+       7 | 
+       8 | from marimo._server.file_router import MarimoFileKey
+       9 | from marimo._server.rtc.doc import LoroDocManager
+      10 | from marimo._types.ids import CellId_t
+      11 | 
+      12 | doc_manager = LoroDocManager()
+      13 | 
+      14 | 
+>>    15 | @pytest.fixture  # type: ignore
+      16 | async def setup_doc_manager() -> AsyncGenerator[None, None]:
+      17 |     """Setup and teardown for loro_docs tests"""
+      18 |     # Clear any existing loro docs
+      19 |     doc_manager.loro_docs.clear()
+      20 |     doc_manager.loro_docs_clients.clear()
+      21 |     doc_manager.loro_docs_cleaners.clear()
+      22 |     yield
+      23 |     # Cleanup after test
+      24 |     doc_manager.loro_docs.clear()
+      25 |     doc_manager.loro_docs_clients.clear()
+
+=== D014  file: src/enrichmcp/sqlalchemy/auto.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [valid-type] Variable "enrich_model" is not valid as a type
+   [] See https://mypy.readthedocs.io/en/stable/common_issues.html#variables-vs-type-aliases
+Code (the marked line still shows the comment):
+      36 |     list_name = f"list_{model_name}s"
+      37 |     get_name = f"get_{model_name}"
+      38 |     param_name = f"{model_name}_id"
+      39 | 
+      40 |     list_description = f"List {sa_model.__name__} records"
+      41 |     get_description = f"Get a single {sa_model.__name__} by ID"
+      42 | 
+      43 |     @app.resource(name=list_name, description=list_description)
+      44 |     async def list_resource(
+      45 |         ctx: EnrichContext, page: int = 1, page_size: int = 20
+>>    46 |     ) -> PageResult[enrich_model]:  # type: ignore[name-defined]
+      47 |         session_factory = ctx.request_context.lifespan_context[session_key]
+      48 |         async with session_factory() as session:
+      49 |             total = await session.scalar(select(func.count()).select_from(sa_model))
+      50 |             result = await session.execute(
+      51 |                 select(sa_model).offset((page - 1) * page_size).limit(page_size)
+      52 |             )
+      53 |             items = [_sa_to_enrich(obj, enrich_model) for obj in result.scalars().all()]
+      54 |             has_next = page * page_size < int(total or 0)
+      55 |             return PageResult.create(
+      56 |                 items=items,
+
+=== D015  file: skyvern/client/agent/client.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [arg-type] Argument "type_" to "parse_obj_as" has incompatible type "<typing special form>"; expected "type[Never]"
+Code (the marked line still shows the comment):
+     457 |                             type_=typing.Optional[typing.Any],  # type: ignore
+     458 |                             object_=_response.json(),
+     459 |                         ),
+     460 |                     )
+     461 |                 )
+     462 |             if _response.status_code == 422:
+     463 |                 raise UnprocessableEntityError(
+     464 |                     typing.cast(
+     465 |                         typing.Optional[typing.Any],
+     466 |                         parse_obj_as(
+>>   467 |                             type_=typing.Optional[typing.Any],  # type: ignore
+     468 |                             object_=_response.json(),
+     469 |                         ),
+     470 |                     )
+     471 |                 )
+     472 |             _response_json = _response.json()
+     473 |         except JSONDecodeError:
+     474 |             raise ApiError(status_code=_response.status_code, body=_response.text)
+     475 |         raise ApiError(status_code=_response.status_code, body=_response_json)
+     476 | 
+     477 | 
+
+=== D016  file: src/huggingface_hub/inference/_providers/__init__.py  checker: mypy
+Diagnostics on the marked line when its suppression comment is removed:
+   [arg-type] Argument 1 to "get" of "dict" has incompatible type "Literal['black-forest-labs', 'cerebras', 'cohere', 'fal-ai', 'fireworks-ai', 'hf-inference', 'hyperbolic', 'nebius', 'novita', 'openai', 'replicate', 'sambanova', 'together', 'auto'] | None"; expected "Literal['black-forest-labs', 'cerebras', 'coh
+Code (the marked line still shows the comment):
+     149 |             "Defaulting to 'auto' which will select the first provider available for the model, sorted by the user's order in https://hf.co/settings/inference-p
+     150 |         )
+     151 |         provider = "auto"
+     152 | 
+     153 |     if provider == "auto":
+     154 |         if model is None:
+     155 |             raise ValueError("Specifying a model is required when provider is 'auto'")
+     156 |         provider_mapping = _fetch_inference_provider_mapping(model)
+     157 |         provider = next(iter(provider_mapping))
+     158 | 
+>>   159 |     provider_tasks = PROVIDERS.get(provider)  # type: ignore
+     160 |     if provider_tasks is None:
+     161 |         raise ValueError(
+     162 |             f"Provider '{provider}' not supported. Available values: 'auto' or any provider from {list(PROVIDERS.keys())}."
+     163 |             "Passing 'auto' (default value) will automatically select the first provider available for the model, sorted "
+     164 |             "by the user's order in https://hf.co/settings/inference-providers."
+     165 |         )
+     166 | 
+     167 |     if task not in provider_tasks:
+     168 |         raise ValueError(
+     169 |             f"Task '{task}' not supported for provider '{provider}'. Available tasks: {list(provider_tasks.keys())}"

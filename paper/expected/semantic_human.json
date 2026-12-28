@@ -1,0 +1,192 @@
+{
+  "deps": {
+    "all_three_agree": 3,
+    "by_group": {
+      "agent": {
+        "F": 8
+      },
+      "human": {
+        "F": 6,
+        "S": 1,
+        "U": 1
+      }
+    },
+    "human_counts": {
+      "F": 14,
+      "S": 1,
+      "U": 1
+    },
+    "human_vs_model": {
+      "claude": {
+        "agreements": 9,
+        "confusion_human_then_model": {
+          "F": {
+            "F": 7,
+            "S": 7
+          },
+          "R": {},
+          "S": {
+            "S": 1
+          },
+          "U": {
+            "U": 1
+          }
+        },
+        "items": 16,
+        "kappa": 0.248322
+      },
+      "codex": {
+        "agreements": 4,
+        "confusion_human_then_model": {
+          "F": {
+            "F": 3,
+            "S": 8,
+            "U": 3
+          },
+          "R": {},
+          "S": {
+            "S": 1
+          },
+          "U": {
+            "R": 1
+          }
+        },
+        "items": 16,
+        "kappa": 0.049505
+      }
+    },
+    "items": 16,
+    "longitudinal_link": {
+      "day180_by_human_label": {
+        "F": {
+          "NOT_ELIGIBLE": 2,
+          "NO_MATCH": 5,
+          "REMOVED": 1,
+          "SURVIVES": 6
+        },
+        "S": {
+          "SURVIVES": 1
+        },
+        "U": {
+          "REMOVED": 1
+        }
+      },
+      "landed": 11,
+      "matched": 11,
+      "possible_runtime_faults_by_group": {}
+    }
+  },
+  "semantic": {
+    "all_three_agree": 64,
+    "by_group": {
+      "agent": {
+        "F": 31,
+        "R": 1,
+        "S": 24,
+        "U": 2
+      },
+      "human": {
+        "F": 29,
+        "R": 1,
+        "S": 30,
+        "U": 4
+      }
+    },
+    "human_counts": {
+      "F": 60,
+      "R": 2,
+      "S": 54,
+      "U": 6
+    },
+    "human_vs_model": {
+      "claude": {
+        "agreements": 77,
+        "confusion_human_then_model": {
+          "F": {
+            "F": 24,
+            "S": 36
+          },
+          "R": {
+            "S": 2
+          },
+          "S": {
+            "F": 1,
+            "S": 53
+          },
+          "U": {
+            "S": 6
+          }
+        },
+        "items": 122,
+        "kappa": 0.32605
+      },
+      "codex": {
+        "agreements": 75,
+        "confusion_human_then_model": {
+          "F": {
+            "F": 31,
+            "R": 1,
+            "S": 24,
+            "U": 4
+          },
+          "R": {
+            "F": 1,
+            "U": 1
+          },
+          "S": {
+            "F": 1,
+            "R": 12,
+            "S": 41
+          },
+          "U": {
+            "R": 3,
+            "U": 3
+          }
+        },
+        "items": 122,
+        "kappa": 0.384368
+      }
+    },
+    "items": 122,
+    "longitudinal_link": {
+      "day180_by_human_label": {
+        "F": {
+          "FILE_GONE": 1,
+          "NOT_ELIGIBLE": 4,
+          "NOT_LANDED": 5,
+          "NO_MATCH": 31,
+          "REMOVED": 4,
+          "SURVIVES": 15
+        },
+        "R": {
+          "NOT_ELIGIBLE": 1,
+          "SURVIVES": 1
+        },
+        "S": {
+          "FILE_GONE": 3,
+          "MODIFIED": 4,
+          "NOT_ELIGIBLE": 1,
+          "NO_MATCH": 21,
+          "SURVIVES": 25
+        },
+        "U": {
+          "FILE_GONE": 1,
+          "NOT_ELIGIBLE": 1,
+          "NOT_LANDED": 1,
+          "REMOVED": 3
+        }
+      },
+      "landed": 64,
+      "matched": 70,
+      "possible_runtime_faults_by_group": {
+        "agent": {
+          "NOT_ELIGIBLE": 1
+        },
+        "human": {
+          "SURVIVES": 1
+        }
+      }
+    }
+  },
+  "underlying_lines_in_both_parts": 14
+}

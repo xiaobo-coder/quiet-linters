@@ -1,0 +1,41 @@
+[
+ {
+  "id": "h-2434638102-50-85",
+  "file": "pandas_datareader/tests/test_bankofcanada.py",
+  "line": 50,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 0,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2434638102-92-86",
+  "file": "pandas_datareader/famafrench.py",
+  "line": 92,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2434638102-65-87",
+  "file": "pandas_datareader/fred.py",
+  "line": 65,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

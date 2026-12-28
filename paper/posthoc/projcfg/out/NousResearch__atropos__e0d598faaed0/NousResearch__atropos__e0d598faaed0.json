@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-3795919219-20-176",
+  "file": "atroposlib/tests/test_verifiers_env.py",
+  "line": 20,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

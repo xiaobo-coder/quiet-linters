@@ -1,0 +1,1428 @@
+{
+ "repos": [
+  {
+   "agent": 9,
+   "bot": 3,
+   "head": "b01fff4e01ecab2bdcea6ad24e795bc3f549b89d",
+   "human": 250,
+   "in_window": 262,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 56,
+   "repo": "567-labs/instructor",
+   "status": "done"
+  },
+  {
+   "agent": 4,
+   "boundary": 2,
+   "head": "79e484ac46e3de5d061caa8be4de885456b41787",
+   "human": 137,
+   "in_window": 144,
+   "no_py_line_human": 15,
+   "other_ai": 1,
+   "repo": "ACEsuit/mace",
+   "status": "done"
+  },
+  {
+   "head": "f8e907b92dabe47232978023fdcb01e2a7d4b752",
+   "human": 1,
+   "in_window": 1,
+   "repo": "AgentOps-AI/agentops",
+   "status": "done"
+  },
+  {
+   "agent": 682,
+   "bot": 309,
+   "head": "e8924c9a16d17c7e2691e0d4546b6815a212ad4a",
+   "human": 860,
+   "in_window": 1851,
+   "no_py_line_agent": 184,
+   "no_py_line_human": 287,
+   "repo": "Azure/azure-sdk-for-python",
+   "status": "done"
+  },
+  {
+   "repo": "Beckschen/TransUNet",
+   "status": "no_clone"
+  },
+  {
+   "agent": 6351,
+   "bot": 289,
+   "boundary": 1,
+   "head": "e8902e9eb3cb8913a5d93ec07f5a59c0b14f9501",
+   "human": 10428,
+   "in_window": 17202,
+   "no_py_line_agent": 1513,
+   "no_py_line_human": 2551,
+   "other_ai": 133,
+   "repo": "BerriAI/litellm",
+   "status": "done"
+  },
+  {
+   "agent": 98,
+   "head": "6e451db9e3816ab96111404d11585641b97b0f5d",
+   "human": 648,
+   "in_window": 747,
+   "no_py_line_agent": 10,
+   "no_py_line_human": 95,
+   "other_ai": 1,
+   "repo": "Blaizzy/mlx-audio",
+   "status": "done"
+  },
+  {
+   "agent": 127,
+   "head": "3786ac2fe3112c4e424bcfde8126ab1b061a898f",
+   "human": 1117,
+   "in_window": 1245,
+   "no_py_line_agent": 9,
+   "no_py_line_human": 76,
+   "other_ai": 1,
+   "repo": "Blaizzy/mlx-vlm",
+   "status": "done"
+  },
+  {
+   "agent": 22,
+   "head": "190ea74239d9e84b26e7c91bc2882dd038942564",
+   "human": 31,
+   "in_window": 54,
+   "no_py_line_agent": 8,
+   "no_py_line_human": 14,
+   "other_ai": 1,
+   "repo": "Chainlit/chainlit",
+   "status": "done"
+  },
+  {
+   "repo": "Doriandarko/deepseek-engineer",
+   "status": "no_clone"
+  },
+  {
+   "agent": 121,
+   "bot": 254,
+   "head": "28639aba4c1670ac27a3f7b80fc6979ff78bda01",
+   "human": 771,
+   "in_window": 1148,
+   "no_py_line_agent": 96,
+   "no_py_line_human": 446,
+   "other_ai": 2,
+   "repo": "Flagsmith/flagsmith",
+   "status": "done"
+  },
+  {
+   "boundary": 1,
+   "head": "e0b2401a7a7b333eab0b518e80be5285c3ee85c5",
+   "human": 18,
+   "in_window": 19,
+   "no_py_line_human": 7,
+   "repo": "GodsScion/Auto_job_applier_linkedIn",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "boundary": 1,
+   "head": "28563d6b738ac24df2c52048bd950afd7db4f4b7",
+   "human": 27,
+   "in_window": 29,
+   "no_py_line_human": 9,
+   "repo": "Intelligent-Internet/ii-agent",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "b1152c1c51efc1329baea0b5e09b078a3ed5e166",
+   "in_window": 1,
+   "no_py_line_agent": 1,
+   "repo": "JessicaTegner/pypandoc",
+   "status": "done"
+  },
+  {
+   "agent": 61,
+   "bot": 18,
+   "head": "22b3395a8a42f623fa348f7229f6c85c4651df4d",
+   "human": 10,
+   "in_window": 89,
+   "no_py_line_agent": 32,
+   "no_py_line_human": 1,
+   "repo": "JoshuaC215/agent-service-toolkit",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "077bea631f1609eb261bb6c35ebb82ef2b5b24b5",
+   "human": 136,
+   "in_window": 137,
+   "no_py_line_human": 14,
+   "repo": "Kanaries/pygwalker",
+   "status": "done"
+  },
+  {
+   "agent": 1745,
+   "bot": 67,
+   "boundary": 1,
+   "head": "5137628392d8aaf0c5189862d7299576ff35f85f",
+   "human": 808,
+   "in_window": 2625,
+   "no_py_line_agent": 981,
+   "no_py_line_human": 422,
+   "other_ai": 4,
+   "repo": "Kiln-AI/Kiln",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "boundary": 1,
+   "head": "c9d1abbf5ae75f2c91d779e120d37fb35a17eaa3",
+   "human": 6,
+   "in_window": 8,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 1,
+   "repo": "Maciek-roboblog/Claude-Code-Usage-Monitor",
+   "status": "done"
+  },
+  {
+   "agent": 2011,
+   "bot": 2706,
+   "head": "b7ae90fbf3997f0db6d5989d370636367c6b4e29",
+   "human": 1966,
+   "in_window": 6708,
+   "no_py_line_agent": 300,
+   "no_py_line_human": 1039,
+   "other_ai": 25,
+   "repo": "MervinPraison/PraisonAI",
+   "status": "done"
+  },
+  {
+   "agent": 28,
+   "bot": 23,
+   "head": "e00d81e3bbdab78da7b289f37f680d1ea8a960b8",
+   "human": 86,
+   "in_window": 137,
+   "no_py_line_agent": 6,
+   "no_py_line_human": 13,
+   "repo": "Netflix/metaflow",
+   "status": "done"
+  },
+  {
+   "head": "296a0bc55760e43b9c0743c052f8d6c2732606d1",
+   "human": 1,
+   "in_window": 1,
+   "no_py_line_human": 1,
+   "repo": "NousResearch/atropos",
+   "status": "done"
+  },
+  {
+   "boundary": 1,
+   "head": "992309c0aa19845960228f880013d4685fde93b5",
+   "in_window": 1,
+   "repo": "Open-LLM-VTuber/Open-LLM-VTuber",
+   "status": "done"
+  },
+  {
+   "agent": 1030,
+   "bot": 179,
+   "boundary": 4,
+   "head": "05ad0d3f7f9192571db197754030662a96520d77",
+   "human": 2341,
+   "in_window": 3555,
+   "no_py_line_agent": 302,
+   "no_py_line_human": 427,
+   "other_ai": 1,
+   "repo": "OpenAdaptAI/OpenAdapt",
+   "status": "done"
+  },
+  {
+   "agent": 79,
+   "bot": 7,
+   "head": "2a61c2604f1be1128793a31a541f97d9b7781d68",
+   "human": 342,
+   "in_window": 428,
+   "no_py_line_agent": 4,
+   "no_py_line_human": 43,
+   "repo": "OpenPipe/ART",
+   "status": "done"
+  },
+  {
+   "head": "2c3e20b0fbc39c2bad4c5ee0f8024452ed7175d0",
+   "human": 97,
+   "in_window": 97,
+   "no_py_line_human": 11,
+   "repo": "Panchovix/stable-diffusion-webui-reForge",
+   "status": "done"
+  },
+  {
+   "agent": 36,
+   "head": "aff2d3e3d4805aeb7e02600863b88b41b8ecd5f2",
+   "human": 11,
+   "in_window": 47,
+   "no_py_line_agent": 8,
+   "repo": "PrefectHQ/marvin",
+   "status": "done"
+  },
+  {
+   "agent": 834,
+   "bot": 422,
+   "head": "fcb26ef4c0e029b7f374c0099aa056c663e56e50",
+   "human": 347,
+   "in_window": 1603,
+   "no_py_line_agent": 395,
+   "no_py_line_human": 108,
+   "repo": "PrefectHQ/prefect",
+   "status": "done"
+  },
+  {
+   "agent": 193,
+   "bot": 59,
+   "head": "9f2298842e30637dd90d0eb4b4c3c18e6bc73c6d",
+   "human": 129,
+   "in_window": 397,
+   "no_py_line_agent": 30,
+   "no_py_line_human": 27,
+   "other_ai": 16,
+   "repo": "PriorLabs/TabPFN",
+   "status": "done"
+  },
+  {
+   "agent": 8,
+   "head": "cfff88733fc312ba4c669b53066e8136354d771d",
+   "human": 61,
+   "in_window": 72,
+   "no_py_line_agent": 4,
+   "no_py_line_human": 19,
+   "other_ai": 3,
+   "repo": "PrunaAI/pruna",
+   "status": "done"
+  },
+  {
+   "agent": 4,
+   "bot": 4,
+   "boundary": 1,
+   "head": "ae83aaa6f474bc3545f1dee4a341c2f0ca73e68a",
+   "human": 7,
+   "in_window": 16,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 2,
+   "repo": "PythonNest/PyNest",
+   "status": "done"
+  },
+  {
+   "agent": 1882,
+   "bot": 108,
+   "head": "cf5e4432042b369ea1178d1f9a17bc707ef8e0d1",
+   "human": 817,
+   "in_window": 2813,
+   "no_py_line_agent": 696,
+   "no_py_line_human": 264,
+   "other_ai": 6,
+   "repo": "Significant-Gravitas/AutoGPT",
+   "status": "done"
+  },
+  {
+   "bot": 1,
+   "head": "9340b728aac574ca2b949cd5aae8bfe11aa080f6",
+   "human": 91,
+   "in_window": 92,
+   "no_py_line_human": 14,
+   "repo": "SirVer/ultisnips",
+   "status": "done"
+  },
+  {
+   "agent": 255,
+   "bot": 5,
+   "head": "6478729a3cb61821b5cb59e0c73034affe8024bf",
+   "human": 3168,
+   "in_window": 3428,
+   "no_py_line_agent": 140,
+   "no_py_line_human": 820,
+   "repo": "Skyvern-AI/skyvern",
+   "status": "done"
+  },
+  {
+   "boundary": 1,
+   "head": "c8889e40e90e293226cc6810c7d27b9c17300da6",
+   "human": 13,
+   "in_window": 14,
+   "no_py_line_human": 5,
+   "repo": "TTPlanetPig/Comfyui_TTP_Toolset",
+   "status": "done"
+  },
+  {
+   "agent": 10,
+   "boundary": 1,
+   "head": "fb5d3754fa1cef4247f6506cae5dd6731cbf0477",
+   "human": 28,
+   "in_window": 39,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 7,
+   "repo": "Tasshack/dreame-vacuum",
+   "status": "done"
+  },
+  {
+   "agent": 13,
+   "bot": 39,
+   "head": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
+   "human": 516,
+   "in_window": 569,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 62,
+   "other_ai": 1,
+   "repo": "TheAlgorithms/Python",
+   "status": "done"
+  },
+  {
+   "agent": 390,
+   "bot": 58,
+   "head": "16510b50b2a8132675ce876e1f69b52069a7d05e",
+   "human": 993,
+   "in_window": 1444,
+   "no_py_line_agent": 150,
+   "no_py_line_human": 256,
+   "other_ai": 3,
+   "repo": "TracecatHQ/tracecat",
+   "status": "done"
+  },
+  {
+   "agent": 14,
+   "boundary": 1,
+   "head": "e2afbe9f0880cc42719136a4acdd6452232b72c2",
+   "human": 29,
+   "in_window": 44,
+   "no_py_line_agent": 6,
+   "no_py_line_human": 16,
+   "repo": "Uberi/speech_recognition",
+   "status": "done"
+  },
+  {
+   "agent": 4,
+   "bot": 54,
+   "head": "a22f094b3b7a35af72f7dfb64da228df210cafa3",
+   "human": 361,
+   "in_window": 422,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 129,
+   "other_ai": 3,
+   "repo": "VRSEN/agency-swarm",
+   "status": "done"
+  },
+  {
+   "head": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+   "repo": "Wan-Video/Wan2.1",
+   "status": "done"
+  },
+  {
+   "head": "3bdfb7081636b9e62224039e37dadaa264dc781f",
+   "repo": "ZeyueT/AudioX",
+   "status": "done"
+  },
+  {
+   "repo": "a16z/halmos",
+   "status": "no_clone"
+  },
+  {
+   "agent": 219,
+   "bot": 62,
+   "head": "0dc33f1387da8596e109a9e8760529af152ebad9",
+   "human": 505,
+   "in_window": 819,
+   "no_py_line_agent": 39,
+   "no_py_line_human": 98,
+   "other_ai": 33,
+   "repo": "ag2ai/ag2",
+   "status": "done"
+  },
+  {
+   "agent": 2,
+   "bot": 22,
+   "boundary": 1,
+   "head": "ba14b1916eff02b4cd9dcd5ce8ba879d209c7df7",
+   "human": 6,
+   "in_window": 31,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 5,
+   "repo": "aipotheosis-labs/aci",
+   "status": "done"
+  },
+  {
+   "agent": 2395,
+   "bot": 9247,
+   "head": "37f5204869c5ec0144ee32b59530475dac201e6e",
+   "human": 278,
+   "in_window": 11920,
+   "no_py_line_agent": 1750,
+   "no_py_line_human": 195,
+   "repo": "airbytehq/airbyte",
+   "status": "done"
+  },
+  {
+   "repo": "alexanderjeurissen/ranger_devicons",
+   "status": "no_clone"
+  },
+  {
+   "agent": 177,
+   "head": "0f765fff8a7bbb07b85bfe9ea1120d8ca7b525ee",
+   "human": 118,
+   "in_window": 300,
+   "no_py_line_agent": 43,
+   "no_py_line_human": 21,
+   "other_ai": 5,
+   "repo": "allenai/open-instruct",
+   "status": "done"
+  },
+  {
+   "agent": 3,
+   "boundary": 1,
+   "head": "891b11dd9a77412df8fca276c2f0e9ce3ac355e4",
+   "human": 6,
+   "in_window": 10,
+   "no_py_line_human": 2,
+   "repo": "allenai/reward-bench",
+   "status": "done"
+  },
+  {
+   "agent": 31,
+   "bot": 57,
+   "head": "ac981a94f315bd815f0635dce201786fceb35b90",
+   "human": 604,
+   "in_window": 692,
+   "no_py_line_agent": 12,
+   "no_py_line_human": 147,
+   "repo": "awslabs/mcp",
+   "status": "done"
+  },
+  {
+   "agent": 98,
+   "head": "e3d18b0e4ef9a4081d7eb6278c13e97eb07542ab",
+   "human": 231,
+   "in_window": 329,
+   "no_py_line_agent": 3,
+   "no_py_line_human": 86,
+   "repo": "basetenlabs/truss",
+   "status": "done"
+  },
+  {
+   "agent": 8,
+   "bot": 2,
+   "head": "adb91c7c8169b00ee04c1f0a804afebe0c845cfd",
+   "human": 18,
+   "in_window": 28,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 10,
+   "repo": "bentoml/BentoML",
+   "status": "done"
+  },
+  {
+   "agent": 7,
+   "head": "fab184b26578429568c39c6b1e6b1d67e1650ae1",
+   "human": 14,
+   "in_window": 21,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 5,
+   "repo": "bespokelabsai/curator",
+   "status": "done"
+  },
+  {
+   "repo": "blorm-network/ZerePy",
+   "status": "no_clone"
+  },
+  {
+   "head": "5943bdcd6fea7959c4f0adc9bbbb19661ee04cb0",
+   "human": 28,
+   "in_window": 28,
+   "no_py_line_human": 9,
+   "repo": "br-g/openf1",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "790f6afd663bddbc474a8b8755886392cc9711ce",
+   "human": 32,
+   "in_window": 33,
+   "repo": "brentyi/tyro",
+   "status": "done"
+  },
+  {
+   "agent": 401,
+   "bot": 1,
+   "boundary": 1,
+   "head": "c508eac4aa1eac817ccd2994d5b2db9b3ce320a8",
+   "human": 1045,
+   "in_window": 1498,
+   "no_py_line_agent": 389,
+   "no_py_line_human": 1019,
+   "other_ai": 50,
+   "repo": "bruin-data/ingestr",
+   "status": "done"
+  },
+  {
+   "agent": 408,
+   "bot": 130,
+   "head": "e4b40f582dbaf5690d63de55a0fde64c2feff64d",
+   "human": 305,
+   "in_window": 845,
+   "no_py_line_agent": 26,
+   "no_py_line_human": 19,
+   "other_ai": 2,
+   "repo": "cartography-cncf/cartography",
+   "status": "done"
+  },
+  {
+   "agent": 3,
+   "bot": 23,
+   "boundary": 4,
+   "head": "1f22b78fbfd950d485f3d631d93963e6262bb32d",
+   "human": 387,
+   "in_window": 417,
+   "no_py_line_agent": 3,
+   "no_py_line_human": 176,
+   "repo": "ckan/ckan",
+   "status": "done"
+  },
+  {
+   "repo": "clemlesne/scrape-it-now",
+   "status": "no_clone"
+  },
+  {
+   "agent": 1360,
+   "bot": 460,
+   "head": "21127b4ee2f1709199ee94c55ec7730c85f269a9",
+   "human": 1259,
+   "in_window": 3079,
+   "no_py_line_agent": 1052,
+   "no_py_line_human": 925,
+   "repo": "comet-ml/opik",
+   "status": "done"
+  },
+  {
+   "agent": 13,
+   "bot": 17,
+   "head": "ce427b03595e80012776e4db1b6a8ae69adcf91b",
+   "human": 397,
+   "in_window": 448,
+   "no_py_line_agent": 8,
+   "no_py_line_human": 128,
+   "other_ai": 21,
+   "repo": "commaai/opendbc",
+   "status": "done"
+  },
+  {
+   "agent": 7,
+   "head": "104c687d8e2f854fd5d6c0e219bff2ef0ca56561",
+   "human": 1140,
+   "in_window": 1167,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 450,
+   "other_ai": 20,
+   "repo": "commaai/openpilot",
+   "status": "done"
+  },
+  {
+   "agent": 279,
+   "bot": 3,
+   "head": "052f43e4652c866d9963f3e87cebce0b5d50ec87",
+   "human": 865,
+   "in_window": 1149,
+   "no_py_line_agent": 32,
+   "no_py_line_human": 278,
+   "other_ai": 2,
+   "repo": "crewAIInc/crewAI",
+   "status": "done"
+  },
+  {
+   "repo": "crewAIInc/crewAI-tools",
+   "status": "no_clone"
+  },
+  {
+   "agent": 480,
+   "bot": 27,
+   "head": "c3dc062102f203f52053d742a557c301b6adcb9c",
+   "human": 952,
+   "in_window": 1463,
+   "no_py_line_agent": 206,
+   "no_py_line_human": 337,
+   "other_ai": 4,
+   "repo": "dagster-io/dagster",
+   "status": "done"
+  },
+  {
+   "agent": 2,
+   "bot": 24,
+   "head": "1117d27b3638990ecfd9977250f1c35fe4cf0b0d",
+   "human": 391,
+   "in_window": 417,
+   "no_py_line_human": 37,
+   "repo": "devitocodes/devito",
+   "status": "done"
+  },
+  {
+   "agent": 4,
+   "bot": 14,
+   "head": "9e78301f22b88f89e82d82df8e4dadb8fc76fb84",
+   "human": 326,
+   "in_window": 344,
+   "no_py_line_agent": 3,
+   "no_py_line_human": 117,
+   "repo": "dlt-hub/dlt",
+   "status": "done"
+  },
+  {
+   "agent": 24,
+   "bot": 7,
+   "head": "1d2073fdc14a33014844c76e76a607bb57e00e08",
+   "human": 1065,
+   "in_window": 1096,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 649,
+   "repo": "dropseed/plain",
+   "status": "done"
+  },
+  {
+   "agent": 90,
+   "bot": 12,
+   "head": "c7f9a92258417f55dcbd164586b0deeb6d5dfc54",
+   "human": 147,
+   "in_window": 249,
+   "no_py_line_agent": 31,
+   "no_py_line_human": 114,
+   "repo": "electricitymaps/electricitymaps-contrib",
+   "status": "done"
+  },
+  {
+   "boundary": 1,
+   "head": "defe17283d15553ca9d6ad70b2e9f4c22ff36ce2",
+   "human": 8,
+   "in_window": 9,
+   "no_py_line_human": 2,
+   "repo": "exo-lang/exo",
+   "status": "done"
+  },
+  {
+   "repo": "facebookresearch/fastMRI",
+   "status": "no_clone"
+  },
+  {
+   "repo": "featureform/enrichmcp",
+   "status": "no_clone"
+  },
+  {
+   "agent": 2,
+   "bot": 2,
+   "head": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1",
+   "human": 16,
+   "in_window": 20,
+   "no_py_line_human": 7,
+   "repo": "fishaudio/fish-speech",
+   "status": "done"
+  },
+  {
+   "agent": 9,
+   "bot": 164,
+   "head": "adede62942d6b0c5a2d23ae4f28efeb06cf69fb6",
+   "human": 1258,
+   "in_window": 1431,
+   "no_py_line_human": 695,
+   "repo": "frenck/spook",
+   "status": "done"
+  },
+  {
+   "agent": 3215,
+   "bot": 1702,
+   "head": "a1498a9ff6e6c5a96420646d0dd345a3cec2f630",
+   "human": 10700,
+   "in_window": 15626,
+   "no_py_line_agent": 1739,
+   "no_py_line_human": 5318,
+   "other_ai": 9,
+   "repo": "getsentry/sentry",
+   "status": "done"
+  },
+  {
+   "agent": 53,
+   "bot": 150,
+   "head": "0ca7e14793efbf6c4f293612ea5fbe125476a41e",
+   "human": 1131,
+   "in_window": 1334,
+   "no_py_line_agent": 5,
+   "no_py_line_human": 149,
+   "repo": "getsentry/sentry-python",
+   "status": "done"
+  },
+  {
+   "agent": 26,
+   "bot": 107,
+   "head": "8374c429494ef26f07f3d35b131e3f70c61a2c00",
+   "human": 2584,
+   "in_window": 2723,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 589,
+   "other_ai": 6,
+   "repo": "gptme/gptme",
+   "status": "done"
+  },
+  {
+   "agent": 273,
+   "bot": 74,
+   "head": "db026174ef7ee8e24ec513de1244f896993eada2",
+   "human": 369,
+   "in_window": 716,
+   "no_py_line_agent": 36,
+   "no_py_line_human": 77,
+   "repo": "huggingface/huggingface_hub",
+   "status": "done"
+  },
+  {
+   "agent": 2,
+   "bot": 7,
+   "head": "91a27040ea0402dc15b59d8e48cfbf5bd23b3fbc",
+   "human": 40,
+   "in_window": 50,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 18,
+   "other_ai": 1,
+   "repo": "huggingface/smolagents",
+   "status": "done"
+  },
+  {
+   "agent": 30,
+   "boundary": 1,
+   "head": "34ec5eb2d0a5d392c2eed4d81f716c5a3c5e3ac1",
+   "human": 1,
+   "in_window": 32,
+   "no_py_line_agent": 17,
+   "repo": "ikamensh/flynt",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "c5407027a34a3536f76457e26d3b0cc9bd5611a2",
+   "human": 503,
+   "in_window": 505,
+   "no_py_line_human": 123,
+   "other_ai": 1,
+   "repo": "janbjorge/pgqueuer",
+   "status": "done"
+  },
+  {
+   "boundary": 1,
+   "head": "1b62fd6c41e1f508e7ed76831a039fa4c82d42f6",
+   "human": 1,
+   "in_window": 2,
+   "repo": "joshyattridge/smart-money-concepts",
+   "status": "done"
+  },
+  {
+   "agent": 15,
+   "head": "3e975917cfee5a47e86a16aa8bde4c2a01c21c22",
+   "human": 86,
+   "in_window": 102,
+   "no_py_line_agent": 11,
+   "no_py_line_human": 18,
+   "other_ai": 1,
+   "repo": "keephq/keep",
+   "status": "done"
+  },
+  {
+   "agent": 101,
+   "boundary": 1,
+   "head": "f8a1b03794a49239a3539015075f5123d6c07d66",
+   "human": 41,
+   "in_window": 143,
+   "no_py_line_agent": 20,
+   "no_py_line_human": 9,
+   "repo": "kohya-ss/musubi-tuner",
+   "status": "done"
+  },
+  {
+   "agent": 128,
+   "head": "88ff6b5391e89822d0463df8769591273d0d28b1",
+   "human": 42,
+   "in_window": 170,
+   "no_py_line_agent": 53,
+   "no_py_line_human": 14,
+   "repo": "kohya-ss/sd-scripts",
+   "status": "done"
+  },
+  {
+   "agent": 37,
+   "bot": 268,
+   "head": "2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26",
+   "human": 345,
+   "in_window": 650,
+   "no_py_line_agent": 10,
+   "no_py_line_human": 77,
+   "repo": "langchain-ai/langgraph",
+   "status": "done"
+  },
+  {
+   "agent": 135,
+   "bot": 175,
+   "head": "290f06a628dffb2ca690e389dc48b629f5623312",
+   "human": 382,
+   "in_window": 693,
+   "no_py_line_agent": 44,
+   "no_py_line_human": 135,
+   "other_ai": 1,
+   "repo": "langchain-ai/langsmith-sdk",
+   "status": "done"
+  },
+  {
+   "agent": 277,
+   "bot": 104,
+   "head": "2ed63a4c9c488a26a6888d158173ea613ae789b9",
+   "human": 1138,
+   "in_window": 1522,
+   "no_py_line_agent": 11,
+   "no_py_line_human": 95,
+   "other_ai": 3,
+   "repo": "livekit/agents",
+   "status": "done"
+  },
+  {
+   "agent": 184,
+   "bot": 91,
+   "head": "fdb0fdef2c3df40068cf2ddd6ac128379879aa6f",
+   "human": 1580,
+   "in_window": 1860,
+   "no_py_line_agent": 82,
+   "no_py_line_human": 566,
+   "other_ai": 5,
+   "repo": "marimo-team/marimo",
+   "status": "done"
+  },
+  {
+   "agent": 55,
+   "bot": 13,
+   "head": "01e71093f862b7a76d83384433f7be3a955da06e",
+   "human": 486,
+   "in_window": 639,
+   "no_py_line_agent": 34,
+   "no_py_line_human": 262,
+   "other_ai": 85,
+   "repo": "mem0ai/mem0",
+   "status": "done"
+  },
+  {
+   "agent": 104,
+   "bot": 25,
+   "head": "445d0085325297f48932050fb6b9dc308e7e8a47",
+   "human": 101,
+   "in_window": 230,
+   "no_py_line_agent": 8,
+   "no_py_line_human": 21,
+   "repo": "microsoft/Olive",
+   "status": "done"
+  },
+  {
+   "agent": 2,
+   "head": "484776c211e4fbbeef03e0ec00d6bbee7362a4f4",
+   "human": 16,
+   "in_window": 18,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 8,
+   "repo": "microsoft/RD-Agent",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "8390985108cb1e3881f5f7297765758d8ad2540c",
+   "human": 3,
+   "in_window": 4,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 3,
+   "repo": "microsoft/autogen",
+   "status": "done"
+  },
+  {
+   "agent": 14,
+   "bot": 1,
+   "head": "b09d0bd40cc36ec9f84267cca91da17605aeb69c",
+   "human": 28,
+   "in_window": 43,
+   "no_py_line_agent": 5,
+   "no_py_line_human": 1,
+   "repo": "microsoft/debugpy",
+   "status": "done"
+  },
+  {
+   "agent": 9,
+   "head": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+   "human": 32,
+   "in_window": 41,
+   "no_py_line_agent": 6,
+   "no_py_line_human": 17,
+   "repo": "microsoft/graphrag",
+   "status": "done"
+  },
+  {
+   "bot": 15,
+   "head": "7904a8396e418295458cc0c8a51000c5e14e73a9",
+   "human": 221,
+   "in_window": 236,
+   "no_py_line_human": 212,
+   "repo": "microsoft/magentic-ui",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "33a68c9d3cf349d7fdfad1f41969af27543c0406",
+   "human": 8,
+   "in_window": 9,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 2,
+   "repo": "microsoft/promptflow",
+   "status": "done"
+  },
+  {
+   "head": "4d2914305baa80db060b6d294b3799363c1f8341",
+   "human": 113,
+   "in_window": 154,
+   "no_py_line_human": 25,
+   "other_ai": 41,
+   "repo": "mistralai/mistral-common",
+   "status": "done"
+  },
+  {
+   "agent": 1863,
+   "bot": 477,
+   "head": "8e0d554d32b4bdaaffcfd534daf1c6dbea09546c",
+   "human": 907,
+   "in_window": 3247,
+   "no_py_line_agent": 1087,
+   "no_py_line_human": 341,
+   "repo": "mlflow/mlflow",
+   "status": "done"
+  },
+  {
+   "agent": 6,
+   "bot": 11,
+   "head": "8472c8a24364fe3015cae5948de5f58904edd708",
+   "human": 253,
+   "in_window": 270,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 67,
+   "repo": "modelcontextprotocol/python-sdk",
+   "status": "done"
+  },
+  {
+   "agent": 28,
+   "boundary": 1,
+   "head": "2eddfad0de5656a24d2e2e103e0e454b459dfbbb",
+   "human": 15,
+   "in_window": 44,
+   "no_py_line_agent": 2,
+   "no_py_line_human": 1,
+   "repo": "morphik-org/morphik-core",
+   "status": "done"
+  },
+  {
+   "agent": 86,
+   "bot": 36,
+   "boundary": 2,
+   "head": "86e25a2fce59ef0891f5467699370d71727eed15",
+   "human": 90,
+   "in_window": 214,
+   "no_py_line_agent": 29,
+   "no_py_line_human": 28,
+   "repo": "mrwadams/stride-gpt",
+   "status": "done"
+  },
+  {
+   "repo": "n3d1117/chatgpt-telegram-bot",
+   "status": "no_clone"
+  },
+  {
+   "repo": "nerfstudio-project/nerfstudio",
+   "status": "no_clone"
+  },
+  {
+   "agent": 25,
+   "bot": 5,
+   "head": "bb87955dc9f10238b1efc38bc49395788a024491",
+   "human": 89,
+   "in_window": 148,
+   "no_py_line_agent": 3,
+   "no_py_line_human": 11,
+   "other_ai": 29,
+   "repo": "netket/netket",
+   "status": "done"
+  },
+  {
+   "agent": 168,
+   "bot": 114,
+   "head": "f49ab25247d19d6290034544c538b1b9a7b0c175",
+   "human": 362,
+   "in_window": 644,
+   "no_py_line_agent": 71,
+   "no_py_line_human": 161,
+   "repo": "onnx/onnx",
+   "status": "done"
+  },
+  {
+   "agent": 1850,
+   "bot": 389,
+   "head": "9e210968a422b60c8a978cc7c5848d7743021013",
+   "human": 2901,
+   "in_window": 5146,
+   "no_py_line_agent": 776,
+   "no_py_line_human": 1282,
+   "other_ai": 6,
+   "repo": "onyx-dot-app/onyx",
+   "status": "done"
+  },
+  {
+   "agent": 115,
+   "head": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4",
+   "human": 5294,
+   "in_window": 5409,
+   "no_py_line_agent": 40,
+   "no_py_line_human": 3093,
+   "repo": "open-webui/open-webui",
+   "status": "done"
+  },
+  {
+   "agent": 5,
+   "bot": 198,
+   "head": "afd5c58032ff4baa48659ec278f1eeea20e94c4b",
+   "human": 1183,
+   "in_window": 1387,
+   "no_py_line_human": 222,
+   "other_ai": 1,
+   "repo": "openai/openai-agents-python",
+   "status": "done"
+  },
+  {
+   "agent": 57,
+   "bot": 17,
+   "head": "bb82fdf70f25eafdb52b8b83371e16269c3176b3",
+   "human": 943,
+   "in_window": 1030,
+   "no_py_line_agent": 14,
+   "no_py_line_human": 272,
+   "other_ai": 13,
+   "repo": "oraios/serena",
+   "status": "done"
+  },
+  {
+   "repo": "patched-codes/patchwork",
+   "status": "no_clone"
+  },
+  {
+   "agent": 47,
+   "head": "6c9713efd68b3aedf970d21284df139359794fdb",
+   "human": 135,
+   "in_window": 182,
+   "no_py_line_agent": 23,
+   "no_py_line_human": 39,
+   "repo": "potpie-ai/potpie",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "bot": 4,
+   "boundary": 1,
+   "head": "9a3e2fe8c4e202bf9be6b4543fd1a06c3cdce7de",
+   "human": 14,
+   "in_window": 20,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 9,
+   "repo": "pydata/pandas-datareader",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "bot": 6,
+   "head": "bf45ec87b97da082b8c04de0f0fd6fe71a114240",
+   "human": 124,
+   "in_window": 131,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 115,
+   "repo": "python/devguide",
+   "status": "done"
+  },
+  {
+   "agent": 1056,
+   "bot": 37,
+   "head": "37f63aa4ab3645f9897cc438fdab9e6854321372",
+   "human": 12251,
+   "in_window": 13355,
+   "no_py_line_agent": 185,
+   "no_py_line_human": 3277,
+   "other_ai": 11,
+   "repo": "pytorch/pytorch",
+   "status": "done"
+  },
+  {
+   "agent": 1019,
+   "head": "708fb14acaf14c0aa8def2c6f67f5db19e225fc7",
+   "human": 1911,
+   "in_window": 3006,
+   "no_py_line_agent": 317,
+   "no_py_line_human": 551,
+   "other_ai": 76,
+   "repo": "ray-project/ray",
+   "status": "done"
+  },
+  {
+   "agent": 329,
+   "bot": 52,
+   "head": "0cf9e642fe56dc1e1cca68a8e43387b2ae73b0df",
+   "human": 697,
+   "in_window": 1086,
+   "no_py_line_agent": 51,
+   "no_py_line_human": 105,
+   "other_ai": 8,
+   "repo": "reflex-dev/reflex",
+   "status": "done"
+  },
+  {
+   "agent": 221,
+   "bot": 1,
+   "head": "538c6e3577f168969644a2c2a3eb263945ac2d32",
+   "human": 569,
+   "in_window": 791,
+   "no_py_line_agent": 30,
+   "no_py_line_human": 122,
+   "repo": "roboflow/inference",
+   "status": "done"
+  },
+  {
+   "bot": 141,
+   "head": "0058759998b33cf542f5d4df0b09dbfd89c0d621",
+   "human": 336,
+   "in_window": 479,
+   "no_py_line_human": 146,
+   "other_ai": 2,
+   "repo": "saturday06/VRM-Addon-for-Blender",
+   "status": "done"
+  },
+  {
+   "agent": 92,
+   "bot": 7,
+   "head": "57caccaf48cd7cac0db6b8c20d38d2d24bb1e077",
+   "human": 271,
+   "in_window": 370,
+   "no_py_line_agent": 8,
+   "no_py_line_human": 94,
+   "repo": "simonw/llm",
+   "status": "done"
+  },
+  {
+   "agent": 814,
+   "bot": 2,
+   "head": "5091190d94a69682da6ab0a87b0eb72460504b1e",
+   "human": 463,
+   "in_window": 1291,
+   "no_py_line_agent": 174,
+   "no_py_line_human": 74,
+   "other_ai": 12,
+   "repo": "skypilot-org/skypilot",
+   "status": "done"
+  },
+  {
+   "agent": 21,
+   "bot": 31,
+   "head": "5828ae3da63644a42a8fb619aec197e8842b10e3",
+   "human": 182,
+   "in_window": 235,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 23,
+   "other_ai": 1,
+   "repo": "sooperset/mcp-atlassian",
+   "status": "done"
+  },
+  {
+   "agent": 57,
+   "bot": 8,
+   "head": "4c193b34da2367e3d9eeb167996771c298093480",
+   "human": 232,
+   "in_window": 297,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 21,
+   "repo": "spcl/dace",
+   "status": "done"
+  },
+  {
+   "head": "6259b4c71523ceae75dafb4acec2eb833bef8f8e",
+   "repo": "stair-lab/kg-gen",
+   "status": "done"
+  },
+  {
+   "agent": 39,
+   "bot": 75,
+   "head": "58e19f92fea581b5d8c4d10f105a3366cf1c090f",
+   "human": 161,
+   "in_window": 432,
+   "no_py_line_agent": 4,
+   "no_py_line_human": 46,
+   "other_ai": 157,
+   "repo": "stanfordnlp/dspy",
+   "status": "done"
+  },
+  {
+   "agent": 15,
+   "bot": 183,
+   "head": "c57f8d624eed21bc2352317f0536251a57850850",
+   "human": 236,
+   "in_window": 442,
+   "no_py_line_agent": 7,
+   "no_py_line_human": 133,
+   "other_ai": 8,
+   "repo": "strawberry-graphql/strawberry",
+   "status": "done"
+  },
+  {
+   "head": "61f11615136a91e2bcbd9496df4a57e9243a64b0",
+   "human": 6,
+   "in_window": 6,
+   "no_py_line_human": 4,
+   "repo": "superlinear-ai/raglite",
+   "status": "done"
+  },
+  {
+   "agent": 25,
+   "bot": 3,
+   "head": "33a3d956e533281334c971ec6999278ec491058d",
+   "human": 11,
+   "in_window": 39,
+   "no_py_line_agent": 5,
+   "no_py_line_human": 5,
+   "repo": "test-zeus-ai/testzeus-hercules",
+   "status": "done"
+  },
+  {
+   "agent": 5,
+   "head": "e2ebbc571973fa1a81614152e97f3149fd0fe2c9",
+   "human": 3154,
+   "in_window": 3160,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 258,
+   "other_ai": 1,
+   "repo": "tinygrad/tinygrad",
+   "status": "done"
+  },
+  {
+   "agent": 26,
+   "boundary": 2,
+   "head": "67b33bd827ca110c171d1e28100c26c03de0946f",
+   "human": 269,
+   "in_window": 297,
+   "no_py_line_agent": 3,
+   "no_py_line_human": 94,
+   "repo": "unclecode/crawl4ai",
+   "status": "done"
+  },
+  {
+   "agent": 18,
+   "head": "4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
+   "human": 126,
+   "in_window": 144,
+   "no_py_line_agent": 13,
+   "no_py_line_human": 38,
+   "repo": "virattt/ai-hedge-fund",
+   "status": "done"
+  },
+  {
+   "agent": 3451,
+   "bot": 3,
+   "head": "1962218ab44de15dace87130f2fe6274eec0ed51",
+   "human": 6898,
+   "in_window": 11127,
+   "no_py_line_agent": 702,
+   "no_py_line_human": 1290,
+   "other_ai": 775,
+   "repo": "vllm-project/vllm",
+   "status": "done"
+  },
+  {
+   "repo": "vlm-run/vlmrun-hub",
+   "status": "no_clone"
+  },
+  {
+   "agent": 110,
+   "bot": 187,
+   "head": "aa78f4713e25d59f5dd25a1753af351fd7b44945",
+   "human": 739,
+   "in_window": 1036,
+   "no_py_line_agent": 34,
+   "no_py_line_human": 371,
+   "repo": "wandb/wandb",
+   "status": "done"
+  },
+  {
+   "agent": 51,
+   "bot": 18,
+   "head": "b2b17e6eba5783245be9873e836e56070735151b",
+   "human": 869,
+   "in_window": 938,
+   "no_py_line_agent": 13,
+   "no_py_line_human": 266,
+   "repo": "wandb/weave",
+   "status": "done"
+  },
+  {
+   "agent": 1,
+   "head": "2b1e077619aca8ad3e7b409692985e24e13059ab",
+   "human": 52,
+   "in_window": 53,
+   "no_py_line_human": 19,
+   "repo": "weecology/DeepForest",
+   "status": "done"
+  },
+  {
+   "agent": 43,
+   "bot": 262,
+   "boundary": 1,
+   "head": "790f2061b20b43049da40ce49eaaf5c13e27a8fa",
+   "human": 35,
+   "in_window": 341,
+   "no_py_line_agent": 20,
+   "no_py_line_human": 18,
+   "repo": "whitphx/streamlit-webrtc",
+   "status": "done"
+  },
+  {
+   "agent": 7,
+   "bot": 277,
+   "boundary": 2,
+   "head": "014a65407ad4a8466ac29bbfd7b675360cecb025",
+   "human": 409,
+   "in_window": 695,
+   "no_py_line_agent": 1,
+   "no_py_line_human": 326,
+   "repo": "wizarrrr/wizarr",
+   "status": "done"
+  },
+  {
+   "agent": 6,
+   "boundary": 1,
+   "head": "53eef36becc2fbb35e83c2f20be46cb6ebb7484d",
+   "human": 1,
+   "in_window": 8,
+   "no_py_line_agent": 3,
+   "repo": "writer/writer-framework",
+   "status": "done"
+  },
+  {
+   "agent": 409,
+   "bot": 3,
+   "head": "92f4d605089eab7ac93ce92d364be93f5b20147e",
+   "human": 43,
+   "in_window": 455,
+   "no_py_line_agent": 98,
+   "no_py_line_human": 24,
+   "repo": "zauberzeug/nicegui",
+   "status": "done"
+  },
+  {
+   "agent": 115,
+   "bot": 89,
+   "head": "f5c887998de2b426c875f6d47d70e18a084c76b4",
+   "human": 315,
+   "in_window": 519,
+   "no_py_line_agent": 33,
+   "no_py_line_human": 71,
+   "repo": "zenml-io/zenml",
+   "status": "done"
+  }
+ ],
+ "window": [
+  "2026-04-01",
+  "2026-11-30"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "agent": {
+  "base": {
+   "FILE_GONE": 157,
+   "REMOVED": 179,
+   "SURVIVES": 451
+  },
+  "base_surv": [
+   451,
+   630
+  ],
+  "prs": 172,
+  "sup": {
+   "FILE_GONE": 92,
+   "REMOVED": 239,
+   "SURVIVES": 296
+  },
+  "sup_surv": [
+   296,
+   535
+  ]
+ },
+ "agent_minus_human": {
+  "est": -0.04215502422253481,
+  "p": 0.6886,
+  "repos": 14,
+  "sd": 0.15365019836261243
+ },
+ "agent_sup_minus_base": {
+  "est": -0.16343855894417691,
+  "p": 0.0002,
+  "repos": 43,
+  "sd": 0.05785952084587406
+ },
+ "agent_wo_top": {
+  "base": 0.7352445193929174,
+  "diff": -0.12021035082799703,
+  "repo": "567-labs__instructor",
+  "sup": 0.6150341685649203
+ },
+ "human": {
+  "base": {
+   "FILE_GONE": 63,
+   "REMOVED": 50,
+   "SURVIVES": 79
+  },
+  "base_surv": [
+   79,
+   129
+  ],
+  "prs": 40,
+  "sup": {
+   "FILE_GONE": 50,
+   "REMOVED": 43,
+   "SURVIVES": 62
+  },
+  "sup_surv": [
+   62,
+   105
+  ]
+ },
+ "human_sup_minus_base": {
+  "est": 0.01646287860624951,
+  "p": 0.8566,
+  "repos": 19,
+  "sd": 0.09809172124467821
+ },
+ "status": {
+  "agent": {
+   "done": 172
+  },
+  "human": {
+   "done": 40
+  }
+ }
+}

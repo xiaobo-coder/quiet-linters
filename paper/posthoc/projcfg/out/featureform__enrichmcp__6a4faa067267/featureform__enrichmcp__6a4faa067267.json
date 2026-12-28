@@ -1,0 +1,47 @@
+[
+ {
+  "id": "h-2587797965-42-58",
+  "file": "src/enrichmcp/__init__.py",
+  "line": 42,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F401"
+  ]
+ },
+ {
+  "id": "h-2587797965-64-59",
+  "file": "src/enrichmcp/sqlalchemy/auto.py",
+  "line": 64,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "valid-type"
+  ]
+ },
+ {
+  "id": "h-2587797965-46-60",
+  "file": "src/enrichmcp/sqlalchemy/auto.py",
+  "line": 46,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "valid-type"
+  ]
+ }
+]

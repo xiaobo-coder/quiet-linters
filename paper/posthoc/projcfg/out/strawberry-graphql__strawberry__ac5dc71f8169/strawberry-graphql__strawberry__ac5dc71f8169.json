@@ -1,0 +1,43 @@
+[
+ {
+  "id": "a-4041347735-80-111",
+  "file": "tests/typecheckers/test_pydantic.py",
+  "line": 80,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "ERA001"
+  ]
+ },
+ {
+  "id": "a-4041347735-143-140",
+  "file": "strawberry/ext/mypy_plugin.py",
+  "line": 143,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "error: --install-types not supported with incremental mode disabled\n",
+  "kept_unused": null,
+  "rm_rc": 2,
+  "rm_err": "error: --install-types not supported with incremental mode disabled\n",
+  "rm_codes": null
+ },
+ {
+  "id": "a-4041347735-126-167",
+  "file": "strawberry/ext/mypy_plugin.py",
+  "line": 126,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "error: --install-types not supported with incremental mode disabled\n",
+  "kept_unused": null,
+  "rm_rc": 2,
+  "rm_err": "error: --install-types not supported with incremental mode disabled\n",
+  "rm_codes": null
+ }
+]

@@ -1,0 +1,252 @@
+{
+ "agent": {
+  "base_land": [
+   760,
+   787
+  ],
+  "h180": {
+   "base": {
+    "FILE_GONE": 88,
+    "MODIFIED": 32,
+    "NOT_ELIGIBLE": 34,
+    "NOT_LANDED": 27,
+    "REMOVED": 63,
+    "SURVIVES": 543
+   },
+   "base_rem": [
+    63,
+    638
+   ],
+   "sup": {
+    "FILE_GONE": 51,
+    "MODIFIED": 39,
+    "NOT_ELIGIBLE": 21,
+    "NOT_LANDED": 25,
+    "REMOVED": 100,
+    "SURVIVES": 391
+   },
+   "sup_rem": [
+    100,
+    530
+   ]
+  },
+  "h90": {
+   "base": {
+    "FILE_GONE": 66,
+    "MODIFIED": 26,
+    "NOT_ELIGIBLE": 5,
+    "NOT_LANDED": 27,
+    "REMOVED": 47,
+    "SURVIVES": 616
+   },
+   "base_rem": [
+    47,
+    689
+   ],
+   "sup": {
+    "FILE_GONE": 33,
+    "MODIFIED": 32,
+    "NOT_ELIGIBLE": 1,
+    "NOT_LANDED": 25,
+    "REMOVED": 73,
+    "SURVIVES": 463
+   },
+   "sup_rem": [
+    73,
+    568
+   ]
+  },
+  "land_days_median": 0.61,
+  "prs": 172,
+  "sup_land": [
+   602,
+   627
+  ],
+  "tip": {
+   "base": {
+    "FILE_GONE": 154,
+    "MODIFIED": 42,
+    "NOT_LANDED": 27,
+    "REMOVED": 127,
+    "SURVIVES": 437
+   },
+   "base_rem": [
+    127,
+    606
+   ],
+   "sup": {
+    "FILE_GONE": 92,
+    "MODIFIED": 39,
+    "NOT_LANDED": 25,
+    "REMOVED": 186,
+    "SURVIVES": 285
+   },
+   "sup_rem": [
+    186,
+    510
+   ]
+  }
+ },
+ "h180_agent_minus_human": {
+  "est": 0.090027137,
+  "p": 0.0634,
+  "repos": 17,
+  "sd": 0.0498718608
+ },
+ "h180_agent_sup_minus_base": {
+  "est": 0.0906478579,
+  "p": 0.0168,
+  "repos": 43,
+  "sd": 0.0426081694
+ },
+ "h180_agent_wo_top": {
+  "base": 0.0926573427,
+  "diff": 0.054951805,
+  "repo": "TracecatHQ__tracecat",
+  "sup": 0.1476091476
+ },
+ "h180_human_sup_minus_base": {
+  "est": 0.0083333333,
+  "p": 0.7536,
+  "repos": 21,
+  "sd": 0.033232835
+ },
+ "h90_agent_minus_human": {
+  "est": 0.0711276267,
+  "p": 0.0886,
+  "repos": 18,
+  "sd": 0.0436634187
+ },
+ "h90_agent_sup_minus_base": {
+  "est": 0.060760461,
+  "p": 0.0546,
+  "repos": 45,
+  "sd": 0.0319779358
+ },
+ "h90_human_sup_minus_base": {
+  "est": -0.0001154468,
+  "p": 0.9302,
+  "repos": 24,
+  "sd": 0.032409315
+ },
+ "human": {
+  "base_land": [
+   167,
+   192
+  ],
+  "h180": {
+   "base": {
+    "FILE_GONE": 32,
+    "MODIFIED": 6,
+    "NOT_ELIGIBLE": 15,
+    "NOT_LANDED": 25,
+    "REMOVED": 7,
+    "SURVIVES": 107
+   },
+   "base_rem": [
+    7,
+    120
+   ],
+   "sup": {
+    "FILE_GONE": 12,
+    "MODIFIED": 7,
+    "NOT_ELIGIBLE": 15,
+    "NOT_LANDED": 22,
+    "REMOVED": 7,
+    "SURVIVES": 92
+   },
+   "sup_rem": [
+    7,
+    106
+   ]
+  },
+  "h90": {
+   "base": {
+    "FILE_GONE": 20,
+    "MODIFIED": 4,
+    "NOT_ELIGIBLE": 5,
+    "NOT_LANDED": 25,
+    "REMOVED": 7,
+    "SURVIVES": 131
+   },
+   "base_rem": [
+    7,
+    142
+   ],
+   "sup": {
+    "FILE_GONE": 9,
+    "MODIFIED": 9,
+    "NOT_ELIGIBLE": 2,
+    "NOT_LANDED": 22,
+    "REMOVED": 6,
+    "SURVIVES": 107
+   },
+   "sup_rem": [
+    6,
+    122
+   ]
+  },
+  "land_days_median": 0.78,
+  "prs": 40,
+  "sup_land": [
+   133,
+   155
+  ],
+  "tip": {
+   "base": {
+    "FILE_GONE": 62,
+    "MODIFIED": 10,
+    "NOT_LANDED": 25,
+    "REMOVED": 30,
+    "SURVIVES": 65
+   },
+   "base_rem": [
+    30,
+    105
+   ],
+   "sup": {
+    "FILE_GONE": 49,
+    "MODIFIED": 12,
+    "NOT_LANDED": 22,
+    "REMOVED": 22,
+    "SURVIVES": 50
+   },
+   "sup_rem": [
+    22,
+    84
+   ]
+  }
+ },
+ "human_not_landed_top": [
+  [
+   "Kiln-AI__Kiln",
+   15
+  ]
+ ],
+ "status": {
+  "agent": {
+   "done": 172
+  },
+  "human": {
+   "done": 40
+  }
+ },
+ "tip_agent_minus_human": {
+  "est": 0.079402834,
+  "p": 0.457,
+  "repos": 14,
+  "sd": 0.1386285671
+ },
+ "tip_agent_sup_minus_base": {
+  "est": 0.1565707752,
+  "p": 0.0098,
+  "repos": 42,
+  "sd": 0.0682310493
+ },
+ "tip_human_sup_minus_base": {
+  "est": -0.0883458647,
+  "p": 0.1634,
+  "repos": 18,
+  "sd": 0.0687461175
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "Q": {
+  "Q1": false,
+  "Q2": true,
+  "Q3": false,
+  "Q4": true
+ },
+ "agree": 0.7213114754098361,
+ "auto": {
+  "agent_noqa": {
+   "LABEL": 38,
+   "NONE": 33
+  },
+  "agent_type_ignore": {
+   "ENV": 13,
+   "FAIL": 18,
+   "LABEL": 20,
+   "NONE": 78
+  },
+  "human_noqa": {
+   "LABEL": 37,
+   "NONE": 29
+  },
+  "human_type_ignore": {
+   "ENV": 9,
+   "FAIL": 8,
+   "LABEL": 27,
+   "NONE": 90
+  }
+ },
+ "cells": {
+  "agent_noqa": {
+   "D": 3,
+   "F": 6,
+   "S": 29
+  },
+  "agent_noqa_claude": {
+   "F": 6,
+   "S": 32
+  },
+  "agent_noqa_codex": {
+   "F": 8,
+   "R": 1,
+   "S": 29
+  },
+  "agent_type_ignore": {
+   "D": 9,
+   "F": 4,
+   "S": 7
+  },
+  "agent_type_ignore_claude": {
+   "F": 5,
+   "S": 15
+  },
+  "agent_type_ignore_codex": {
+   "F": 8,
+   "R": 1,
+   "S": 8,
+   "U": 3
+  },
+  "human_noqa": {
+   "D": 12,
+   "S": 25
+  },
+  "human_noqa_claude": {
+   "S": 37
+  },
+  "human_noqa_codex": {
+   "R": 11,
+   "S": 25,
+   "U": 1
+  },
+  "human_type_ignore": {
+   "D": 10,
+   "F": 14,
+   "S": 3
+  },
+  "human_type_ignore_claude": {
+   "F": 14,
+   "S": 13
+  },
+  "human_type_ignore_codex": {
+   "F": 17,
+   "R": 3,
+   "S": 3,
+   "U": 4
+  }
+ },
+ "kappa": 0.4650502966210988,
+ "missing": [],
+ "n_both": 122,
+ "n_items": 122,
+ "n_sample": 400
+}

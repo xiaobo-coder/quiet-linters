@@ -1,0 +1,151 @@
+{
+  "balanced": {
+    "difference": 5.7506696798495796,
+    "merges_on_support": {
+      "signed": 1141,
+      "unsigned": 1000
+    },
+    "numerator_denominator": {
+      "signed": [
+        74.73353515427164,
+        366.40078516916884
+      ],
+      "unsigned": [
+        53.66303629481745,
+        366.40078516916884
+      ]
+    },
+    "paired_repositories": 16,
+    "percentile_95": [
+      1.0413022836493022,
+      10.21615714152828
+    ],
+    "signed": 20.396663484158974,
+    "unsigned": 14.645993804309395
+  },
+  "before": {
+    "difference": 5.928381060311283,
+    "merges_on_support": {
+      "signed": 1141,
+      "unsigned": 1000
+    },
+    "numerator_denominator": {
+      "signed": [
+        76.32623359732007,
+        366.40078516916884
+      ],
+      "unsigned": [
+        54.60459884451923,
+        366.40078516916884
+      ]
+    },
+    "paired_repositories": 16,
+    "percentile_95": [
+      0.9352242637588881,
+      10.17320759492163
+    ],
+    "signed": 20.831350992351155,
+    "unsigned": 14.90296993203987
+  },
+  "eligible_merges": {
+    "signed": 1384,
+    "unsigned": 1422
+  },
+  "mean_count_balanced": {
+    "difference": 0.0,
+    "merges_on_support": {
+      "signed": 1141,
+      "unsigned": 1000
+    },
+    "numerator_denominator": {
+      "signed": [
+        1120.5880375047118,
+        366.40078516916884
+      ],
+      "unsigned": [
+        1120.5880375047118,
+        366.40078516916884
+      ]
+    },
+    "paired_repositories": 16,
+    "signed": 3.05836691094243,
+    "unsigned": 3.05836691094243
+  },
+  "mean_count_before": {
+    "difference": 0.16455972851559064,
+    "merges_on_support": {
+      "signed": 1141,
+      "unsigned": 1000
+    },
+    "numerator_denominator": {
+      "signed": [
+        1145.008140630277,
+        366.40078516916884
+      ],
+      "unsigned": [
+        1084.7133268949392,
+        366.40078516916884
+      ]
+    },
+    "paired_repositories": 16,
+    "signed": 3.1250155211911506,
+    "unsigned": 2.96045579267556
+  },
+  "original_size_adjusted_percent": {
+    "difference": 6.166461655341565,
+    "merges_on_support": {
+      "signed": 1363,
+      "unsigned": 1240
+    },
+    "numerator_denominator": {
+      "signed": [
+        91.57022065930147,
+        418.1895443023254
+      ],
+      "unsigned": [
+        65.78272276325094,
+        418.1895443023254
+      ]
+    },
+    "paired_cells": 57,
+    "paired_repositories": 21,
+    "signed": 21.896822124539256,
+    "unsigned": 15.73036046919769
+  },
+  "original_size_cutpoints": [
+    33,
+    97,
+    213,
+    507
+  ],
+  "paired_change": {
+    "difference": -0.17771138046170135,
+    "merges_on_support": {
+      "signed": 1141,
+      "unsigned": 1000
+    },
+    "numerator_denominator": {
+      "signed": [
+        -1.5926984430484197,
+        366.40078516916884
+      ],
+      "unsigned": [
+        -0.9415625497017771,
+        366.40078516916884
+      ]
+    },
+    "paired_repositories": 16,
+    "percentile_95": [
+      -0.6475945321432527,
+      0.6281060489336908
+    ],
+    "signed": -0.4346875081921737,
+    "unsigned": -0.2569761277304724
+  },
+  "retained_fraction_of_eligible": {
+    "signed": 0.8244219653179191,
+    "unsigned": 0.7032348804500703
+  },
+  "shared_repository_size_cells": 51,
+  "shared_repository_size_count_cells": 170
+}

@@ -1,0 +1,72 @@
+{
+ "O": {
+  "O1": true,
+  "O2": true,
+  "O3": true
+ },
+ "agent": {
+  "flip": 36,
+  "flip_share": 0.01957585644371941,
+  "h1_prs": 1839,
+  "n": 150,
+  "yes": 3,
+  "yes_items": [
+   {
+    "group": "agent",
+    "id": "R113",
+    "kind": "kw",
+    "pr_id": "3918684662",
+    "repo": "OpenPipe__ART",
+    "text": "assert choice.logprobs or allow_training_without_logprobs, (  # ty:ignore[possibly-missing-attribute]",
+    "tool": "ty"
+   },
+   {
+    "group": "agent",
+    "id": "R135",
+    "kind": "kw",
+    "pr_id": "4105688370",
+    "repo": "OpenPipe__ART",
+    "text": "kl_penalty_source=\"current_learner\",  # ty:ignore[invalid-argument-type]",
+    "tool": "ty"
+   },
+   {
+    "group": "agent",
+    "id": "R167",
+    "kind": "kw",
+    "pr_id": "4040146530",
+    "repo": "OpenPipe__ART",
+    "text": "return TrainingJobEvents(cast(AsyncOpenAI, self._client))  # ty:ignore[redundant-cast]",
+    "tool": "ty"
+   }
+  ]
+ },
+ "human": {
+  "flip": 10,
+  "flip_share": 0.01443001443001443,
+  "h1_prs": 693,
+  "n": 150,
+  "yes": 2,
+  "yes_items": [
+   {
+    "group": "human",
+    "id": "R005",
+    "kind": "kw",
+    "pr_id": "2583817801",
+    "repo": "awslabs__mcp",
+    "text": "self.secret_arn = 'dummy_secret_arn'  # pragma: allowlist secret",
+    "tool": "detect-secrets"
+   },
+   {
+    "group": "human",
+    "id": "R081",
+    "kind": "kw",
+    "pr_id": "2324329172",
+    "repo": "wandb__weave",
+    "text": "# mypy: disable-error-code=\"empty-body\"",
+    "tool": "mypy"
+   }
+  ]
+ },
+ "items": 300,
+ "labeled": 300
+}

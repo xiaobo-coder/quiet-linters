@@ -1,0 +1,20 @@
+You are labeling static-analysis findings for a software engineering study. Each item below shows one line of
+Python code that carries a suppression comment (`# type: ignore...` for mypy or `# noqa...` for ruff), the
+diagnostics the checker reports on that line once the comment is removed, and 10 lines of code around it.
+The checker ran with the project's own configuration but WITH the project's declared third-party dependencies installed (wheels only),
+so diagnostics that depend on imported library types may be artifacts of the missing packages.
+
+Label each item with exactly one letter:
+R = the diagnostic points to a real problem that could cause a runtime fault or wrong behavior in the code as
+    written (e.g., attribute access on a value that may be None, wrong argument type, undefined name, unused
+    variable that hides a logic slip).
+S = the diagnostic is correct but concerns only style, typing hygiene or code tidiness, with no plausible runtime
+    effect (e.g., long line, import position, unused import kept on purpose, missing annotation, a type that is
+    correct at runtime but not expressible to the checker).
+F = the diagnostic is a false alarm: the code is correct and the checker is wrong or lacks information (including
+    artifacts of the missing dependencies).
+U = cannot tell from the excerpt.
+
+Judge only from what is shown; do not guess who wrote the code. Do not run anything.
+Output one line per item, in the order given, exactly: <item id><TAB><letter><TAB><at most 15 words of reason>
+No other text.

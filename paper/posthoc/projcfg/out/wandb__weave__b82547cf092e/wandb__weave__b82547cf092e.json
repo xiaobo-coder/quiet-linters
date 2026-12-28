@@ -1,0 +1,15 @@
+[
+ {
+  "id": "h-2548010588-388-89",
+  "file": "weave/trace_server/llm_completion.py",
+  "line": 388,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 0,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

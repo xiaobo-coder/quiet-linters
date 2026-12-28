@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-2778991358-168-175",
+  "file": "src/_bentoml_sdk/service/types.py",
+  "line": 168,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

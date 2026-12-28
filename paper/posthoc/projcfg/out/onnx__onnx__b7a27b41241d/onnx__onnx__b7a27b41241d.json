@@ -1,0 +1,32 @@
+[
+ {
+  "id": "a-3465282810-185-120",
+  "file": "setup.py",
+  "line": 185,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "LOG015"
+  ]
+ },
+ {
+  "id": "a-3465282810-183-147",
+  "file": "setup.py",
+  "line": 183,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "LOG015"
+  ]
+ }
+]

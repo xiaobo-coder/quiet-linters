@@ -1,0 +1,4 @@
+Deviation noted 2026-12-16, after the round L fetch and before any final round L number was reported: the planned base
+(merge base at creation) inflates diffs of rebased PRs (see PREDICTIONS-N.md). Round L is reported with the corrected
+base of round N as the main estimate, and with the planned base as a sensitivity. An interim analysis with the planned
+base had been run (TypeScript share -0.8 +- 1.2 pp); it is kept in the release as langdiff_planned_base.json.

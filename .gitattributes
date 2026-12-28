@@ -1,0 +1,2 @@
+# keep these CSV files byte for byte (CRLF as written by Python csv and by the raters)
+*.csv -text

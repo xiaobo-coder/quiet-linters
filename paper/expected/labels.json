@@ -1,0 +1,450 @@
+{
+ "label": "POST_HOC",
+ "coder1": "automatic labels (frozen detector)",
+ "coder2": "GPT-6.1-sol via Codex CLI, blind",
+ "all": {
+  "n": 100,
+  "genuine": 99,
+  "not_genuine": 1,
+  "unsure": 0,
+  "generated": 4,
+  "tool": {
+   "agree": 99,
+   "n": 99,
+   "kappa": 1.0
+  },
+  "coded": {
+   "agree": 96,
+   "n": 99,
+   "kappa": 0.9388259526261586
+  },
+  "scope": {
+   "agree": 99,
+   "n": 99,
+   "kappa": 1.0
+  },
+  "broad": {
+   "agree": 96,
+   "n": 99,
+   "kappa": 0.9394248419335101
+  }
+ },
+ "by_group": {
+  "agent": {
+   "n": 50,
+   "genuine": 50,
+   "not_genuine": 0,
+   "unsure": 0,
+   "generated": 2,
+   "tool": {
+    "agree": 50,
+    "n": 50,
+    "kappa": 1.0
+   },
+   "coded": {
+    "agree": 47,
+    "n": 50,
+    "kappa": 0.8780487804878048
+   },
+   "scope": {
+    "agree": 50,
+    "n": 50,
+    "kappa": 1.0
+   },
+   "broad": {
+    "agree": 47,
+    "n": 50,
+    "kappa": 0.8799999999999999
+   }
+  },
+  "human": {
+   "n": 50,
+   "genuine": 49,
+   "not_genuine": 1,
+   "unsure": 0,
+   "generated": 2,
+   "tool": {
+    "agree": 49,
+    "n": 49,
+    "kappa": 1.0
+   },
+   "coded": {
+    "agree": 49,
+    "n": 49,
+    "kappa": 1.0
+   },
+   "scope": {
+    "agree": 49,
+    "n": 49,
+    "kappa": 1.0
+   },
+   "broad": {
+    "agree": 49,
+    "n": 49,
+    "kappa": 1.0
+   }
+  }
+ },
+ "by_stratum": {
+  "agent_broad": {
+   "n": 25,
+   "genuine": 25,
+   "not_genuine": 0,
+   "unsure": 0,
+   "generated": 0,
+   "tool": {
+    "agree": 25,
+    "n": 25,
+    "kappa": 1.0
+   },
+   "coded": {
+    "agree": 22,
+    "n": 25,
+    "kappa": 0.5161290322580645
+   },
+   "scope": {
+    "agree": 25,
+    "n": 25,
+    "kappa": 1.0
+   },
+   "broad": {
+    "agree": 22,
+    "n": 25,
+    "kappa": 0.0
+   }
+  },
+  "agent_targeted": {
+   "n": 25,
+   "genuine": 25,
+   "not_genuine": 0,
+   "unsure": 0,
+   "generated": 2,
+   "tool": {
+    "agree": 25,
+    "n": 25,
+    "kappa": 1.0
+   },
+   "coded": {
+    "agree": 25,
+    "n": 25,
+    "kappa": null
+   },
+   "scope": {
+    "agree": 25,
+    "n": 25,
+    "kappa": null
+   },
+   "broad": {
+    "agree": 25,
+    "n": 25,
+    "kappa": null
+   }
+  },
+  "human_broad": {
+   "n": 25,
+   "genuine": 25,
+   "not_genuine": 0,
+   "unsure": 0,
+   "generated": 2,
+   "tool": {
+    "agree": 25,
+    "n": 25,
+    "kappa": 1.0
+   },
+   "coded": {
+    "agree": 25,
+    "n": 25,
+    "kappa": 1.0
+   },
+   "scope": {
+    "agree": 25,
+    "n": 25,
+    "kappa": 1.0
+   },
+   "broad": {
+    "agree": 25,
+    "n": 25,
+    "kappa": null
+   }
+  },
+  "human_targeted": {
+   "n": 25,
+   "genuine": 24,
+   "not_genuine": 1,
+   "unsure": 0,
+   "generated": 0,
+   "tool": {
+    "agree": 24,
+    "n": 24,
+    "kappa": 1.0
+   },
+   "coded": {
+    "agree": 24,
+    "n": 24,
+    "kappa": null
+   },
+   "scope": {
+    "agree": 24,
+    "n": 24,
+    "kappa": null
+   },
+   "broad": {
+    "agree": 24,
+    "n": 24,
+    "kappa": null
+   }
+  }
+ },
+ "broad_confusion": {
+  "agent_broad": {
+   "broad": 22,
+   "targeted": 3,
+   "not_genuine": 0,
+   "n": 25
+  },
+  "agent_targeted": {
+   "broad": 0,
+   "targeted": 25,
+   "not_genuine": 0,
+   "n": 25
+  },
+  "human_broad": {
+   "broad": 25,
+   "targeted": 0,
+   "not_genuine": 0,
+   "n": 25
+  },
+  "human_targeted": {
+   "broad": 0,
+   "targeted": 24,
+   "not_genuine": 1,
+   "n": 25
+  },
+  "all_broad": {
+   "broad": 47,
+   "targeted": 3,
+   "not_genuine": 0,
+   "n": 50
+  },
+  "all_targeted": {
+   "broad": 0,
+   "targeted": 49,
+   "not_genuine": 1,
+   "n": 50
+  }
+ },
+ "broad_kappa_all100": 0.94,
+ "disagreements": [
+  {
+   "id": "A013",
+   "stratum": "agent_broad",
+   "repo": "Significant-Gravitas/AutoGPT",
+   "file": "autogpt_platform/backend/backend/blocks/code_executor.py",
+   "line": "63",
+   "auto": {
+    "tool": "type_ignore",
+    "coded": false,
+    "scope": "line",
+    "broad": true
+   },
+   "codex": {
+    "q1": "Y",
+    "tools": [
+     "type_ignore"
+    ],
+    "coded": true,
+    "scope": "line",
+    "broad": false
+   },
+   "notes": "The json field appears to conflict with an inherited method. A rule is named in parentheses, but the ignore directive itself is unqualified."
+  },
+  {
+   "id": "A027",
+   "stratum": "human_targeted",
+   "repo": "allenai/open-instruct",
+   "file": "open_instruct/tool_utils/tool_vllm.py",
+   "line": "69",
+   "auto": {
+    "tool": "noqa",
+    "coded": true,
+    "scope": "line",
+    "broad": false
+   },
+   "codex": {
+    "q1": "N",
+    "tools": [
+     "noqa"
+    ],
+    "coded": true,
+    "scope": "line",
+    "broad": false
+   },
+   "notes": "Inside a docstring; apparent intent is to allow regex backslashes."
+  },
+  {
+   "id": "A065",
+   "stratum": "agent_broad",
+   "repo": "reflex-dev/reflex",
+   "file": "reflex/istate/proxy.py",
+   "line": "409",
+   "auto": {
+    "tool": "pyright",
+    "coded": false,
+    "scope": "line",
+    "broad": true
+   },
+   "codex": {
+    "q1": "Y",
+    "tools": [
+     "pyright"
+    ],
+    "coded": true,
+    "scope": "line",
+    "broad": false
+   },
+   "notes": "Uses a private dataclasses attribute while constructing a class dynamically."
+  },
+  {
+   "id": "A084",
+   "stratum": "agent_broad",
+   "repo": "huggingface/huggingface_hub",
+   "file": "src/huggingface_hub/cli/repos.py",
+   "line": "298",
+   "auto": {
+    "tool": "type_ignore",
+    "coded": false,
+    "scope": "line",
+    "broad": true
+   },
+   "codex": {
+    "q1": "Y",
+    "tools": [
+     "type_ignore"
+    ],
+    "coded": true,
+    "scope": "line",
+    "broad": false
+   },
+   "notes": "Likely a mismatch between CLI string choices and the API's argument typing."
+  }
+ ],
+ "generated_items": [
+  {
+   "id": "A002",
+   "stratum": "human_broad",
+   "repo": "Skyvern-AI/skyvern",
+   "file": "skyvern/client/workflows/client.py"
+  },
+  {
+   "id": "A031",
+   "stratum": "human_broad",
+   "repo": "Skyvern-AI/skyvern",
+   "file": "skyvern/client/types/artifact.py"
+  },
+  {
+   "id": "A085",
+   "stratum": "agent_targeted",
+   "repo": "Azure/azure-sdk-for-python",
+   "file": "sdk/communication/azure-communication-chat/azure/communication/chat/_generated/_azure_communication_chat_service.py"
+  },
+  {
+   "id": "A099",
+   "stratum": "agent_targeted",
+   "repo": "Azure/azure-sdk-for-python",
+   "file": "sdk/communication/azure-communication-chat/azure/communication/chat/_generated/_configuration.py"
+  }
+ ],
+ "q5": {
+  "agent": {
+   "A": 22,
+   "B": 19,
+   "C": 4,
+   "D": 5
+  },
+  "human": {
+   "A": 28,
+   "D": 5,
+   "B": 16
+  }
+ },
+ "stratum_rates": {
+  "agent_broad": {
+   "q": 1.0,
+   "b": 0.88,
+   "q_ng": 1.0,
+   "b_ng": 0.88
+  },
+  "agent_targeted": {
+   "q": 1.0,
+   "b": 0.0,
+   "q_ng": 0.92,
+   "b_ng": 0.0
+  },
+  "human_broad": {
+   "q": 1.0,
+   "b": 1.0,
+   "q_ng": 0.92,
+   "b_ng": 0.92
+  },
+  "human_targeted": {
+   "q": 0.96,
+   "b": 0.0,
+   "q_ng": 0.96,
+   "b_ng": 0.0
+  }
+ },
+ "sensitivity": {
+  "codex": {
+   "H1": {
+    "est": 0.062236446701902565,
+    "sd": 0.014850715242304443,
+    "p": 0.0,
+    "repos": 131,
+    "agent": 0.1490125673249551,
+    "human": 0.08677612062305254
+   },
+   "H2a": {
+    "est": -0.4228747184466829,
+    "sd": 0.10778457817512858,
+    "p": 0.0,
+    "repos": 23,
+    "agent": 0.29746485710506376,
+    "human": 0.7203395755517467
+   }
+  },
+  "codex_no_generated": {
+   "H1": {
+    "est": 0.06007825875415895,
+    "sd": 0.014572337978872835,
+    "p": 0.0,
+    "repos": 131,
+    "agent": 0.1453079160095936,
+    "human": 0.08522965725543466
+   },
+   "H2a": {
+    "est": -0.3891392030000924,
+    "sd": 0.1109535094850302,
+    "p": 0.0,
+    "repos": 23,
+    "agent": 0.3140988208780957,
+    "human": 0.7032380238781881
+   }
+  },
+  "space_bracket_fixed": {
+   "H2a": {
+    "est": -0.3822302026358355,
+    "sd": 0.1127893093405319,
+    "p": 0.0,
+    "repos": 23,
+    "agent": 0.32981228523329986,
+    "human": 0.7120424878691354
+   },
+   "fixed_agent": 13,
+   "fixed_human": 7
+  }
+ },
+ "frozen": {
+  "H1": 0.06178515299473704,
+  "H2a": -0.3740142411588357
+ }
+}

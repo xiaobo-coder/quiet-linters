@@ -1,0 +1,122 @@
+Q001	S	Pytest fixture imported on purpose; it is used by name injection.
+Q002	S	Import kept on purpose to force a lazy submodule load.
+Q003	S	Fallback assignment of None works at runtime; only a typing complaint.
+Q004	S	Long SQL line; style only.
+Q005	S	Blocking open in an async test; no real impact.
+Q006	S	Import must follow the sys.modules mocking; intentional.
+Q007	F	Syntax error comes from leftover comment text, not the code.
+Q008	F	The type special form is valid; error is an artifact of missing deps.
+Q009	S	Cache is intentional and bounded; at most a minor memory concern.
+Q010	S	Import only probes whether the package is available.
+Q011	S	Event is used as an annotation; typing hygiene only.
+Q012	F	parse_obj_as stub artifact; the code is correct.
+Q013	F	parse_obj_as stub artifact; the code is correct.
+Q014	F	mypy cannot narrow the list through the all(isinstance) check.
+Q015	S	Long prompt string; style only.
+Q016	S	Re-export placed late on purpose to avoid circular imports.
+Q017	S	Commented-out code; tidiness only.
+Q018	S	Unused random calls are deliberate in this DCE test.
+Q019	S	Long prompt string; style only.
+Q020	S	Re-export placed late on purpose.
+Q021	S	Blocking open in an async test; harmless.
+Q022	S	A None key just returns None, which is then handled; typing only.
+Q023	S	Optional re-export inside try/except; intentional.
+Q024	S	caplog is annotated as object; annotation hygiene.
+Q025	S	print is the intended output of a CLI script.
+Q026	S	Re-export placed late on purpose.
+Q027	S	Long command string; style only.
+Q028	S	Setting an attribute on a module object works at runtime.
+Q029	F	anyio TaskGroup has cancel_scope; artifact of missing deps.
+Q030	S	Long prompt string; style only.
+Q031	S	Import kept for its side effect (registration).
+Q032	S	Blocking open in an async test; harmless.
+Q033	S	Return type built at runtime cannot be expressed to the checker.
+Q034	S	Intentional re-export.
+Q035	S	Setting __signature__ on a wrapper is valid at runtime.
+Q036	S	Invalid escape in a docstring; text is kept, only a warning.
+Q037	S	Import kept on purpose to load a submodule.
+Q038	F	parse_obj_as stub artifact.
+Q039	S	Import needed so model_rebuild can resolve a forward reference.
+Q040	S	Blocking open in an async test; harmless.
+Q041	S	Parameter shadows the builtin type; style only.
+Q042	F	Redefinition is intended overloading via the dispatch decorator.
+Q043	S	time.sleep in a test; no real impact.
+Q044	S	Blocking open in an async test; harmless.
+Q045	S	Unused random call is deliberate in this DCE test.
+Q046	S	Long SQL line; style only.
+Q047	S	A str passed where an enum is expected; likely works at runtime.
+Q048	S	exec is the purpose of this code-execution server.
+Q049	S	Long SQL line; style only.
+Q050	F	_git_version is generated at build time; redefinition is intentional.
+Q051	S	Import kept on purpose to load a submodule.
+Q052	S	Traversable wrapped in Path works for normal installs; typing only.
+Q053	S	Optional re-export inside try/except; intentional.
+Q054	S	Nested with statements; style only.
+Q055	F	The name check is deliberate and wrapped in try/except NameError.
+Q056	S	Long SQL line; style only.
+Q057	S	Long SQL line; style only.
+Q058	S	Blocking open in an async test; harmless.
+Q059	F	Syntax error comes from leftover comment text.
+Q060	S	The value is a tensor in practice; union typing hygiene.
+Q061	S	Blocking open in an async test; harmless.
+Q062	F	Syntax error comes from leftover comment text.
+Q063	S	Return type built at runtime cannot be expressed to the checker.
+Q064	F	Untyped decorator only because pytest is not installed.
+Q065	S	List invariance complaint; works at runtime.
+Q066	S	Blocking open in an async test; harmless.
+Q067	F	mypy cannot narrow the list through the all(isinstance) check.
+Q068	S	Intentional re-export.
+Q069	S	Complexity metrics; style only.
+Q070	S	Broad except is deliberate as a final fallback.
+Q071	F	Syntax error comes from leftover comment text.
+Q072	S	Unused random call is deliberate in this DCE test.
+Q073	S	task_type is always set on the generated subclasses.
+Q074	S	Blocking open in an async test; harmless.
+Q075	S	Long SQL line; style only.
+Q076	S	caplog is annotated as object; annotation hygiene.
+Q077	S	Monkeypatching a method on purpose; works at runtime.
+Q078	S	Re-export placed late on purpose.
+Q079	F	A Union built from a runtime tuple cannot be written with X | Y.
+Q080	S	Setting the attribute works at runtime; typeshed limitation.
+Q081	F	parse_obj_as stub artifact.
+Q082	S	Re-export placed late on purpose.
+Q083	S	Logging on the root logger in setup.py; style only.
+Q084	S	Star import in a compatibility shim; intentional.
+Q085	F	parse_obj_as stub artifact.
+Q086	S	Class could be a dataclass; style only.
+Q087	S	Calling a parameter factory in defaults is the framework's pattern.
+Q088	S	Late import is intentional, after dotenv loads.
+Q089	S	Import kept to load the submodule; ordering is style only.
+Q090	S	Dict annotation mismatch; no runtime effect.
+Q091	S	Optional return passed on; works at runtime here.
+Q092	S	Long SQL line; style only.
+Q093	S	Long SQL line; style only.
+Q094	S	task_type is always set on the generated subclasses.
+Q095	S	Blocking open in an async test; harmless.
+Q096	S	Too many arguments; style only.
+Q097	F	parse_obj_as stub artifact.
+Q098	S	Setting the attribute works at runtime; typeshed limitation.
+Q099	S	Pytest fixture imported on purpose.
+Q100	S	Long SQL line; style only.
+Q101	S	String literals match the MarkupKind values at runtime.
+Q102	S	Long SQL line; style only.
+Q103	F	Calling type(instance) to build a new instance is valid.
+Q104	S	Too many statements; style only.
+Q105	S	Attribute is added dynamically on purpose.
+Q106	S	Fallback class definition when the import fails; intentional.
+Q107	S	Attribute is added dynamically on purpose.
+Q108	F	parse_obj_as stub artifact.
+Q109	S	Override signature uses kwargs Unpack; a typing mismatch only.
+Q110	S	The TypedDict is built as a plain dict; typing only.
+Q111	F	parse_obj_as stub artifact.
+Q112	S	Long SQL line; style only.
+Q113	F	parse_obj_as stub artifact.
+Q114	S	Import placed after logging setup on purpose.
+Q115	S	Long prompt string; style only.
+Q116	S	Attribute is added dynamically on purpose.
+Q117	S	Long SQL line; style only.
+Q118	F	parse_obj_as stub artifact.
+Q119	S	Decorator return type cannot be expressed precisely.
+Q120	S	Import kept to get around a lazy import; ordering is style.
+Q121	S	Too many arguments; style only.
+Q122	F	parse_obj_as stub artifact.

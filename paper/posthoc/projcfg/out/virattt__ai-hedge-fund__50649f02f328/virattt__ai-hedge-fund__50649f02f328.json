@@ -1,0 +1,32 @@
+[
+ {
+  "id": "a-3116687615-13-154",
+  "file": "src/data/api.py",
+  "line": 13,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ },
+ {
+  "id": "a-3116687615-26-157",
+  "file": "src/utils/parsing.py",
+  "line": 26,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "BLE001"
+  ]
+ }
+]

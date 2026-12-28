@@ -1,0 +1,17 @@
+[
+ {
+  "id": "h-2545179720-96-13",
+  "file": "atroposlib/envs/reward_fns/chandas_meter_reward.py",
+  "line": 96,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "import-not-found"
+  ]
+ }
+]

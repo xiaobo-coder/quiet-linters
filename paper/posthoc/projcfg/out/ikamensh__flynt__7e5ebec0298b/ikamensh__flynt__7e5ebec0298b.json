@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-3265505959-54-143",
+  "file": "test/test_conversion_fields.py",
+  "line": 54,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

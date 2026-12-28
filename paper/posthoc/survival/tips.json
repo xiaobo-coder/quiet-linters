@@ -1,0 +1,234 @@
+{
+ "567-labs__instructor": {
+  "tip": "b01fff4e01ecab2bdcea6ad24e795bc3f549b89d",
+  "date": "2026-11-26T21:07:25+01:00"
+ },
+ "AgentOps-AI__agentops": {
+  "tip": "f8e907b92dabe47232978023fdcb01e2a7d4b752",
+  "date": "2026-06-25T01:25:03-07:00"
+ },
+ "Azure__azure-sdk-for-python": {
+  "tip": "4f5f0a9c0e6062684a518f1e42256c9a0c3b5727",
+  "date": "2026-12-15T16:57:33-05:00"
+ },
+ "BerriAI__litellm": {
+  "tip": "85dd0753feaac218ff56f861cabc97a740a06660",
+  "date": "2026-12-15T14:11:16-08:00"
+ },
+ "Blaizzy__mlx-vlm": {
+  "tip": "f1033c4b9046106f46288bf3eefcb86452dba32a",
+  "date": "2026-12-15T11:51:17-08:00"
+ },
+ "JessicaTegner__pypandoc": {
+  "tip": "b1152c1c51efc1329baea0b5e09b078a3ed5e166",
+  "date": "2026-09-05T22:18:46+02:00"
+ },
+ "Kanaries__pygwalker": {
+  "tip": "6afdc4557135649825c25e79443e1113c68aca02",
+  "date": "2026-12-07T07:20:25+09:00"
+ },
+ "Kiln-AI__Kiln": {
+  "tip": "6586aeb126acd710604c419e1512b67c034b9901",
+  "date": "2026-12-15T12:47:37-05:00"
+ },
+ "NousResearch__atropos": {
+  "tip": "296a0bc55760e43b9c0743c052f8d6c2732606d1",
+  "date": "2026-07-04T12:39:01-05:00"
+ },
+ "OpenPipe__ART": {
+  "tip": "65faf966af5bdb1bb382c06a0f9dde007ea65aff",
+  "date": "2026-12-14T16:56:32-08:00"
+ },
+ "PrefectHQ__marvin": {
+  "tip": "aff2d3e3d4805aeb7e02600863b88b41b8ecd5f2",
+  "date": "2026-12-10T15:07:29-06:00"
+ },
+ "PrefectHQ__prefect": {
+  "tip": "5030ad1878b8007302748cf82ce11764d91a42ee",
+  "date": "2026-12-13T20:43:51-06:00"
+ },
+ "PriorLabs__TabPFN": {
+  "tip": "d4a2ea5cdfd35695a0049f12b0383f69bfa8d8b3",
+  "date": "2026-12-15T07:40:51Z"
+ },
+ "Significant-Gravitas__AutoGPT": {
+  "tip": "985cf6eeb973637f7b77c41e94830c247014b891",
+  "date": "2026-12-11T01:05:30+01:00"
+ },
+ "Skyvern-AI__skyvern": {
+  "tip": "796638462a38bec18ee553f758e7b6c1f717c332",
+  "date": "2026-12-15T17:10:01-05:00"
+ },
+ "TracecatHQ__tracecat": {
+  "tip": "c160b1dabb4c42bdeb427b898ce753ff66f4df2b",
+  "date": "2026-12-15T17:07:51-05:00"
+ },
+ "Uberi__speech_recognition": {
+  "tip": "652dd60f22521b47c786bf91c882ebb906dc9d3c",
+  "date": "2026-12-01T22:24:52+09:00"
+ },
+ "VRSEN__agency-swarm": {
+  "tip": "a22f094b3b7a35af72f7dfb64da228df210cafa3",
+  "date": "2026-12-15T15:34:30Z"
+ },
+ "a16z__halmos": {
+  "tip": "079bb4241d1b460baf986257d56ea86977d73451",
+  "date": "2025-08-06T12:05:38-07:00"
+ },
+ "ag2ai__ag2": {
+  "tip": "921a3a21a1f5e91e66c085c74fd847534498ae94",
+  "date": "2026-12-15T20:39:04Z"
+ },
+ "airbytehq__airbyte": {
+  "tip": "9b96a52928cdcaed173b28a03d37d589a0749b74",
+  "date": "2026-12-15T17:14:27-05:00"
+ },
+ "allenai__open-instruct": {
+  "tip": "3aa5cf96060c54662434795138b8224d12b4c50e",
+  "date": "2026-12-15T17:58:29Z"
+ },
+ "bespokelabsai__curator": {
+  "tip": "fab184b26578429568c39c6b1e6b1d67e1650ae1",
+  "date": "2026-11-02T07:19:00-08:00"
+ },
+ "blorm-network__ZerePy": {
+  "tip": "b72c60500bab6562c345ec5cc23a27a9ad762b79",
+  "date": "2025-02-24T00:51:22-07:00"
+ },
+ "bruin-data__ingestr": {
+  "tip": "431bb4fcc5245de27dd2b43a2bc8fabb0c99ab27",
+  "date": "2026-12-15T18:02:44+03:00"
+ },
+ "crewAIInc__crewAI": {
+  "tip": "17a3510d6b7d180f4148200ae7d33549e695006f",
+  "date": "2026-12-15T15:25:00Z"
+ },
+ "dagster-io__dagster": {
+  "tip": "6fb635161ef87162aead4760e1bd3cd7aac1fe30",
+  "date": "2026-12-15T22:08:03Z"
+ },
+ "dlt-hub__dlt": {
+  "tip": "3bc0ae83965c58e4fe59daa7d17660ea997f103a",
+  "date": "2026-12-14T10:48:30-05:00"
+ },
+ "featureform__enrichmcp": {
+  "tip": "d69911bf256549fd4da2cc295a357f068c642efa",
+  "date": "2025-11-25T13:21:03-08:00"
+ },
+ "getsentry__sentry": {
+  "tip": "01293e9d4541c3de970e1d3a705719d4b134ff20",
+  "date": "2026-12-15T22:16:47Z"
+ },
+ "huggingface__huggingface_hub": {
+  "tip": "c47d4698b21bee382c627a752344884298804dff",
+  "date": "2026-12-15T18:31:56+01:00"
+ },
+ "huggingface__smolagents": {
+  "tip": "0d5bf340c2799e5c8954d69b5760b9126f2041ff",
+  "date": "2026-12-15T09:06:24+01:00"
+ },
+ "ikamensh__flynt": {
+  "tip": "34ec5eb2d0a5d392c2eed4d81f716c5a3c5e3ac1",
+  "date": "2026-07-19T11:50:01+02:00"
+ },
+ "janbjorge__pgqueuer": {
+  "tip": "1258f60fdafeda155b2a35b8171763ce58203975",
+  "date": "2026-12-09T10:41:46+01:00"
+ },
+ "keephq__keep": {
+  "tip": "0c0ca79af86971f18ca38c014a2a5f047e7dff1c",
+  "date": "2026-12-15T16:26:24+02:00"
+ },
+ "kohya-ss__sd-scripts": {
+  "tip": "88ff6b5391e89822d0463df8769591273d0d28b1",
+  "date": "2026-11-23T14:24:32+09:00"
+ },
+ "langchain-ai__langgraph": {
+  "tip": "e9711e6a0177877dde3ba2dfa08dbba69f678a7e",
+  "date": "2026-12-15T12:49:34-05:00"
+ },
+ "marimo-team__marimo": {
+  "tip": "ce6a94bffbe62d5bbeeb0d87276fdc86a3547f53",
+  "date": "2026-12-15T14:20:19-08:00"
+ },
+ "mem0ai__mem0": {
+  "tip": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
+  "date": "2026-12-08T21:05:56+05:30"
+ },
+ "microsoft__Olive": {
+  "tip": "445d0085325297f48932050fb6b9dc308e7e8a47",
+  "date": "2026-12-15T13:51:16-08:00"
+ },
+ "microsoft__RD-Agent": {
+  "tip": "484776c211e4fbbeef03e0ec00d6bbee7362a4f4",
+  "date": "2026-09-23T19:05:10+08:00"
+ },
+ "microsoft__autogen": {
+  "tip": "8390985108cb1e3881f5f7297765758d8ad2540c",
+  "date": "2026-11-12T10:19:33Z"
+ },
+ "microsoft__magentic-ui": {
+  "tip": "7904a8396e418295458cc0c8a51000c5e14e73a9",
+  "date": "2026-11-16T15:20:32-05:00"
+ },
+ "mlflow__mlflow": {
+  "tip": "25232413cba24d0870712713e6b66dfd4cf6c5be",
+  "date": "2026-12-15T21:54:47Z"
+ },
+ "onnx__onnx": {
+  "tip": "13037999bc7ff8d725228829d7c5296e28186deb",
+  "date": "2026-12-15T16:38:37+01:00"
+ },
+ "openai__openai-agents-python": {
+  "tip": "856612f2e23919237bc4514acbc9f072d5134c07",
+  "date": "2026-12-15T18:14:55Z"
+ },
+ "oraios__serena": {
+  "tip": "15c49a362957deeb31adacabe482ec1e32b1667c",
+  "date": "2026-12-14T22:40:42+01:00"
+ },
+ "pydata__pandas-datareader": {
+  "tip": "9a3e2fe8c4e202bf9be6b4543fd1a06c3cdce7de",
+  "date": "2026-07-21T09:27:57+01:00"
+ },
+ "ray-project__ray": {
+  "tip": "30c1e1703186b48779deaa44777bdd8ccdfabf79",
+  "date": "2026-12-15T22:01:35Z"
+ },
+ "reflex-dev__reflex": {
+  "tip": "85693baebea23a2e0f6636b0265f85dfa30bd2e0",
+  "date": "2026-12-15T14:21:00-08:00"
+ },
+ "roboflow__inference": {
+  "tip": "b8ad79c95a5e1e151000aefbff9eba2513a89912",
+  "date": "2026-12-15T18:30:50+01:00"
+ },
+ "skypilot-org__skypilot": {
+  "tip": "5b41c575b8ec8271b914b73b36a9ebeda9c81e32",
+  "date": "2026-12-15T10:27:33-08:00"
+ },
+ "spcl__dace": {
+  "tip": "26c81d9b8f4ee02b39badefadfdf2e9dff1632cc",
+  "date": "2026-12-15T15:06:23Z"
+ },
+ "strawberry-graphql__strawberry": {
+  "tip": "077e5d47fe6eaaab8f777fe82c4995e5bd598b92",
+  "date": "2026-12-14T19:05:15+01:00"
+ },
+ "superlinear-ai__raglite": {
+  "tip": "61f11615136a91e2bcbd9496df4a57e9243a64b0",
+  "date": "2026-10-16T14:13:28+02:00"
+ },
+ "vllm-project__vllm": {
+  "tip": "243ad344ad2d58bfdf5e87178e60bdea4c669fb2",
+  "date": "2026-12-15T21:47:37Z"
+ },
+ "wandb__weave": {
+  "tip": "b2b17e6eba5783245be9873e836e56070735151b",
+  "date": "2026-12-11T00:52:41Z"
+ },
+ "writer__writer-framework": {
+  "tip": "53eef36becc2fbb35e83c2f20be46cb6ebb7484d",
+  "date": "2026-09-23T10:49:18+01:00"
+ }
+}

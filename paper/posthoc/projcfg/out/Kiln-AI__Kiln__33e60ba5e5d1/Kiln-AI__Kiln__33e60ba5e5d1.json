@@ -1,0 +1,15 @@
+[
+ {
+  "id": "h-2340845626-84-11",
+  "file": "libs/core/kiln_ai/datamodel/task.py",
+  "line": 84,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

@@ -1,0 +1,202 @@
+{
+ "run": "full1",
+ "mode": "confirmatory",
+ "repos": 250,
+ "repo_status": {
+  "done": 249,
+  "error": 1
+ },
+ "repo_seconds_total": 37576,
+ "repo_bytes_total": 2200428544,
+ "pr_status": {
+  "agent:excluded_size": 553,
+  "agent:done": 2781,
+  "human:done": 655,
+  "human:base_unresolved": 40,
+  "human:excluded_size": 81,
+  "agent:base_unresolved": 3,
+  "agent:head_ref_missing": 1
+ },
+ "base_method": {
+  "merge_base_at_creation": 3397,
+  "first_commit_parent": 39
+ },
+ "head_differs_from_aidev": 26,
+ "checked_prs": {
+  "agent": 1303,
+  "human": 57
+ },
+ "container_seconds_total": 25635.7,
+ "container_rc": {
+  "0": 1360
+ },
+ "secondary_pylint_useless_diff": {
+  "estimate": -0.0222222222222222,
+  "lo": -0.04098360655737704,
+  "hi": 0.0,
+  "p": 0.0,
+  "matched_repos": 2,
+  "n_agent": 96,
+  "n_human": 9
+ },
+ "mypy": "not evaluable without dependencies (amendment A2); labels kept in supps.jsonl, not analysed",
+ "noqa_undecidable_share": {
+  "agent": 0.0057,
+  "human": 0.0
+ },
+ "arm_shares": {
+  "pr_adds_sa": {
+   "agent": 0.147,
+   "human": 0.087
+  },
+  "broad": {
+   "agent": 0.3477,
+   "human": 0.6838
+  },
+  "noqa_useless": {
+   "agent": 0.1979,
+   "human": 0.1524
+  }
+ },
+ "size_exclusions_all_repos": {
+  "OpenAI_Codex": {
+   "excluded": 100,
+   "total": 871,
+   "share": 0.1148
+  },
+  "agent_all": {
+   "excluded": 0,
+   "total": 0,
+   "share": null
+  },
+  "Cursor": {
+   "excluded": 19,
+   "total": 173,
+   "share": 0.1098
+  },
+  "Claude_Code": {
+   "excluded": 350,
+   "total": 1509,
+   "share": 0.2319
+  },
+  "Devin": {
+   "excluded": 18,
+   "total": 302,
+   "share": 0.0596
+  },
+  "human": {
+   "excluded": 81,
+   "total": 736,
+   "share": 0.1101
+  },
+  "human_all": {
+   "excluded": 0,
+   "total": 0,
+   "share": null
+  },
+  "Copilot": {
+   "excluded": 61,
+   "total": 449,
+   "share": 0.1359
+  },
+  "Google_Jules": {
+   "excluded": 5,
+   "total": 30,
+   "share": 0.1667
+  }
+ },
+ "size_exclusions_stratum_H": {
+  "OpenAI_Codex": {
+   "excluded": 47,
+   "total": 562,
+   "share": 0.0836
+  },
+  "agent_all": {
+   "excluded": 0,
+   "total": 0,
+   "share": null
+  },
+  "Cursor": {
+   "excluded": 10,
+   "total": 128,
+   "share": 0.0781
+  },
+  "Claude_Code": {
+   "excluded": 195,
+   "total": 1009,
+   "share": 0.1933
+  },
+  "Devin": {
+   "excluded": 14,
+   "total": 263,
+   "share": 0.0532
+  },
+  "human": {
+   "excluded": 81,
+   "total": 736,
+   "share": 0.1101
+  },
+  "human_all": {
+   "excluded": 0,
+   "total": 0,
+   "share": null
+  },
+  "Copilot": {
+   "excluded": 29,
+   "total": 227,
+   "share": 0.1278
+  },
+  "Google_Jules": {
+   "excluded": 1,
+   "total": 1,
+   "share": 1.0
+  }
+ },
+ "size_exclusions_agent_arm": {
+  "excluded": 553,
+  "total": 3334
+ },
+ "size_exclusions_human_arm": {
+  "excluded": 81,
+  "total": 736
+ },
+ "H1": {
+  "estimate": 0.06178515299473704,
+  "ci": [
+   0.03325528675241542,
+   0.0911518611961377
+  ],
+  "p": 0.0,
+  "p_holm": 0.0,
+  "matched_repos": 131,
+  "n_agent": 1708,
+  "n_human": 655,
+  "decision": "CONTRADICTED"
+ },
+ "H2a": {
+  "estimate": -0.3740142411588357,
+  "ci": [
+   -0.560943015964495,
+   -0.12601933194123716
+  ],
+  "p": 0.0,
+  "p_holm": 0.0,
+  "matched_repos": 23,
+  "n_agent": 1313,
+  "n_human": 237,
+  "decision": "CONTRADICTED"
+ },
+ "H2b": {
+  "estimate": -0.04846494561376838,
+  "ci": [
+   -0.38095238095238093,
+   0.1226378090931762
+  ],
+  "p": 0.5962,
+  "p_holm": 0.5962,
+  "matched_repos": 7,
+  "n_agent": 346,
+  "n_human": 66,
+  "decision": "NON_INFORMATIVE"
+ }
+}

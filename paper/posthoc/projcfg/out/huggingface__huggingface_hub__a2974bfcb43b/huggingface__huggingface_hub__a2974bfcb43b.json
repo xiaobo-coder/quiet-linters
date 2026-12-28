@@ -1,0 +1,17 @@
+[
+ {
+  "id": "h-2460147666-159-61",
+  "file": "src/huggingface_hub/inference/_providers/__init__.py",
+  "line": 159,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "arg-type"
+  ]
+ }
+]

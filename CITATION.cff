@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "Artifact for the paper Quiet Linters: Measuring Warning Suppression in Agent-Linked Python Pull Requests"
+type: software
+version: "1.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/xiaobo-coder/quiet-linters"
+url: "https://github.com/xiaobo-coder/quiet-linters"
+authors:
+  - family-names: Chen
+    given-names: Xiaobo
+    affiliation: "University of Massachusetts Amherst"
+    orcid: "https://orcid.org/0009-0008-7235-6205"
+  - family-names: Ma
+    given-names: Danqing
+    affiliation: "Northeastern University"
+keywords:
+  - static analysis
+  - warning suppression
+  - AI coding agents
+  - pull requests
+  - Python
+  - mining software repositories
+preferred-citation:
+  type: article
+  title: "Quiet Linters: Measuring Warning Suppression in Agent-Linked Python Pull Requests"
+  authors:
+    - family-names: Chen
+      given-names: Xiaobo
+      affiliation: "University of Massachusetts Amherst"
+      orcid: "https://orcid.org/0009-0008-7235-6205"
+    - family-names: Ma
+      given-names: Danqing
+      affiliation: "Northeastern University"
+  year: 2026

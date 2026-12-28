@@ -1,0 +1,62 @@
+[
+ {
+  "id": "h-2277915906-84-70",
+  "file": "tests/_utils/test_file_watcher.py",
+  "line": 84,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "ASYNC230"
+  ]
+ },
+ {
+  "id": "h-2277915906-132-71",
+  "file": "tests/_utils/test_file_watcher.py",
+  "line": 132,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "ASYNC230"
+  ]
+ },
+ {
+  "id": "h-2277915906-1017-72",
+  "file": "marimo/_server/sessions.py",
+  "line": 1017,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "attr-defined"
+  ]
+ },
+ {
+  "id": "h-2277915906-130-73",
+  "file": "tests/_utils/test_file_watcher.py",
+  "line": 130,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "ASYNC230"
+  ]
+ }
+]

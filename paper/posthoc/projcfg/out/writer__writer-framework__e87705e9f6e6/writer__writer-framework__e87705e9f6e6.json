@@ -1,0 +1,15 @@
+[
+ {
+  "id": "h-2388385142-283-90",
+  "file": "src/writer/autogen.py",
+  "line": 283,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "mypy.ini:2:1: error: Error importing plugin \"pydantic.mypy\": No module named 'pydantic'  [misc]\n",
+  "kept_unused": null,
+  "rm_rc": 2,
+  "rm_err": "mypy.ini:2:1: error: Error importing plugin \"pydantic.mypy\": No module named 'pydantic'  [misc]\n",
+  "rm_codes": null
+ }
+]

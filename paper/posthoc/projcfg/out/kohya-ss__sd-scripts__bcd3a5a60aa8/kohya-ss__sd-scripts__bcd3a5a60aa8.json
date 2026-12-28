@@ -1,0 +1,63 @@
+[
+ {
+  "id": "h-2590345700-117-66",
+  "file": "library/ipex/diffusers.py",
+  "line": 117,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F401",
+   "I001"
+  ]
+ },
+ {
+  "id": "h-2590345700-118-67",
+  "file": "library/ipex/diffusers.py",
+  "line": 118,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F401"
+  ]
+ },
+ {
+  "id": "h-2590345700-4-68",
+  "file": "library/ipex/diffusers.py",
+  "line": 4,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F401"
+  ]
+ },
+ {
+  "id": "h-2590345700-119-69",
+  "file": "library/ipex/diffusers.py",
+  "line": 119,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F401"
+  ]
+ }
+]

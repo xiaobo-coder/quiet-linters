@@ -1,0 +1,15 @@
+[
+ {
+  "id": "h-2612880882-98-52",
+  "file": "tests/project_test.py",
+  "line": 98,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

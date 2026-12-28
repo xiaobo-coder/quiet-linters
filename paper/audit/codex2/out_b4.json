@@ -1,0 +1,254 @@
+{
+ "items": [
+  {
+   "item_id": "A076",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Intentional print output in a mocked optimization call."
+  },
+  {
+   "item_id": "A077",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "block",
+   "Q5_reason": "B",
+   "notes": "Own-line import-position suppression at module scope."
+  },
+  {
+   "item_id": "A078",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Synchronous file access used to modify a test file."
+  },
+  {
+   "item_id": "A079",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Parameter is annotated str, while parametrization supplies specific terminal statuses."
+  },
+  {
+   "item_id": "A080",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely an imported pytest fixture used through dynamic fixture discovery."
+  },
+  {
+   "item_id": "A081",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Appears to narrow an inherited collection method's return type."
+  },
+  {
+   "item_id": "A082",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Likely retains imports for re-export."
+  },
+  {
+   "item_id": "A083",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Keeps a long SQL statement on one line."
+  },
+  {
+   "item_id": "A084",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely a mismatch between CLI string choices and the API's argument typing."
+  },
+  {
+   "item_id": "A085",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "Y",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Generated SDK code; inline suppression on the function declaration."
+  },
+  {
+   "item_id": "A086",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "C",
+   "notes": "Assigns None to a non-optional dictionary annotation."
+  },
+  {
+   "item_id": "A087",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pylint;noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Explicitly works around lazy imports; suppresses import-error, unused-import, and F401."
+  },
+  {
+   "item_id": "A088",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Test supplies a dummy client implementing the needed behavior."
+  },
+  {
+   "item_id": "A089",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Explicit compatibility re-export using a wildcard import."
+  },
+  {
+   "item_id": "A090",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Comment indicates an alias intended to accommodate type checking."
+  },
+  {
+   "item_id": "A091",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely an imported pytest fixture used through dynamic fixture discovery; duplicate of A080."
+  },
+  {
+   "item_id": "A092",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Runtime class-name validation does not provide ordinary static type narrowing."
+  },
+  {
+   "item_id": "A093",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely an ORM relationship typing limitation in selectinload."
+  },
+  {
+   "item_id": "A094",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely a configuration typing or library-version mismatch for json_encoders."
+  },
+  {
+   "item_id": "A095",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "noqa",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Allows a function interface with many arguments."
+  },
+  {
+   "item_id": "A096",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "pyright",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Suppresses an unresolved SQLAlchemy dependency in the analysis environment."
+  },
+  {
+   "item_id": "A097",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Likely missing psutil stubs or import typing."
+  },
+  {
+   "item_id": "A098",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "file_level",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "file",
+   "Q5_reason": "B",
+   "notes": "Ruff file directive allowing lambda assignments."
+  },
+  {
+   "item_id": "A099",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "Y",
+   "Q2_tool": "pylint",
+   "Q3_rule_code_given": "Y",
+   "Q4_scope": "line",
+   "Q5_reason": "B",
+   "notes": "Generated SDK boilerplate; accessing self._configure would ordinarily be permitted."
+  },
+  {
+   "item_id": "A100",
+   "Q1_genuine_suppression": "Y",
+   "Q1b_generated_or_vendored": "N",
+   "Q2_tool": "type_ignore",
+   "Q3_rule_code_given": "N",
+   "Q4_scope": "line",
+   "Q5_reason": "A",
+   "notes": "Dynamic fallback replaces an exported symbol when an optional dependency is missing."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+[
+ {
+  "id": "h-2272183023-89-44",
+  "file": "src/bespokelabs/curator/request_processor/_factory.py",
+  "line": 89,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 0,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

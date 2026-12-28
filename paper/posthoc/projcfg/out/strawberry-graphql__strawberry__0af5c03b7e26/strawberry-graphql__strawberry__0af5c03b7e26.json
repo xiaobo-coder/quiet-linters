@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-3969127962-305-93",
+  "file": "tests/schema/extensions/test_apollo.py",
+  "line": 305,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 2,
+  "kept_err": "error: --install-types not supported with incremental mode disabled\n",
+  "kept_unused": null,
+  "rm_rc": 2,
+  "rm_err": "error: --install-types not supported with incremental mode disabled\n",
+  "rm_codes": null
+ }
+]

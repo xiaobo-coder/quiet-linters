@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-3740170327-378-92",
+  "file": "src/smolagents/gradio_ui.py",
+  "line": 378,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 0,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

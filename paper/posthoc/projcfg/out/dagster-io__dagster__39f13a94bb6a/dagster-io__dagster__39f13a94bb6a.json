@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-4133983621-1200-129",
+  "file": "python_modules/dagster/dagster_tests/core_tests/resource_tests/pythonic_resources/test_nesting.py",
+  "line": 1200,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

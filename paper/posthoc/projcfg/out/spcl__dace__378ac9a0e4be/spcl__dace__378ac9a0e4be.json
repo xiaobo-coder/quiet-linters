@@ -1,0 +1,15 @@
+[
+ {
+  "id": "a-3695409737-25-94",
+  "file": "dace/optimization/data_layout_tuner.py",
+  "line": 25,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]

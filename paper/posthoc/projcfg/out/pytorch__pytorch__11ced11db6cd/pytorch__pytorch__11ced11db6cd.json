@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-3217482086-262-128",
+  "file": "test/fx/test_dce_pass.py",
+  "line": 262,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 0,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "F841"
+  ]
+ }
+]

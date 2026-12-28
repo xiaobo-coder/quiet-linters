@@ -1,0 +1,303 @@
+{
+ "K1": true,
+ "K2": false,
+ "K3": false,
+ "K4": false,
+ "K5": false,
+ "forms": {
+  "go|lint_ignore": 37,
+  "go|nolint": 6662,
+  "go|nosec": 666,
+  "java|checkstyle_off": 1,
+  "java|noinspection": 37,
+  "java|nopmd": 986,
+  "java|nosonar": 4,
+  "java|suppress_fb": 42,
+  "java|suppress_warnings": 1730,
+  "js|biome_ignore": 3,
+  "js|eslint_disable": 162,
+  "js|eslint_disable_line": 157,
+  "js|eslint_disable_next_line": 620,
+  "js|ts_expect_error": 87,
+  "js|ts_ignore": 408,
+  "js|ts_nocheck": 49,
+  "rust|allow": 10401,
+  "rust|expect": 921,
+  "ts|biome_ignore": 3345,
+  "ts|eslint_disable": 2268,
+  "ts|eslint_disable_line": 400,
+  "ts|eslint_disable_next_line": 10234,
+  "ts|ts_expect_error": 3988,
+  "ts|ts_ignore": 1699,
+  "ts|ts_nocheck": 936,
+  "ts|tslint_disable": 182
+ },
+ "go": {
+  "added": 7365,
+  "agents": {
+   "Claude_Code": {
+    "prs": 12964,
+    "share": 7.651959271829682
+   },
+   "Copilot": {
+    "prs": 9050,
+    "share": 2.8066298342541436
+   },
+   "Cursor": {
+    "prs": 822,
+    "share": 1.8248175182481752
+   },
+   "Devin": {
+    "prs": 102,
+    "share": 5.882352941176471
+   },
+   "Google_Jules": {
+    "prs": 338,
+    "share": 4.733727810650888
+   },
+   "OpenAI_Codex": {
+    "prs": 2202,
+    "share": 3.8147138964577656
+   }
+  },
+  "blanket": 1.3985064494229464,
+  "blanket_sd": 0.4587583581445239,
+  "blanket_top_lines": 18,
+  "blanket_top_repo": "cordum-io/cordum",
+  "blanket_wo_top": 1.1637458926615554,
+  "kloc": 0.561613200174958,
+  "kloc_sd": 0.08972087052304484,
+  "prs": 25478,
+  "repos": 1859,
+  "share": 5.365413297747076,
+  "share_sd": 1.0532458117995183,
+  "wide": 27.752885268160217,
+  "wide_sd": 4.483226204205999
+ },
+ "java": {
+  "added": 2800,
+  "agents": {
+   "Claude_Code": {
+    "prs": 1997,
+    "share": 12.769153730595894
+   },
+   "Copilot": {
+    "prs": 2357,
+    "share": 6.321595248196861
+   },
+   "Cursor": {
+    "prs": 83,
+    "share": 8.433734939759036
+   },
+   "Devin": {
+    "prs": 8,
+    "share": 25.0
+   },
+   "Google_Jules": {
+    "prs": 166,
+    "share": 1.2048192771084338
+   },
+   "OpenAI_Codex": {
+    "prs": 1782,
+    "share": 5.3872053872053876
+   }
+  },
+  "blanket": 35.392857142857146,
+  "blanket_sd": 22.179505847222234,
+  "blanket_top_lines": 983,
+  "blanket_top_repo": "codenameone/CodenameOne",
+  "blanket_wo_top": 0.46511627906976744,
+  "kloc": 0.9540027570679679,
+  "kloc_sd": 0.3312714967427914,
+  "prs": 6393,
+  "repos": 694,
+  "share": 7.993117472235257,
+  "share_sd": 0.7141730426460239,
+  "wide": 63.32142857142857,
+  "wide_sd": 21.673003855982934
+ },
+ "js": {
+  "added": 1486,
+  "agents": {
+   "Claude_Code": {
+    "prs": 3318,
+    "share": 4.128993369499699
+   },
+   "Copilot": {
+    "prs": 1858,
+    "share": 4.144241119483316
+   },
+   "Cursor": {
+    "prs": 235,
+    "share": 10.212765957446809
+   },
+   "Devin": {
+    "prs": 105,
+    "share": 6.666666666666667
+   },
+   "Google_Jules": {
+    "prs": 106,
+    "share": 2.830188679245283
+   },
+   "OpenAI_Codex": {
+    "prs": 1473,
+    "share": 1.8329938900203666
+   }
+  },
+  "blanket": 39.098250336473754,
+  "blanket_sd": 12.840214909298682,
+  "blanket_top_lines": 299,
+  "blanket_top_repo": "AlaSQL/alasql",
+  "blanket_wo_top": 23.75737152485257,
+  "kloc": 0.40730730129858667,
+  "kloc_sd": 0.10501082635138625,
+  "prs": 7095,
+  "repos": 1149,
+  "share": 3.875968992248062,
+  "share_sd": 0.4704886269199894,
+  "wide": 14.131897711978466,
+  "wide_sd": 3.689172664251863
+ },
+ "order_blanket": [
+  "rust",
+  "go",
+  "ts",
+  "java",
+  "js"
+ ],
+ "order_share": [
+  "js",
+  "go",
+  "ts",
+  "java",
+  "rust"
+ ],
+ "py": {
+  "added": 43488,
+  "agents": {
+   "Claude_Code": {
+    "prs": 22826,
+    "share": 14.42653114869009
+   },
+   "Copilot": {
+    "prs": 7210,
+    "share": 9.639389736477115
+   },
+   "Cursor": {
+    "prs": 1120,
+    "share": 10.892857142857142
+   },
+   "Devin": {
+    "prs": 1715,
+    "share": 8.104956268221574
+   },
+   "Google_Jules": {
+    "prs": 498,
+    "share": 9.437751004016064
+   },
+   "OpenAI_Codex": {
+    "prs": 9657,
+    "share": 13.389251320285803
+   }
+  },
+  "blanket": 16.399926416482707,
+  "blanket_sd": 2.809856078161163,
+  "blanket_top_lines": 1046,
+  "blanket_top_repo": "agno-agi/agno",
+  "blanket_wo_top": 14.394853236831525,
+  "kloc": 1.7954947647504675,
+  "kloc_sd": 0.15310438484190053,
+  "prs": 43026,
+  "repos": 4137,
+  "share": 12.98982010877144,
+  "share_sd": 0.7893022584474574,
+  "wide": 2.120125091979397,
+  "wide_sd": 0.5897584384646323
+ },
+ "rust": {
+  "added": 11322,
+  "agents": {
+   "Claude_Code": {
+    "prs": 10816,
+    "share": 14.46930473372781
+   },
+   "Copilot": {
+    "prs": 2847,
+    "share": 9.343168247277836
+   },
+   "Cursor": {
+    "prs": 473,
+    "share": 9.513742071881607
+   },
+   "Devin": {
+    "prs": 777,
+    "share": 8.494208494208495
+   },
+   "Google_Jules": {
+    "prs": 432,
+    "share": 12.037037037037036
+   },
+   "OpenAI_Codex": {
+    "prs": 2876,
+    "share": 10.187760778859527
+   }
+  },
+  "blanket": 0.40628864158275924,
+  "blanket_sd": 0.16574633385776918,
+  "blanket_top_lines": 14,
+  "blanket_top_repo": "openai/codex",
+  "blanket_wo_top": 0.28653295128939826,
+  "kloc": 0.9510206714699846,
+  "kloc_sd": 0.13240728721307019,
+  "prs": 18221,
+  "repos": 1360,
+  "share": 12.551451621755117,
+  "share_sd": 0.8586957125592163,
+  "wide": 100.0,
+  "wide_sd": 0.0
+ },
+ "rust_expect_share": 8.134605193428722,
+ "ts": {
+  "added": 23052,
+  "agents": {
+   "Claude_Code": {
+    "prs": 44317,
+    "share": 7.308707719385337
+   },
+   "Copilot": {
+    "prs": 13052,
+    "share": 6.765246705485749
+   },
+   "Cursor": {
+    "prs": 5101,
+    "share": 5.4891197804352085
+   },
+   "Devin": {
+    "prs": 3550,
+    "share": 5.605633802816901
+   },
+   "Google_Jules": {
+    "prs": 389,
+    "share": 6.426735218508997
+   },
+   "OpenAI_Codex": {
+    "prs": 9530,
+    "share": 4.679958027282266
+   }
+  },
+  "blanket": 32.3312510845046,
+  "blanket_sd": 2.985633060108465,
+  "blanket_top_lines": 308,
+  "blanket_top_repo": "likec4/likec4",
+  "blanket_wo_top": 31.414878649314105,
+  "kloc": 0.49289642850224274,
+  "kloc_sd": 0.04261650298393738,
+  "prs": 75939,
+  "repos": 4203,
+  "share": 6.67904502297897,
+  "share_sd": 0.41915359450737977,
+  "wide": 14.93579732778067,
+  "wide_sd": 2.361656204028675
+ },
+ "ts_expect_share": 70.12484614032003
+}

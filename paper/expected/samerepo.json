@@ -1,0 +1,90 @@
+{
+ "E1": {
+  "agent": 2.054697,
+  "clear": false,
+  "est": -0.037768,
+  "hi": 0.474611,
+  "human": 2.092464,
+  "lo": -0.52448,
+  "nboot": 10000,
+  "p": 0.8452,
+  "repos": 101,
+  "sd": 0.248106
+ },
+ "E2": {
+  "agent": 0.131246,
+  "clear": true,
+  "est": 0.031201,
+  "hi": 0.058955,
+  "human": 0.100046,
+  "lo": 0.009152,
+  "n_agent": 24054,
+  "n_human": 65540,
+  "nboot": 10000,
+  "p": 0.0086,
+  "repos": 101,
+  "sd": 0.012576
+ },
+ "E3": {
+  "clear": false,
+  "est": 0.008402,
+  "p": 0.0862,
+  "repos": 101,
+  "sd": 0.005186
+ },
+ "E4": {
+  "agent": 0.134641,
+  "clear": false,
+  "est": -0.013609,
+  "hi": 0.103554,
+  "human": 0.148249,
+  "human_top4_share": 0.392937,
+  "lo": -0.107003,
+  "n_agent": 13004.999,
+  "n_human": 24904.0027,
+  "nboot": 10000,
+  "p": 0.772,
+  "repos": 69,
+  "sd": 0.053627
+ },
+ "X5": {
+  "agent": 0.094765,
+  "clear": false,
+  "dropped": [
+   "BerriAI__litellm",
+   "Azure__azure-sdk-for-python",
+   "pytorch__pytorch",
+   "OpenAdaptAI__OpenAdapt"
+  ],
+  "est": -0.045066,
+  "hi": 0.034883,
+  "human": 0.139831,
+  "lo": -0.14614,
+  "nboot": 10000,
+  "p": 0.2978,
+  "repos": 65,
+  "sd": 0.04604
+ },
+ "desc": {
+  "agent_commits": 24054,
+  "agent_share_of_units": 0.266217,
+  "agents": {
+   "Claude_Code": 16415,
+   "Copilot": 1027,
+   "Cursor": 1050,
+   "Devin": 5090,
+   "OpenAI_Codex": 472
+  },
+  "capped_agent": 501,
+  "capped_human": 705,
+  "dropped": {
+   "bot": 20247,
+   "boundary": 37,
+   "other_ai": 1591
+  },
+  "human_commits": 66301,
+  "median_lines_agent": 86,
+  "median_lines_human": 54,
+  "repos_with_units": 121
+ }
+}

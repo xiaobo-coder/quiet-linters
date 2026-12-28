@@ -1,0 +1,58 @@
+{
+ "agent_done": {
+  "adds": 251,
+  "broad": 358.0,
+  "cc": 711,
+  "kloc": 505.4,
+  "n": 1708,
+  "sa": 1022.0
+ },
+ "agent_excluded_size": {
+  "adds": 192,
+  "broad": 25215.0,
+  "cc": 148,
+  "kloc": 7064.8,
+  "n": 226,
+  "sa": 41090.0
+ },
+ "agent_share_sa_excluded": 0.9757313829787234,
+ "human_done": {
+  "adds": 57,
+  "broad": 160.0,
+  "cc": 0,
+  "kloc": 118.4,
+  "n": 655,
+  "sa": 234.0
+ },
+ "human_excluded_size": {
+  "adds": 62,
+  "broad": 7423.0,
+  "cc": 0,
+  "kloc": 1536.2,
+  "n": 81,
+  "sa": 11831.0
+ },
+ "human_share_sa_excluded": 0.980605055946954,
+ "rb_agent_done": {
+  "kloc": 371.7,
+  "n": 1839,
+  "sa": 886.0
+ },
+ "rb_agent_excluded_size": {
+  "kloc": 2745.6,
+  "n": 95,
+  "sa": 9998.0
+ },
+ "rb_agent_share_sa_excluded": 0.9185961043733921,
+ "rb_human_done": {
+  "kloc": 85.7,
+  "n": 693,
+  "sa": 179.0
+ },
+ "rb_human_excluded_size": {
+  "kloc": 594.8,
+  "n": 43,
+  "sa": 2658.0
+ },
+ "rb_human_share_sa_excluded": 0.936905181529785
+}

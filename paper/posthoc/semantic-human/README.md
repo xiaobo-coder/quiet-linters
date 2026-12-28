@@ -1,0 +1,11 @@
+# Human ratings of reproduced diagnostics
+
+One independent human rater assigned a category to each item before seeing either model's judgments, as confirmed by the study author. The workbook showed the checker, filename, diagnostic and the marked line with surrounding code. It hid the contributor group and model responses. The rater assessed the supplied excerpts. None of the labels constitutes an observed runtime outcome.
+
+`labels.csv` transcribes the categorical responses only. Part 1 contains all 122 items from `../semantic/items.txt`. Part 2 contains the 16 diagnostics from the dependency pilot in `../deps/items.txt`. Fourteen underlying lines occur in both parts. Preserve the part and item key and keep the two environments separate. Category R denotes a possible runtime fault or wrong behavior, S a style or hygiene finding, F a false alarm, and U insufficient evidence to decide.
+
+Both workbooks had the same 138 unique item keys. All populated source fields matched the originally issued Audit sheet and the archived item text. All 138 returned responses were valid and all original response cells were empty. The original workbook had SHA-256 `69ace68fdb420645d945730b5ab563a6531cf5d4abe84ba91f4ca7f12d0defdf`. The returned workbook had SHA-256 `618d13494dc5a7fdd0d6d61ec1e9afe965cf6dfaddccce3254a1068e41df0d39`. The public file contains no rater identity or free-text rationales.
+
+Run `python3 -I paper/analysis/analyze_semantic_human.py paper` from the artifact root. The script joins the judgments to the two blinded keys, compares each human response with each model response, and computes four-category unweighted Cohen's kappa separately for each environment. The result includes group counts, raw agreements and confusion matrices. The human did not adjudicate disagreements after seeing the model choices.
+
+An exploratory link to the existing landing study uses repository, PR, exact head commit, filename and line number. It accepts a PR only when the full ordered path sequence of measured suppression targets matches the original targets in the survival study. The main audit links 70/122 diagnostics; 64 of these lines landed. Both possible-fault lines landed. One survived at 180 days and one lacked 180 days of follow-up. This tracks the suppression text, and cannot establish a runtime failure or a maintainer decision.

@@ -1,0 +1,2 @@
+Deviation note (2026-12-15, after the run): the planned message regex over-matched on long commit bodies and the
+word "check". We kept it as the planned measure and added a blind second coder; see RESULTS-H.md.

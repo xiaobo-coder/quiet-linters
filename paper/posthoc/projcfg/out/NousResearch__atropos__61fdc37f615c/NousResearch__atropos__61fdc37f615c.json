@@ -1,0 +1,17 @@
+[
+ {
+  "id": "a-3118177768-194-158",
+  "file": "environments/community/padres_spatial/spatial_env.py",
+  "line": 194,
+  "kind": "noqa",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": false,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": [
+   "PLW0602"
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "h-2619492805-587-14",
+  "file": "src/art/torchtune/recipe.py",
+  "line": 587,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2619492805-20-15",
+  "file": "src/art/guided_completion.py",
+  "line": 20,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2619492805-119-16",
+  "file": "src/art/vllm/patches.py",
+  "line": 119,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ },
+ {
+  "id": "h-2619492805-146-17",
+  "file": "src/art/torchtune/service.py",
+  "line": 146,
+  "kind": "type_ignore",
+  "matched": true,
+  "kept_rc": 1,
+  "kept_err": "",
+  "kept_unused": true,
+  "rm_rc": 1,
+  "rm_err": "",
+  "rm_codes": []
+ }
+]
